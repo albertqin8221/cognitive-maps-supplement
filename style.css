@@ -5,6 +5,7 @@ html.modal-open { overflow: hidden; padding-right: var(--scrollbar-compensation,
 body { max-width: 76rem; padding: 2.5rem 2rem; }
 .page-header { text-align: center; margin: 0 auto 2rem; max-width: 68rem; }
 h1 { font-size: clamp(1.25rem, 2.2vw, 1.65rem); line-height: 1.4; }
+.work-in-progress { margin: .35rem 0 0; font-size: .875rem; font-weight: normal; color: #666; text-align: center; }
 .experiment-controls, #summary-caption, .status { max-width: 58rem; margin-left: auto; margin-right: auto; }
 .experiment-controls { margin-top: 0; margin-bottom: 2rem; }
 .control-row { display: grid; grid-template-columns: 10rem minmax(0, 1fr); align-items: center; gap: 1rem; margin: .8rem 0; }

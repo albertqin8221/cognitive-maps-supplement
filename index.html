@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cognitive Maps — Interactive Supplementary Figures</title>
+  <link rel="stylesheet" href="vendor/latex.css">
+  <link rel="stylesheet" href="style.css">
+  <script src="data.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main>
+    <header class="page-header">
+      <h1>Cognitive Maps in Large Language Models - Interactive Supplementary Figures</h1>
+    </header>
+    <section class="experiment-controls" aria-label="Choose an experiment and model">
+      <div class="control-row">
+        <label for="experiment">Select experiment</label>
+        <select id="experiment">
+          <option value="figure_2">Identity-structure separability (main-text Fig. 2; SI Fig. S9)</option>
+          <option value="figure_3">Additivity of identity and structure representations (main-text Fig. 3; SI Fig. S10)</option>
+          <option value="figure_4">Retrospective and prospective information (main-text Fig. 4; SI Fig. S11)</option>
+          <option value="figure_5">Key-value erasure and editing (main-text Fig. 5; SI Fig. S12)</option>
+        </select>
+      </div>
+      <div class="control-row">
+        <label for="model">Select model</label>
+        <select id="model">
+          <option value="all">All models — summary</option>
+          <option value="gemma-27b" selected>Gemma-3-27B</option>
+          <option value="gemma-12b">Gemma-3-12B</option>
+          <option value="gemma-4b">Gemma-3-4B</option>
+          <option value="llama-70b">Llama-3.1-70B</option>
+          <option value="llama-8b">Llama-3.1-8B</option>
+          <option value="qwen-32b">Qwen-3-32B</option>
+          <option value="qwen-14b">Qwen-3-14B</option>
+          <option value="qwen-8b">Qwen-3-8B</option>
+          <option value="qwen-4b">Qwen-3-4B</option>
+          <option value="qwen-1p7b">Qwen-3-1.7B</option>
+          <option value="qwen-0p6b">Qwen-3-0.6B</option>
+        </select>
+      </div>
+      <p class="description">Experiment description will appear here.</p>
+    </section>
+    <figure aria-labelledby="summary-caption">
+      <div class="figure-scroll" tabindex="0" aria-label="Summary figure; scroll horizontally on narrow screens">
+        <div id="summary-canvas" class="summary-canvas" aria-busy="true"></div>
+      </div>
+      <p id="summary-status" class="status" role="status">Loading figure…</p>
+      <figcaption id="summary-caption"><strong id="figure-label">Figure S9.</strong> Caption will appear here.
+        <span id="figure-notes" class="figure-notes"></span>
+      </figcaption>
+    </figure>
+    <noscript><p>Enable JavaScript to select figures and open the detailed plots.</p></noscript>
+  </main>
+  <footer class="site-credit">Styled with <a href="https://latex.vercel.app/">LaTeX.css</a>.</footer>
+  <dialog id="plot-dialog" aria-label="Detailed model responses">
+    <div class="dialog-toolbar"><button id="close-dialog" type="button" aria-label="Close plots" title="Close (Esc)" autofocus>×</button></div>
+    <div id="dialog-content"></div>
+  </dialog>
+</body>
+</html>

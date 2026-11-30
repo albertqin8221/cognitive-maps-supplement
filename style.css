@@ -1,0 +1,72 @@
+/* LaTeX.css provides typography; these rules arrange the interactive figures. */
+:root { --body-bg-color: #fff; --accent: #245c83; }
+html { scrollbar-gutter: stable; }
+html.modal-open { overflow: hidden; padding-right: var(--scrollbar-compensation, 0px); scroll-behavior: auto; }
+body { max-width: 76rem; padding: 2.5rem 2rem; }
+.page-header { text-align: center; margin: 0 auto 2rem; max-width: 68rem; }
+h1 { font-size: clamp(1.25rem, 2.2vw, 1.65rem); line-height: 1.4; }
+.experiment-controls, #summary-caption, .status { max-width: 58rem; margin-left: auto; margin-right: auto; }
+.experiment-controls { margin-top: 0; margin-bottom: 2rem; }
+.control-row { display: grid; grid-template-columns: 10rem minmax(0, 1fr); align-items: center; gap: 1rem; margin: .8rem 0; }
+label { font-size: 1.05rem; }
+select {
+  width: 100%; min-width: 0; min-height: 2.8rem; padding: .45rem 2.2rem .45rem .8rem;
+  font-size: 1rem; color: #222; border: 1px solid #999; border-radius: 3px; background-color: white;
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23333' stroke-width='1.5'/%3E%3C/svg%3E");
+  background-repeat: no-repeat; background-position: right .8rem center;
+}
+select:focus-visible, button:focus-visible, a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.description { font-style: italic; margin-top: 1.3rem; }
+figure { margin: 0; }
+figcaption { text-align: left; margin-top: 1.2rem; font-size: 1rem; }
+#summary-caption::before { content: none; }
+.figure-notes { display: block; margin-top: .4rem; font-size: .875rem; }
+.figure-notes:empty { display: none; }
+.figure-scroll { overflow-x: auto; }
+.summary-canvas { min-width: 31.05rem; width: 64.6875%; margin-inline: auto; }
+.summary-canvas > svg { display: block; width: 100%; height: auto; }
+.summary-hit { cursor: pointer; outline: none; }
+.summary-hit rect { fill: transparent; stroke: transparent; stroke-width: 1; vector-effect: non-scaling-stroke; }
+.summary-hit:hover rect, .summary-hit:focus-visible rect, .summary-hit.selected rect {
+  fill: rgba(36, 92, 131, .13); stroke: var(--accent); stroke-width: 2;
+}
+.summary-hit.loading rect { fill: rgba(36, 92, 131, .18); stroke: var(--accent); }
+.summary-hit.loading { cursor: progress; }
+.status { font-size: .9rem; }
+.status:empty { display: none; }
+.site-credit { max-width: 58rem; margin: 2.5rem auto 0; text-align: center; font-size: .875rem; color: #555; }
+dialog {
+  position: fixed; inset: auto; box-sizing: border-box;
+  --single-popup-width: min(26.1rem, calc((100vw - 1.5rem) * .9));
+  width: calc((var(--single-popup-width) - .5rem - 2px) * var(--single-width-ratio, 1) + .5rem + 2px);
+  max-height: calc(100dvh - 1.5rem); overflow: auto; margin: 0; padding: .15rem .25rem .3rem;
+  border: 1px solid #bbb; border-radius: 4px; background: white; color: #222; box-shadow: 0 1rem 5rem #0004;
+}
+dialog.gallery-mode { width: min(43.5rem, calc((100vw - 1.5rem) * .75)); }
+dialog::backdrop { background: rgba(15, 22, 29, .18); }
+.dialog-toolbar { position: sticky; top: 0; height: 1.25rem; z-index: 2; pointer-events: none; }
+#close-dialog { position: absolute; top: .1rem; right: .15rem; display: grid; place-items: center; width: 1.2rem; height: 1.2rem; padding: 0; background: white; color: #555; border: 0; border-radius: 3px; cursor: pointer; font-family: Arial, sans-serif; font-size: 1.15rem; line-height: 1; pointer-events: auto; }
+#close-dialog:hover { color: #111; background: #f0f0f0; }
+/* Single plots use the empty space above their legend for the close button. */
+dialog:not(.gallery-mode) .dialog-toolbar { height: 0; }
+dialog:not(.gallery-mode) #close-dialog { top: .1rem; right: .15rem; }
+.plot-gallery { --plot-gap: .4rem; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .65rem var(--plot-gap); align-items: start; }
+.plot-gallery > * { min-width: 0; }
+.plot-image { display: block; width: 100%; height: auto; margin: 0; }
+.plot-missing { display: flex; align-items: center; justify-content: center; min-height: 6rem; padding: .7rem; color: #666; font-size: .875rem; text-align: center; }
+.plot-error { padding: .75rem; font-size: .9rem; }
+.component-heading { font-size: 1rem; font-weight: normal; margin: .3rem .4rem .6rem; text-align: center; }
+.component-section + .component-section { margin-top: 1rem; }
+.pruning { margin: 1rem 0 .3rem; border-top: 1px solid #ddd; padding-top: .6rem; }
+.pruning > summary { cursor: pointer; font-size: .95rem; }
+.diagnostic-gallery { --plot-gap: .4rem; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .8rem var(--plot-gap); margin-top: .8rem; }
+.diagnostic-gallery .plot-image { margin-inline: auto; }
+.diagnostic-gallery .wide { grid-column: 1 / -1; }
+@media (max-width: 640px) {
+  body { padding: 1.5rem 1rem; }
+  .control-row { grid-template-columns: 1fr; gap: .2rem; }
+  select { font-size: .95rem; }
+  .plot-gallery, .diagnostic-gallery { --plot-gap: .25rem; gap: .5rem var(--plot-gap); }
+  .component-heading { font-size: .9rem; }
+}

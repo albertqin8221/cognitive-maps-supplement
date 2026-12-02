@@ -1,0 +1,699 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="185.5" height="92.125" viewBox="123.25 97.75 185.5 92.125" id="fig2-01-mosaic-construction">
+  <title>fig2 01 mosaic construction</title>
+  <desc>SI Figure S9 / main-text Figure 2. Control and donor prompt structures and the original activation mosaic. Original tensor geometry retained; robot illustrations removed.</desc>
+  <g id="control-tensor" transform="translate(97.745 110.75)">
+    <g id="control-cells-and-prompt">
+      <rect x="71.62" y="22.49" width="5.7" height="5.7" rx=".9" ry=".9" stroke-miterlimit="10" stroke-width=".9px" stroke="#020202" fill="#d62d28" fill-opacity=".56" />
+      <rect x="71.62" y="31.6" width="5.7" height="5.7" rx=".9" ry=".9" stroke-miterlimit="10" stroke-width=".9px" stroke="#020202" fill-opacity=".6" fill="#d62d28" />
+      <rect x="71.62" y="40.71" width="5.7" height="5.7" rx=".9" ry=".9" stroke-miterlimit="10" stroke-width=".9px" stroke="#020202" fill="#d62d28" fill-opacity=".22" />
+      <rect x="71.62" y="49.83" width="5.7" height="5.7" rx=".9" ry=".9" stroke-miterlimit="10" stroke-width=".9px" stroke="#020202" fill="#d62d28" fill-opacity=".55" />
+      <rect x="71.62" y="58.94" width="5.7" height="5.7" rx=".9" ry=".9" stroke-miterlimit="10" stroke-width=".9px" stroke="#020202" fill="#d62d28" fill-opacity=".5" />
+      <rect x="71.62" y="68.05" width="5.7" height="5.7" rx=".9" ry=".9" stroke-miterlimit="10" stroke-width=".9px" stroke="#020202" fill="#d62d28" fill-opacity=".88" />
+      <rect x="62.5" y="22.49" width="5.7" height="5.7" rx=".9" ry=".9" stroke-miterlimit="10" stroke-width=".9px" stroke="#020202" fill-opacity=".64" fill="#d62d28" />
+      <rect x="62.5" y="31.6" width="5.7" height="5.7" rx=".9" ry=".9" stroke-miterlimit="10" stroke-width=".9px" stroke="#020202" fill="#d62d28" fill-opacity=".8" />
+      <rect x="62.5" y="40.71" width="5.7" height="5.7" rx=".9" ry=".9" stroke-miterlimit="10" stroke-width=".9px" stroke="#020202" fill="#d62d28" fill-opacity=".55" />
+      <rect x="62.5" y="49.83" width="5.7" height="5.7" rx=".9" ry=".9" stroke-miterlimit="10" stroke-width=".9px" stroke="#020202" fill="#d62d28" fill-opacity=".34" />
+      <rect x="62.5" y="58.94" width="5.7" height="5.7" rx=".9" ry=".9" stroke-miterlimit="10" stroke-width=".9px" stroke="#020202" fill="#d62d28" fill-opacity=".88" />
+      <rect x="62.5" y="68.05" width="5.7" height="5.7" rx=".9" ry=".9" stroke-miterlimit="10" stroke-width=".9px" stroke="#020202" fill="#d62d28" fill-opacity=".86" />
+      <rect x="53.39" y="22.49" width="5.7" height="5.7" rx=".9" ry=".9" stroke-miterlimit="10" stroke-width=".9px" stroke="#020202" fill="#d62d28" fill-opacity=".5" />
+      <rect x="53.39" y="31.6" width="5.7" height="5.7" rx=".9" ry=".9" stroke-miterlimit="10" stroke-width=".9px" stroke="#020202" fill="#d62d28" fill-opacity=".28" />
+      <rect x="53.39" y="40.71" width="5.7" height="5.7" rx=".9" ry=".9" stroke-miterlimit="10" stroke-width=".9px" stroke="#020202" fill="#d62d28" fill-opacity=".61" />
+      <rect x="53.39" y="49.83" width="5.7" height="5.7" rx=".9" ry=".9" stroke-miterlimit="10" stroke-width=".9px" stroke="#020202" fill-opacity=".6" fill="#d62d28" />
+      <rect x="53.39" y="58.94" width="5.7" height="5.7" rx=".9" ry=".9" stroke-miterlimit="10" stroke-width=".9px" stroke="#020202" fill="#d62d28" fill-opacity=".82" />
+      <rect x="53.39" y="68.05" width="5.7" height="5.7" rx=".9" ry=".9" stroke-miterlimit="10" stroke-width=".9px" stroke="#020202" fill="#d62d28" fill-opacity=".68" />
+      <rect x="44.28" y="22.49" width="5.7" height="5.7" rx=".9" ry=".9" stroke-miterlimit="10" stroke-width=".9px" stroke="#020202" fill="#d62d28" fill-opacity=".61" />
+      <rect x="44.28" y="31.6" width="5.7" height="5.7" rx=".9" ry=".9" stroke-miterlimit="10" stroke-width=".9px" stroke="#020202" fill="#d62d28" fill-opacity=".66" />
+      <rect x="44.28" y="40.71" width="5.7" height="5.7" rx=".9" ry=".9" stroke-miterlimit="10" stroke-width=".9px" stroke="#020202" fill="#d62d28" fill-opacity=".5" />
+      <rect x="44.28" y="49.83" width="5.7" height="5.7" rx=".9" ry=".9" stroke-miterlimit="10" stroke-width=".9px" stroke="#020202" fill-opacity=".24" fill="#d62d28" />
+      <rect x="44.28" y="58.94" width="5.7" height="5.7" rx=".9" ry=".9" stroke-miterlimit="10" stroke-width=".9px" stroke="#020202" fill="#d62d28" fill-opacity=".25" />
+      <rect x="44.28" y="68.05" width="5.7" height="5.7" rx=".9" ry=".9" stroke-miterlimit="10" stroke-width=".9px" stroke="#020202" fill="#d62d28" fill-opacity=".95" />
+    </g>
+    <g id="control-label-shift">
+      <g id="b-control-label-scaled">
+        <path id="g0-651" d="M40.25,7.91c-.11-.26-.22-.26-.4-.26-.28,0-.32.07-.39.26l-2.47,6c-.06.15-.09.23-.85.23h-.21v.46c.38,0,.86-.02,1.16-.02.39,0,.95,0,1.31.02v-.46s-.89,0-.89-.12c0,0,.03-.11.04-.12l.5-1.2h2.67l.6,1.45h-.95v.46c.38-.02,1.32-.02,1.75-.02.4,0,1.28,0,1.63.02v-.46h-.96l-2.55-6.23h.01ZM39.41,9.43l1.14,2.78h-2.28l1.14-2.78Z" fill="#d52b29" />
+        <path id="g3-99" d="M46.91,13.31c-.13.05-.2.16-.2.31,0,.19.14.33.32.33s.34-.11.34-.34c0-.62-.97-.62-1.16-.62-1.05,0-1.7.8-1.7,1.6,0,.87.75,1.58,1.66,1.58,1.04,0,1.29-.83,1.29-.91s-.09-.09-.11-.09c-.09,0-.1.02-.14.11-.15.44-.52.65-.95.65-.48,0-1.11-.35-1.11-1.36,0-.89.44-1.37,1.08-1.37.09,0,.42,0,.67.1v.02h.01Z" fill="#d52b29" />
+        <path id="g3-1112" d="M51.44,14.61c0-.87-.75-1.63-1.71-1.63s-1.71.75-1.71,1.63.76,1.55,1.71,1.55,1.71-.69,1.71-1.55ZM49.73,15.95c-.26,0-.64-.09-.86-.42-.19-.29-.21-.65-.21-.97,0-.3,0-.71.25-1.01.17-.2.46-.35.83-.35.41,0,.7.2.86.41.2.28.21.62.21.95s-.03.7-.22.99c-.19.26-.51.4-.85.4h0Z" fill="#d52b29" />
+        <path id="g3-1101" d="M55.29,13.98c0-.61-.3-.96-1.05-.96-.58,0-.94.31-1.14.68h0v-.68l-1.03.07v.25c.46,0,.52.05.52.39v1.8c0,.3-.07.3-.52.3v.25s.5-.02.8-.02c.26,0,.74.02.8.02v-.25c-.45,0-.52,0-.52-.3v-1.25c0-.74.58-1.08,1.04-1.08.49,0,.55.39.55.74v1.59c0,.3-.07.3-.52.3v.25s.5-.02.8-.02c.26,0,.74.02.8.02v-.25c-.45,0-.52,0-.52-.3v-1.56h0Z" fill="#d52b29" />
+        <path id="g3-116" d="M57.3,13.33h1.09v-.25h-1.09v-1.29h-.24c0,.62-.29,1.31-.96,1.34v.2h.65v1.89c0,.78.59.94.97.94.46,0,.79-.4.79-.95v-.39h-.24v.38c0,.47-.22.74-.5.74-.48,0-.48-.59-.48-.71v-1.89Z" fill="#d52b29" />
+        <path id="g3-1141" d="M60.39,14.51c0-.59.28-1.29.94-1.29-.06.05-.11.14-.11.25,0,.23.19.33.31.33.16,0,.32-.11.32-.33,0-.24-.22-.45-.55-.45-.35,0-.74.21-.94.75h0v-.75l-1,.07v.25c.46,0,.52.05.52.39v1.8c0,.3-.07.3-.52.3v.25s.51-.02.8-.02.61.01.91.02v-.25h-.14c-.51,0-.51-.07-.51-.31v-1.02h-.04,0Z" fill="#d52b29" />
+        <path id="g3-1113" d="M65.81,14.61c0-.87-.75-1.63-1.71-1.63s-1.71.75-1.71,1.63.76,1.55,1.71,1.55,1.71-.69,1.71-1.55ZM64.11,15.95c-.26,0-.64-.09-.86-.42-.19-.29-.21-.65-.21-.97,0-.3,0-.71.25-1.01.17-.2.46-.35.83-.35.41,0,.7.2.86.41.2.28.21.62.21.95s-.03.7-.22.99c-.19.26-.51.4-.85.4h0Z" fill="#d52b29" />
+        <path id="g3-108" d="M67.54,11.26l-1.05.07v.25c.46,0,.52.05.52.39v3.58c0,.3-.07.3-.52.3v.25s.5-.02.77-.02.52,0,.79.02v-.25c-.45,0-.52,0-.52-.3v-4.29h.01Z" fill="#d52b29" />
+      </g>
+    </g>
+    <g id="control-tensor-shift">
+      <g>
+        <g>
+          <g>
+            <g>
+              <text transform="translate(35.06 27.39)" font-family="Helvetica" font-size="5px" fill="#030303">
+                <tspan x="0" y="0">‹A›</tspan>
+              </text>
+            </g>
+          </g>
+        </g>
+      </g>
+      <g>
+        <g>
+          <g>
+            <text transform="translate(29.67 36.5)" font-family="Helvetica" font-size="5px" fill="#030303">
+              <tspan x="0" y="0">‹</tspan>
+            </text>
+          </g>
+        </g>
+      </g>
+      <g>
+        <g>
+          <g>
+            <text transform="translate(31.52 36.5)" font-family="Helvetica" font-size="5px" fill="#231f20">
+              <tspan x="0" y="0">R</tspan>
+            </text>
+          </g>
+        </g>
+      </g>
+      <g>
+        <g>
+          <g>
+            <g>
+              <text transform="translate(35.11 37.51)" font-family="Helvetica" font-size="4px" fill="#231f20">
+                <tspan x="0" y="0">AB</tspan>
+              </text>
+            </g>
+          </g>
+        </g>
+      </g>
+      <g>
+        <g>
+          <g>
+            <g>
+              <text transform="translate(40.35 36.5)" font-family="Helvetica" font-size="5px" fill="#030303">
+                <tspan x="0" y="0">›</tspan>
+              </text>
+            </g>
+          </g>
+        </g>
+      </g>
+      <g>
+        <g>
+          <g>
+            <g>
+              <text transform="translate(35.06 45.61)" font-family="Helvetica" font-size="5px" fill="#030303">
+                <tspan x="0" y="0">‹</tspan>
+              </text>
+            </g>
+          </g>
+        </g>
+        <g>
+          <g>
+            <g>
+              <text transform="translate(36.91 45.61)" font-family="Helvetica" font-size="5px" fill="#231f20">
+                <tspan x="0" y="0">B</tspan>
+              </text>
+            </g>
+          </g>
+        </g>
+        <g>
+          <g>
+            <g>
+              <text transform="translate(40.63 45.61)" font-family="Helvetica" font-size="5px" fill="#030303">
+                <tspan x="0" y="0">›</tspan>
+              </text>
+            </g>
+          </g>
+        </g>
+      </g>
+      <g>
+        <g>
+          <g>
+            <g>
+              <text transform="translate(35.06 54.72)" font-family="Helvetica" font-size="5px" fill="#030303">
+                <tspan x="0" y="0">‹</tspan>
+              </text>
+            </g>
+          </g>
+        </g>
+        <g>
+          <g>
+            <g>
+              <text transform="translate(36.91 54.72)" font-family="Helvetica" font-size="5px" fill="#231f20">
+                <tspan x="0" y="0">B</tspan>
+              </text>
+            </g>
+          </g>
+        </g>
+        <g>
+          <g>
+            <g>
+              <text transform="translate(40.63 54.72)" font-family="Helvetica" font-size="5px" fill="#030303">
+                <tspan x="0" y="0">›</tspan>
+              </text>
+            </g>
+          </g>
+        </g>
+      </g>
+      <g>
+        <g>
+          <g>
+            <text transform="translate(29.42 63.83)" font-family="Helvetica" font-size="5px" fill="#030303">
+              <tspan x="0" y="0">‹</tspan>
+            </text>
+          </g>
+        </g>
+      </g>
+      <g>
+        <g>
+          <g>
+            <text transform="translate(31.27 63.83)" font-family="Helvetica" font-size="5px" fill="#231f20">
+              <tspan x="0" y="0">R</tspan>
+            </text>
+          </g>
+        </g>
+      </g>
+      <g>
+        <g>
+          <g>
+            <g>
+              <text transform="translate(35.69 64.85)" font-family="Helvetica" font-size="4px" fill="#231f20">
+                <tspan x="0" y="0">BC</tspan>
+              </text>
+            </g>
+          </g>
+        </g>
+      </g>
+      <g>
+        <g>
+          <g>
+            <g>
+              <text transform="translate(41.02 63.84)" font-family="Helvetica" font-size="5px" fill="#030303">
+                <tspan x="0" y="0">›</tspan>
+              </text>
+            </g>
+          </g>
+        </g>
+      </g>
+      <g>
+        <g>
+          <g>
+            <g>
+              <text transform="translate(34.75 72.94)" font-family="Helvetica" font-size="5px" fill="#030303">
+                <tspan x="0" y="0">‹</tspan>
+              </text>
+            </g>
+          </g>
+        </g>
+        <g>
+          <g>
+            <g>
+              <text transform="translate(36.61 72.94)" font-family="Helvetica" font-size="5px" fill="#231f20">
+                <tspan x="0" y="0">C</tspan>
+              </text>
+            </g>
+          </g>
+        </g>
+        <g>
+          <g>
+            <g>
+              <text transform="translate(40.63 72.94)" font-family="Helvetica" font-size="5px" fill="#030303">
+                <tspan x="0" y="0">›</tspan>
+              </text>
+            </g>
+          </g>
+        </g>
+      </g>
+      <rect x="26.92" y="18.5" width="52.89" height="59.23" rx="2" ry="2" stroke-miterlimit="10" stroke="#020202" fill="none" stroke-width=".6px" stroke-dasharray="2.39 2.39" />
+    </g>
+  </g>
+  <g id="donor-tensor" transform="translate(69.405 110.75)">
+    <g id="donor-cells-and-prompt">
+      <rect x="164.85" y="22.49" width="5.7" height="5.7" rx=".9" ry=".9" stroke-miterlimit="10" stroke-width=".9px" stroke="#020202" fill="#2278b5" fill-opacity=".56" />
+      <rect x="164.85" y="31.6" width="5.7" height="5.7" rx=".9" ry=".9" stroke-miterlimit="10" stroke-width=".9px" stroke="#020202" fill="#2278b5" fill-opacity=".6" />
+      <rect x="164.85" y="40.71" width="5.7" height="5.7" rx=".9" ry=".9" stroke-miterlimit="10" stroke-width=".9px" stroke="#020202" fill="#2278b5" fill-opacity=".22" />
+      <rect x="164.85" y="49.83" width="5.7" height="5.7" rx=".9" ry=".9" stroke-miterlimit="10" stroke-width=".9px" stroke="#020202" fill="#2278b5" fill-opacity=".55" />
+      <rect x="164.85" y="58.94" width="5.7" height="5.7" rx=".9" ry=".9" stroke-miterlimit="10" stroke-width=".9px" stroke="#020202" fill="#2278b5" fill-opacity=".5" />
+      <rect x="164.85" y="68.05" width="5.7" height="5.7" rx=".9" ry=".9" stroke-miterlimit="10" stroke-width=".9px" stroke="#020202" fill="#2278b5" fill-opacity=".88" />
+      <rect x="155.74" y="22.49" width="5.7" height="5.7" rx=".9" ry=".9" stroke-miterlimit="10" stroke-width=".9px" stroke="#020202" fill="#2278b5" fill-opacity=".64" />
+      <rect x="155.74" y="31.6" width="5.7" height="5.7" rx=".9" ry=".9" stroke-miterlimit="10" stroke-width=".9px" stroke="#020202" fill="#2278b5" fill-opacity=".8" />
+      <rect x="155.74" y="40.71" width="5.7" height="5.7" rx=".9" ry=".9" stroke-miterlimit="10" stroke-width=".9px" stroke="#020202" fill="#2278b5" fill-opacity=".55" />
+      <rect x="155.74" y="49.83" width="5.7" height="5.7" rx=".9" ry=".9" stroke-miterlimit="10" stroke-width=".9px" stroke="#020202" fill="#2278b5" fill-opacity=".34" />
+      <rect x="155.74" y="58.94" width="5.7" height="5.7" rx=".9" ry=".9" stroke-miterlimit="10" stroke-width=".9px" stroke="#020202" fill="#2278b5" fill-opacity=".88" />
+      <rect x="155.74" y="68.05" width="5.7" height="5.7" rx=".9" ry=".9" stroke-miterlimit="10" stroke-width=".9px" stroke="#020202" fill="#2278b5" fill-opacity=".86" />
+      <rect x="146.63" y="22.49" width="5.7" height="5.7" rx=".9" ry=".9" stroke-miterlimit="10" stroke-width=".9px" stroke="#020202" fill="#2278b5" fill-opacity=".5" />
+      <rect x="146.63" y="31.6" width="5.7" height="5.7" rx=".9" ry=".9" stroke-miterlimit="10" stroke-width=".9px" stroke="#020202" fill="#2278b5" fill-opacity=".28" />
+      <rect x="146.63" y="40.71" width="5.7" height="5.7" rx=".9" ry=".9" stroke-miterlimit="10" stroke-width=".9px" stroke="#020202" fill="#2278b5" fill-opacity=".61" />
+      <rect x="146.63" y="49.83" width="5.7" height="5.7" rx=".9" ry=".9" stroke-miterlimit="10" stroke-width=".9px" stroke="#020202" fill="#2278b5" fill-opacity=".6" />
+      <rect x="146.63" y="58.94" width="5.7" height="5.7" rx=".9" ry=".9" stroke-miterlimit="10" stroke-width=".9px" stroke="#020202" fill="#2278b5" fill-opacity=".82" />
+      <rect x="146.63" y="68.05" width="5.7" height="5.7" rx=".9" ry=".9" stroke-miterlimit="10" stroke-width=".9px" stroke="#020202" fill="#2278b5" fill-opacity=".68" />
+      <rect x="137.51" y="22.49" width="5.7" height="5.7" rx=".9" ry=".9" stroke-miterlimit="10" stroke-width=".9px" stroke="#020202" fill="#2278b5" fill-opacity=".61" />
+      <rect x="137.51" y="31.6" width="5.7" height="5.7" rx=".9" ry=".9" stroke-miterlimit="10" stroke-width=".9px" stroke="#020202" fill="#2278b5" fill-opacity=".66" />
+      <rect x="137.51" y="40.71" width="5.7" height="5.7" rx=".9" ry=".9" stroke-miterlimit="10" stroke-width=".9px" stroke="#020202" fill="#2278b5" fill-opacity=".5" />
+      <rect x="137.51" y="49.83" width="5.7" height="5.7" rx=".9" ry=".9" stroke-miterlimit="10" stroke-width=".9px" stroke="#020202" fill="#2278b5" fill-opacity=".24" />
+      <rect x="137.51" y="58.94" width="5.7" height="5.7" rx=".9" ry=".9" stroke-miterlimit="10" stroke-width=".9px" stroke="#020202" fill="#2278b5" fill-opacity=".25" />
+      <rect x="137.51" y="68.05" width="5.7" height="5.7" rx=".9" ry=".9" stroke-miterlimit="10" stroke-width=".9px" stroke="#020202" fill="#2278b5" fill-opacity=".95" />
+    </g>
+    <g id="donor-label-shift">
+      <path id="g0-65" d="M139.64,7.91c-.11-.26-.22-.26-.4-.26-.28,0-.33.07-.39.26l-2.48,6c-.06.15-.09.23-.85.23h-.21v.46c.37,0,.86-.02,1.16-.02.39,0,.95,0,1.31.02v-.46s-.89,0-.89-.12c0,0,.02-.11.04-.12l.5-1.2h2.68l.6,1.45h-.95v.46c.37-.02,1.32-.02,1.75-.02.4,0,1.27,0,1.62.02v-.46h-.96l-2.55-6.23h.02ZM138.81,9.44l1.14,2.78h-2.28l1.14-2.78h0Z" fill="#2278b5" />
+      <path id="g3-100" d="M146.07,11.34v.25c.46,0,.53.05.53.39v1.44c-.26-.25-.59-.4-.97-.4-.92,0-1.71.7-1.71,1.58s.74,1.58,1.62,1.58c.57,0,.91-.31,1.04-.44v.44l1.07-.07v-.25c-.46,0-.53-.05-.53-.39v-4.2l-1.05.07h0ZM146.57,15.36c-.19.33-.54.61-.99.61-.39,0-.68-.23-.81-.44s-.22-.49-.22-.94c0-.16,0-.69.29-1.01.28-.31.62-.38.83-.38.34,0,.64.15.83.4.06.07.09.16.09.25v1.49h0l-.02.02Z" fill="#2278b5" />
+      <path id="g3-111" d="M151.68,14.61c0-.87-.75-1.63-1.71-1.63s-1.71.75-1.71,1.63.76,1.55,1.71,1.55,1.71-.69,1.71-1.55ZM149.97,15.95c-.26,0-.64-.09-.86-.42-.19-.29-.21-.65-.21-.97,0-.3,0-.71.25-1.01.18-.2.46-.35.83-.35.41,0,.7.2.86.41.2.28.21.62.21.95s-.02.7-.22.99c-.19.26-.51.4-.85.4h0Z" fill="#2278b5" />
+      <path id="g3-110" d="M155.56,13.99c0-.61-.3-.96-1.05-.96-.57,0-.94.31-1.14.68h0v-.68l-1.03.07v.25c.46,0,.53.05.53.39v1.8c0,.3-.07.3-.53.3v.25s.5-.02.8-.02c.26,0,.74.02.8.02v-.25c-.45,0-.53,0-.53-.3v-1.25c0-.74.57-1.08,1.04-1.08s.55.39.55.74v1.59c0,.3-.07.3-.53.3v.25s.5-.02.8-.02c.26,0,.74.02.8.02v-.25c-.45,0-.53,0-.53-.3v-1.56h.02Z" fill="#2278b5" />
+      <path id="g3-1111" d="M160.04,14.61c0-.87-.75-1.63-1.71-1.63s-1.71.75-1.71,1.63.76,1.55,1.71,1.55,1.71-.69,1.71-1.55ZM158.34,15.95c-.26,0-.64-.09-.86-.42-.19-.29-.21-.65-.21-.97,0-.3,0-.71.25-1.01.18-.2.46-.35.83-.35.41,0,.7.2.86.41.2.28.21.62.21.95s-.02.7-.22.99c-.19.26-.51.4-.85.4h0Z" fill="#2278b5" />
+      <path id="g3-114" d="M161.72,14.51c0-.59.28-1.29.94-1.29-.06.05-.11.14-.11.25,0,.23.19.33.31.33.16,0,.33-.11.33-.33,0-.24-.22-.45-.55-.45-.35,0-.74.21-.94.75h0v-.75l-1,.07v.25c.46,0,.53.05.53.39v1.8c0,.3-.07.3-.53.3v.25s.51-.02.8-.02.61.01.91.02v-.25h-.14c-.51,0-.51-.07-.51-.31v-1.02h-.04,0Z" fill="#2278b5" />
+    </g>
+    <g id="donor-tensor-shift">
+      <g>
+        <g>
+          <g>
+            <g>
+              <text transform="translate(128.29 27.39)" font-family="Helvetica" font-size="5px" fill="#030303">
+                <tspan x="0" y="0">‹A›</tspan>
+              </text>
+            </g>
+          </g>
+        </g>
+      </g>
+      <g>
+        <g>
+          <g>
+            <text transform="translate(122.9 36.5)" font-family="Helvetica" font-size="5px" fill="#030303">
+              <tspan x="0" y="0">‹</tspan>
+            </text>
+          </g>
+        </g>
+      </g>
+      <g>
+        <g>
+          <g>
+            <text transform="translate(124.76 36.5)" font-family="Helvetica" font-size="5px" fill="#231f20">
+              <tspan x="0" y="0">R</tspan>
+            </text>
+          </g>
+        </g>
+      </g>
+      <g>
+        <g>
+          <g>
+            <g>
+              <text transform="translate(128.34 37.51)" font-family="Helvetica" font-size="4px" fill="#231f20">
+                <tspan x="0" y="0">AB</tspan>
+              </text>
+            </g>
+          </g>
+        </g>
+      </g>
+      <g>
+        <g>
+          <g>
+            <g>
+              <text transform="translate(133.58 36.5)" font-family="Helvetica" font-size="5px" fill="#030303">
+                <tspan x="0" y="0">›</tspan>
+              </text>
+            </g>
+          </g>
+        </g>
+      </g>
+      <g>
+        <g>
+          <g>
+            <g>
+              <text transform="translate(128.29 45.61)" font-family="Helvetica" font-size="5px" fill="#030303">
+                <tspan x="0" y="0">‹</tspan>
+              </text>
+            </g>
+          </g>
+        </g>
+        <g>
+          <g>
+            <g>
+              <text transform="translate(130.15 45.61)" font-family="Helvetica" font-size="5px" fill="#231f20">
+                <tspan x="0" y="0">B</tspan>
+              </text>
+            </g>
+          </g>
+        </g>
+        <g>
+          <g>
+            <g>
+              <text transform="translate(133.86 45.61)" font-family="Helvetica" font-size="5px" fill="#030303">
+                <tspan x="0" y="0">›</tspan>
+              </text>
+            </g>
+          </g>
+        </g>
+      </g>
+      <g>
+        <g>
+          <g>
+            <g>
+              <text transform="translate(128.29 54.72)" font-family="Helvetica" font-size="5px" fill="#030303">
+                <tspan x="0" y="0">‹</tspan>
+              </text>
+            </g>
+          </g>
+        </g>
+        <g>
+          <g>
+            <g>
+              <text transform="translate(130.15 54.72)" font-family="Helvetica" font-size="5px" fill="#231f20">
+                <tspan x="0" y="0">B</tspan>
+              </text>
+            </g>
+          </g>
+        </g>
+        <g>
+          <g>
+            <g>
+              <text transform="translate(133.86 54.72)" font-family="Helvetica" font-size="5px" fill="#030303">
+                <tspan x="0" y="0">›</tspan>
+              </text>
+            </g>
+          </g>
+        </g>
+      </g>
+      <g>
+        <g>
+          <g>
+            <text transform="translate(122.65 63.83)" font-family="Helvetica" font-size="5px" fill="#030303">
+              <tspan x="0" y="0">‹</tspan>
+            </text>
+          </g>
+        </g>
+      </g>
+      <g>
+        <g>
+          <g>
+            <text transform="translate(124.51 63.83)" font-family="Helvetica" font-size="5px" fill="#231f20">
+              <tspan x="0" y="0">R</tspan>
+            </text>
+          </g>
+        </g>
+      </g>
+      <g>
+        <g>
+          <g>
+            <g>
+              <text transform="translate(128.93 64.85)" font-family="Helvetica" font-size="4px" fill="#231f20">
+                <tspan x="0" y="0">BC</tspan>
+              </text>
+            </g>
+          </g>
+        </g>
+      </g>
+      <g>
+        <g>
+          <g>
+            <g>
+              <text transform="translate(134.26 63.84)" font-family="Helvetica" font-size="5px" fill="#231f20">
+                <tspan x="0" y="0">›</tspan>
+              </text>
+            </g>
+          </g>
+        </g>
+      </g>
+      <g>
+        <g>
+          <g>
+            <g>
+              <text transform="translate(127.99 72.94)" font-family="Helvetica" font-size="5px" fill="#030303">
+                <tspan x="0" y="0">‹</tspan>
+              </text>
+            </g>
+          </g>
+        </g>
+        <g>
+          <g>
+            <g>
+              <text transform="translate(129.84 72.94)" font-family="Helvetica" font-size="5px" fill="#231f20">
+                <tspan x="0" y="0">C</tspan>
+              </text>
+            </g>
+          </g>
+        </g>
+        <g>
+          <g>
+            <g>
+              <text transform="translate(133.87 72.94)" font-family="Helvetica" font-size="5px" fill="#030303">
+                <tspan x="0" y="0">›</tspan>
+              </text>
+            </g>
+          </g>
+        </g>
+      </g>
+      <rect x="120.15" y="18.5" width="52.89" height="59.23" rx="2" ry="2" stroke-miterlimit="10" stroke="#020202" fill="none" stroke-width=".6px" stroke-dasharray="2.39 2.39" />
+    </g>
+  </g>
+  <g id="mosaic-tensor" transform="translate(47.455 110.75)">
+    <rect x="251.69" y="22.49" width="5.7" height="5.7" rx=".9" ry=".9" stroke-miterlimit="10" stroke-width=".9px" stroke="#020202" fill="#d62d28" fill-opacity=".56" />
+    <rect x="251.69" y="31.6" width="5.7" height="5.7" rx=".9" ry=".9" stroke-miterlimit="10" stroke-width=".9px" stroke="#020202" fill-opacity=".6" fill="#d62d28" />
+    <rect x="251.69" y="40.71" width="5.7" height="5.7" rx=".9" ry=".9" stroke-miterlimit="10" stroke-width=".9px" stroke="#020202" fill="#2278b5" fill-opacity=".22" />
+    <rect x="251.69" y="49.83" width="5.7" height="5.7" rx=".9" ry=".9" stroke-miterlimit="10" stroke-width=".9px" stroke="#020202" fill="#d62d28" fill-opacity=".55" />
+    <rect x="251.69" y="58.94" width="5.7" height="5.7" rx=".9" ry=".9" stroke-miterlimit="10" stroke-width=".9px" stroke="#020202" fill="#d62d28" fill-opacity=".5" />
+    <rect x="251.69" y="68.05" width="5.7" height="5.7" rx=".9" ry=".9" stroke-miterlimit="10" stroke-width=".9px" stroke="#020202" fill="#d62d28" fill-opacity=".88" />
+    <rect x="242.58" y="22.49" width="5.7" height="5.7" rx=".9" ry=".9" stroke-miterlimit="10" stroke-width=".9px" stroke="#020202" fill-opacity=".64" fill="#d62d28" />
+    <rect x="242.58" y="31.6" width="5.7" height="5.7" rx=".9" ry=".9" stroke-miterlimit="10" stroke-width=".9px" stroke="#020202" fill="#d62d28" fill-opacity=".8" />
+    <rect x="242.58" y="40.71" width="5.7" height="5.7" rx=".9" ry=".9" stroke-miterlimit="10" stroke-width=".9px" stroke="#020202" fill="#2278b5" fill-opacity=".55" />
+    <rect x="242.58" y="49.83" width="5.7" height="5.7" rx=".9" ry=".9" stroke-miterlimit="10" stroke-width=".9px" stroke="#020202" fill="#d62d28" fill-opacity=".34" />
+    <rect x="242.58" y="58.94" width="5.7" height="5.7" rx=".9" ry=".9" stroke-miterlimit="10" stroke-width=".9px" stroke="#020202" fill="#d62d28" fill-opacity=".88" />
+    <rect x="242.58" y="68.05" width="5.7" height="5.7" rx=".9" ry=".9" stroke-miterlimit="10" stroke-width=".9px" stroke="#020202" fill="#d62d28" fill-opacity=".86" />
+    <rect x="233.47" y="22.49" width="5.7" height="5.7" rx=".9" ry=".9" stroke-miterlimit="10" stroke-width=".9px" stroke="#020202" fill="#d62d28" fill-opacity=".5" />
+    <rect x="233.47" y="31.6" width="5.7" height="5.7" rx=".9" ry=".9" stroke-miterlimit="10" stroke-width=".9px" stroke="#020202" fill="#d62d28" fill-opacity=".28" />
+    <rect x="233.47" y="40.71" width="5.7" height="5.7" rx=".9" ry=".9" stroke-miterlimit="10" stroke-width=".9px" stroke="#020202" fill="#2278b5" fill-opacity=".61" />
+    <rect x="233.47" y="49.83" width="5.7" height="5.7" rx=".9" ry=".9" stroke-miterlimit="10" stroke-width=".9px" stroke="#020202" fill-opacity=".6" fill="#d62d28" />
+    <rect x="233.47" y="58.94" width="5.7" height="5.7" rx=".9" ry=".9" stroke-miterlimit="10" stroke-width=".9px" stroke="#020202" fill="#d62d28" fill-opacity=".82" />
+    <rect x="233.47" y="68.05" width="5.7" height="5.7" rx=".9" ry=".9" stroke-miterlimit="10" stroke-width=".9px" stroke="#020202" fill="#d62d28" fill-opacity=".68" />
+    <rect x="224.36" y="22.49" width="5.7" height="5.7" rx=".9" ry=".9" stroke-miterlimit="10" stroke-width=".9px" stroke="#020202" fill="#d62d28" fill-opacity=".61" />
+    <rect x="224.36" y="31.6" width="5.7" height="5.7" rx=".9" ry=".9" stroke-miterlimit="10" stroke-width=".9px" stroke="#020202" fill="#d62d28" fill-opacity=".66" />
+    <rect x="224.36" y="40.71" width="5.7" height="5.7" rx=".9" ry=".9" stroke-miterlimit="10" stroke-width=".9px" stroke="#020202" fill="#2278b5" fill-opacity=".5" />
+    <rect x="224.36" y="49.83" width="5.7" height="5.7" rx=".9" ry=".9" stroke-miterlimit="10" stroke-width=".9px" stroke="#020202" fill-opacity=".24" fill="#d62d28" />
+    <rect x="224.36" y="58.94" width="5.7" height="5.7" rx=".9" ry=".9" stroke-miterlimit="10" stroke-width=".9px" stroke="#020202" fill="#d62d28" fill-opacity=".25" />
+    <rect x="224.36" y="68.05" width="5.7" height="5.7" rx=".9" ry=".9" stroke-miterlimit="10" stroke-width=".9px" stroke="#020202" fill="#d62d28" fill-opacity=".95" />
+    <g>
+      <g>
+        <g>
+          <g>
+            <text transform="translate(215.14 27.39)" font-family="Helvetica" font-size="5px" fill="#030303">
+              <tspan x="0" y="0">‹A›</tspan>
+            </text>
+          </g>
+        </g>
+      </g>
+    </g>
+    <g>
+      <g>
+        <g>
+          <text transform="translate(209.74 36.5)" font-family="Helvetica" font-size="5px" fill="#030303">
+            <tspan x="0" y="0">‹</tspan>
+          </text>
+        </g>
+      </g>
+    </g>
+    <g>
+      <g>
+        <g>
+          <text transform="translate(211.6 36.5)" font-family="Helvetica" font-size="5px" fill="#231f20">
+            <tspan x="0" y="0">R</tspan>
+          </text>
+        </g>
+      </g>
+    </g>
+    <g>
+      <g>
+        <g>
+          <g>
+            <text transform="translate(215.18 37.51)" font-family="Helvetica" font-size="4px" fill="#231f20">
+              <tspan x="0" y="0">AB</tspan>
+            </text>
+          </g>
+        </g>
+      </g>
+    </g>
+    <g>
+      <g>
+        <g>
+          <g>
+            <text transform="translate(220.43 36.5)" font-family="Helvetica" font-size="5px" fill="#030303">
+              <tspan x="0" y="0">›</tspan>
+            </text>
+          </g>
+        </g>
+      </g>
+    </g>
+    <g>
+      <g>
+        <g>
+          <g>
+            <text transform="translate(215.14 45.61)" font-family="Helvetica" font-size="5px" fill="#030303">
+              <tspan x="0" y="0">‹</tspan>
+            </text>
+          </g>
+        </g>
+      </g>
+      <g>
+        <g>
+          <g>
+            <text transform="translate(216.99 45.61)" font-family="Helvetica" font-size="5px" fill="#231f20">
+              <tspan x="0" y="0">B</tspan>
+            </text>
+          </g>
+        </g>
+      </g>
+      <g>
+        <g>
+          <g>
+            <text transform="translate(220.7 45.61)" font-family="Helvetica" font-size="5px" fill="#030303">
+              <tspan x="0" y="0">›</tspan>
+            </text>
+          </g>
+        </g>
+      </g>
+    </g>
+    <g>
+      <g>
+        <g>
+          <g>
+            <text transform="translate(215.14 54.72)" font-family="Helvetica" font-size="5px" fill="#030303">
+              <tspan x="0" y="0">‹</tspan>
+            </text>
+          </g>
+        </g>
+      </g>
+      <g>
+        <g>
+          <g>
+            <text transform="translate(216.99 54.72)" font-family="Helvetica" font-size="5px" fill="#231f20">
+              <tspan x="0" y="0">B</tspan>
+            </text>
+          </g>
+        </g>
+      </g>
+      <g>
+        <g>
+          <g>
+            <text transform="translate(220.7 54.72)" font-family="Helvetica" font-size="5px" fill="#030303">
+              <tspan x="0" y="0">›</tspan>
+            </text>
+          </g>
+        </g>
+      </g>
+    </g>
+    <g>
+      <g>
+        <g>
+          <text transform="translate(209.49 63.83)" font-family="Helvetica" font-size="5px" fill="#030303">
+            <tspan x="0" y="0">‹</tspan>
+          </text>
+        </g>
+      </g>
+    </g>
+    <g>
+      <g>
+        <g>
+          <text transform="translate(211.35 63.83)" font-family="Helvetica" font-size="5px" fill="#231f20">
+            <tspan x="0" y="0">R</tspan>
+          </text>
+        </g>
+      </g>
+    </g>
+    <g>
+      <g>
+        <g>
+          <g>
+            <text transform="translate(215.77 64.85)" font-family="Helvetica" font-size="4px" fill="#231f20">
+              <tspan x="0" y="0">BC</tspan>
+            </text>
+          </g>
+        </g>
+      </g>
+    </g>
+    <g>
+      <g>
+        <g>
+          <g>
+            <text transform="translate(221.1 63.84)" font-family="Helvetica" font-size="5px" fill="#030303">
+              <tspan x="0" y="0">›</tspan>
+            </text>
+          </g>
+        </g>
+      </g>
+    </g>
+    <g>
+      <g>
+        <g>
+          <g>
+            <text transform="translate(214.83 72.94)" font-family="Helvetica" font-size="5px" fill="#030303">
+              <tspan x="0" y="0">‹</tspan>
+            </text>
+          </g>
+        </g>
+      </g>
+      <g>
+        <g>
+          <g>
+            <text transform="translate(216.69 72.94)" font-family="Helvetica" font-size="5px" fill="#231f20">
+              <tspan x="0" y="0">C</tspan>
+            </text>
+          </g>
+        </g>
+      </g>
+      <g>
+        <g>
+          <g>
+            <text transform="translate(220.71 72.94)" font-family="Helvetica" font-size="5px" fill="#030303">
+              <tspan x="0" y="0">›</tspan>
+            </text>
+          </g>
+        </g>
+      </g>
+    </g>
+    <rect x="206.99" y="18.5" width="52.89" height="59.23" rx="2" ry="2" stroke-miterlimit="10" stroke="#020202" fill="none" stroke-width=".6px" stroke-dasharray="2.39 2.39" />
+    <g id="b-mosaic-label-scaled">
+      <path id="g0-652" d="M223.83,7.91c-.11-.26-.22-.26-.4-.26-.28,0-.33.07-.39.26l-2.48,6c-.06.15-.09.23-.85.23h-.21v.46c.37,0,.86-.02,1.16-.02.39,0,.95,0,1.31.02v-.46s-.89,0-.89-.12c0,0,.02-.11.04-.12l.5-1.2h2.68l.6,1.45h-.95v.46c.37-.02,1.32-.02,1.75-.02.4,0,1.27,0,1.62.02v-.46h-.96l-2.55-6.23h.01ZM222.98,9.43l1.14,2.78h-2.28l1.14-2.78Z" fill="#7f59a1" />
+      <path id="g3-109" d="M233.49,13.98c0-.61-.3-.96-1.05-.96-.55,0-.92.3-1.11.65-.14-.5-.51-.65-1.03-.65-.57,0-.94.31-1.14.68h0v-.68l-1.03.07v.25c.46,0,.53.05.53.39v1.8c0,.3-.07.3-.53.3v.25s.5-.02.8-.02c.26,0,.74.02.8.02v-.25c-.45,0-.53,0-.53-.3v-1.25c0-.74.57-1.08,1.04-1.08.49,0,.55.39.55.74v1.59c0,.3-.07.3-.53.3v.25s.5-.02.8-.02c.26,0,.74.02.8.02v-.25c-.45,0-.53,0-.53-.3v-1.25c0-.74.57-1.08,1.04-1.08.49,0,.55.39.55.74v1.59c0,.3-.07.3-.53.3v.25s.5-.02.8-.02c.26,0,.74.02.8.02v-.25c-.45,0-.53,0-.53-.3v-1.56h0Z" fill="#7f59a1" />
+      <path id="g3-1114" d="M237.98,14.61c0-.87-.75-1.63-1.71-1.63s-1.71.75-1.71,1.63.76,1.55,1.71,1.55,1.71-.69,1.71-1.55ZM236.29,15.95c-.26,0-.64-.09-.86-.42-.19-.29-.21-.65-.21-.97,0-.3,0-.71.25-1.01.18-.2.46-.35.83-.35.41,0,.7.2.86.41.2.28.21.62.21.95s-.02.7-.22.99c-.19.26-.51.4-.85.4h0Z" fill="#7f59a1" />
+      <path id="g3-115" d="M240.9,13.17c0-.11,0-.19-.1-.19-.04,0-.05,0-.14.09-.01,0-.09.07-.13.1-.21-.15-.48-.19-.74-.19-1,0-1.24.52-1.24.87,0,.23.1.4.26.55.26.23.53.28.96.35.35.06.91.16.91.62,0,.28-.19.59-.86.59s-.91-.44-1.04-.91c-.02-.09-.02-.11-.13-.11-.11,0-.11.05-.11.19v.86c0,.11,0,.19.1.19.06,0,.2-.15.34-.3.31.29.69.3.85.3.91,0,1.24-.49,1.24-.99,0-.26-.11-.47-.3-.64-.26-.25-.59-.3-.83-.34-.56-.1-1.01-.19-1.01-.55,0-.23.19-.5.85-.5.81,0,.85.56.86.76,0,.07.09.07.11.07.11,0,.11-.05.11-.19v-.65h.01Z" fill="#7f59a1" />
+      <path id="g3-97" d="M244.54,14.22c0-.38,0-.64-.33-.89-.29-.24-.62-.35-1.04-.35-.66,0-1.12.25-1.12.68,0,.23.15.34.34.34s.33-.14.33-.33c0-.11-.05-.26-.25-.33.25-.17.65-.17.7-.17.39,0,.81.26.81.85v.21c-.39.01-.85.04-1.35.23-.62.23-.83.61-.83.92,0,.6.72.78,1.23.78.56,0,.89-.31,1.04-.59.02.29.21.55.54.55.01,0,.69,0,.69-.66v-.39h-.24v.38c0,.07,0,.4-.26.4s-.26-.33-.26-.41v-1.23h.01ZM243.99,15.11c0,.68-.59.86-.9.86-.35,0-.69-.24-.69-.57,0-.39.34-.92,1.59-.97,0,0,0,.69,0,.69Z" fill="#7f59a1" />
+      <path id="g3-105" d="M246.88,11.8c0-.2-.16-.4-.4-.4-.21,0-.4.16-.4.4,0,.25.2.4.4.4.22,0,.4-.17.4-.4ZM245.8,13.1v.25c.44,0,.5.04.5.39v1.81c0,.3-.07.3-.53.3v.25s.5-.02.77-.02c.25,0,.5,0,.74.02v-.25c-.4,0-.48,0-.48-.29v-2.54l-1.03.07h.01Z" fill="#7f59a1" />
+      <path id="g3-991" d="M250.36,13.31c-.13.05-.2.16-.2.31,0,.19.14.33.33.33s.34-.11.34-.34c0-.62-.97-.62-1.16-.62-1.05,0-1.7.8-1.7,1.6,0,.87.75,1.58,1.66,1.58,1.04,0,1.29-.83,1.29-.91s-.09-.09-.11-.09c-.09,0-.1.02-.14.11-.15.44-.53.65-.95.65-.48,0-1.11-.35-1.11-1.36,0-.89.44-1.37,1.07-1.37.09,0,.42,0,.68.1v.02h.01Z" fill="#7f59a1" />
+    </g>
+  </g>
+  <g id="control-prompt-A-R1-B-R2-C">
+    <text x="127.16499999999999" y="108.35" font-family="Helvetica" font-size="7.2" font-weight="bold" fill="#d52b29" text-anchor="middle">A</text>
+    <text x="151.10999999999999" y="108.35" font-family="Helvetica" font-size="7.2" font-weight="bold" fill="#d52b29" text-anchor="middle">B</text>
+    <text x="175.055" y="108.35" font-family="Helvetica" font-size="7.2" font-weight="bold" fill="#d52b29" text-anchor="middle">C</text>
+    <g id="prompt-arrow-133.665-144.60999999999999">
+      <line x1="133.665" y1="105.75" x2="141.91" y2="105.75" stroke="#231f20" stroke-width="1" />
+      <path d="M144.60999999999999,105.75 l-3,-1.55 v3.1 Z" fill="#231f20" />
+    </g>
+    <g id="relation-1-139.1375-102.55">
+      <text x="137.9375" y="102.55" font-family="Helvetica" font-size="5" font-weight="normal" fill="#221f1f" text-anchor="middle" font-style="italic">R</text>
+      <text x="140.6375" y="103.64999999999999" font-family="Helvetica" font-size="3.4000000000000004" font-weight="normal" fill="#221f1f" text-anchor="middle">1</text>
+    </g>
+    <g id="prompt-arrow-157.60999999999999-168.555">
+      <line x1="157.60999999999999" y1="105.75" x2="165.85500000000002" y2="105.75" stroke="#231f20" stroke-width="1" />
+      <path d="M168.555,105.75 l-3,-1.55 v3.1 Z" fill="#231f20" />
+    </g>
+    <g id="relation-2-163.08249999999998-102.55">
+      <text x="161.8825" y="102.55" font-family="Helvetica" font-size="5" font-weight="normal" fill="#221f1f" text-anchor="middle" font-style="italic">R</text>
+      <text x="164.58249999999998" y="103.64999999999999" font-family="Helvetica" font-size="3.4000000000000004" font-weight="normal" fill="#221f1f" text-anchor="middle">2</text>
+    </g>
+  </g>
+  <g id="donor-prompt-D-R1-E-R2-F">
+    <text x="192.055" y="108.35" font-family="Helvetica" font-size="7.2" font-weight="bold" fill="#2278b5" text-anchor="middle">D</text>
+    <text x="216.0" y="108.35" font-family="Helvetica" font-size="7.2" font-weight="bold" fill="#2278b5" text-anchor="middle">E</text>
+    <text x="239.945" y="108.35" font-family="Helvetica" font-size="7.2" font-weight="bold" fill="#2278b5" text-anchor="middle">F</text>
+    <g id="prompt-arrow-198.555-209.5">
+      <line x1="198.555" y1="105.75" x2="206.8" y2="105.75" stroke="#231f20" stroke-width="1" />
+      <path d="M209.5,105.75 l-3,-1.55 v3.1 Z" fill="#231f20" />
+    </g>
+    <g id="relation-1-204.0275-102.55">
+      <text x="202.82750000000001" y="102.55" font-family="Helvetica" font-size="5" font-weight="normal" fill="#221f1f" text-anchor="middle" font-style="italic">R</text>
+      <text x="205.5275" y="103.64999999999999" font-family="Helvetica" font-size="3.4000000000000004" font-weight="normal" fill="#221f1f" text-anchor="middle">1</text>
+    </g>
+    <g id="prompt-arrow-222.5-233.445">
+      <line x1="222.5" y1="105.75" x2="230.745" y2="105.75" stroke="#231f20" stroke-width="1" />
+      <path d="M233.445,105.75 l-3,-1.55 v3.1 Z" fill="#231f20" />
+    </g>
+    <g id="relation-2-227.9725-102.55">
+      <text x="226.7725" y="102.55" font-family="Helvetica" font-size="5" font-weight="normal" fill="#221f1f" text-anchor="middle" font-style="italic">R</text>
+      <text x="229.4725" y="103.64999999999999" font-family="Helvetica" font-size="3.4000000000000004" font-weight="normal" fill="#221f1f" text-anchor="middle">2</text>
+    </g>
+  </g>
+</svg>

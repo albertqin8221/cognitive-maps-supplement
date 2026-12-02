@@ -23,6 +23,17 @@ const dialog = document.querySelector('#plot-dialog');
 const content = document.querySelector('#dialog-content');
 const modelLabels = new Map(Array.from(model.options, option => [option.value, option.textContent]));
 const svgNamespace = 'http://www.w3.org/2000/svg';
+const explanations = Array.from(document.querySelectorAll('.explanation'));
+const explanationLoads = new Map();
+function prepareExplanation(figure) {
+  if (!explanationLoads.has(figure)) {
+    const section = document.querySelector('#explanation-' + figure);
+    const promise = Promise.all(Array.from(section.querySelectorAll('img'), image => image.decode()));
+    explanationLoads.set(figure, promise);
+    promise.catch(() => explanationLoads.delete(figure));
+  }
+  return explanationLoads.get(figure);
+}
 let summaryRequest = 0;
 let plotRequest = 0;
 let selectedTrigger = null;
@@ -161,18 +172,22 @@ async function showSummary() {
   const figure = experiment.value;
   const allModels = model.value === 'all';
   const id = figure + (allModels ? '/tasks_by_models' : '/tasks_by_queries/' + model.value);
-  canvas.replaceChildren();
+  // Keep the existing view until the new SVG and explanatory images are ready.
+  // Cached switches finish without showing a loading message or a blank frame.
   canvas.setAttribute('aria-busy', 'true');
-  status.textContent = 'Loading figure…';
-  document.querySelector('#figure-label').textContent = 'Figure S' + (Number(figure.slice(-1)) + 7) + '.';
-  document.querySelector('#figure-notes').textContent = figure === 'figure_2' && !allModels
-    ? '* Biology tasks use semantically equivalent replacement queries.'
-    : figure === 'figure_3'
-      ? (allModels ? 'The two equality tasks have uninformative queries and are omitted from this summary.' :
-        '* Biology tasks use semantically equivalent replacement queries. † Equality-task queries are uninformative and are excluded from the scalar summary.')
-      : '';
+  canvas.inert = true;
+  status.textContent = '';
+  status.classList.remove('loading');
+  const loadingTimer = setTimeout(() => {
+    if (request === summaryRequest) {
+      status.classList.add('loading');
+      status.textContent = 'Loading figure…';
+    }
+  }, 400);
   try {
-    const source = await loadSummary(id);
+    const [source] = await Promise.all([
+      loadSummary(id), prepareExplanation(figure), document.fonts.ready
+    ]);
     if (request !== summaryRequest) return;
     const parsed = new DOMParser().parseFromString(source, 'image/svg+xml');
     if (parsed.querySelector('parsererror')) throw new Error('The summary could not be read.');
@@ -189,19 +204,30 @@ async function showSummary() {
     const relativeWidth = data.dimensions[id].width / reference;
     canvas.style.width = (64.6875 * relativeWidth) + '%';
     canvas.style.minWidth = (31.05 * relativeWidth) + 'rem';
-    canvas.appendChild(svg);
+    canvas.replaceChildren(svg);
     addHitTargets(svg, summaries.get(id));
+    explanations.forEach(section => { section.hidden = section.id !== 'explanation-' + figure; });
+    document.querySelector('#figure-notes').textContent = figure === 'figure_2' && !allModels
+      ? '* Biology tasks use semantically equivalent replacement queries.'
+      : figure === 'figure_3'
+        ? (allModels ? 'The two equality tasks have uninformative queries and are omitted from this summary.' :
+          '* Biology tasks use semantically equivalent replacement queries. † Equality-task queries are uninformative and are excluded from the scalar summary.')
+        : '';
     status.textContent = '';
   } catch (error) {
     if (request !== summaryRequest) return;
-    canvas.replaceChildren();
-    status.textContent = 'This figure could not be loaded. ';
+    status.textContent = 'This figure could not be loaded. Previous results, if any, remain displayed. ';
     const retry = document.createElement('button');
     retry.type = 'button'; retry.textContent = 'Try again';
     retry.addEventListener('click', showSummary); status.appendChild(retry);
     console.error(error);
   } finally {
-    if (request === summaryRequest) canvas.setAttribute('aria-busy', 'false');
+    clearTimeout(loadingTimer);
+    if (request === summaryRequest) {
+      canvas.setAttribute('aria-busy', 'false');
+      canvas.inert = false;
+      status.classList.remove('loading');
+    }
   }
 }
 

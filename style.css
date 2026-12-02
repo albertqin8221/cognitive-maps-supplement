@@ -6,7 +6,7 @@ body { max-width: 76rem; padding: 2.5rem 2rem; }
 .page-header { text-align: center; margin: 0 auto 2rem; max-width: 68rem; }
 h1 { font-size: clamp(1.25rem, 2.2vw, 1.65rem); line-height: 1.4; }
 .work-in-progress { margin: .35rem 0 0; font-size: .875rem; font-weight: normal; color: #666; text-align: center; }
-.experiment-controls, #summary-caption, .status { max-width: 58rem; margin-left: auto; margin-right: auto; }
+.experiment-controls, .explanation, #summary-caption, .status { max-width: 58rem; margin-left: auto; margin-right: auto; }
 .experiment-controls { margin-top: 0; margin-bottom: 2rem; }
 .control-row { display: grid; grid-template-columns: 10rem minmax(0, 1fr); align-items: center; gap: 1rem; margin: .8rem 0; }
 label { font-size: 1.05rem; }
@@ -18,8 +18,19 @@ select {
   background-repeat: no-repeat; background-position: right .8rem center;
 }
 select:focus-visible, button:focus-visible, a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
-.description { font-style: italic; margin-top: 1.3rem; }
-figure { margin: 0; }
+/* One physical scale for every explanatory SVG, with horizontal scrolling
+   on small screens rather than shrinking individual diagrams inconsistently. */
+.explanation { --panel-reference-width: clamp(46rem, calc(100vw - 4rem), 58rem); }
+.explanation[hidden] { display: none; }
+.explanation p, .results-controls p { text-align: left; }
+.explanation math { font-size: 1em; }
+.explanatory-panel-scroll { overflow-x: auto; margin: 1.4rem 0 1.8rem; }
+.explanatory-panel { display: block; width: calc(var(--panel-reference-width) * var(--panel-width-ratio)); max-width: none; height: auto; margin-inline: auto; }
+.results-controls { margin-top: 1.5rem; }
+.summary-canvas[aria-busy="true"] { pointer-events: none; }
+/* Keep delayed loading feedback from shifting the layout. */
+.status.loading { position: absolute; left: 0; right: 0; top: 0; margin-block: 0; color: #666; background: #fff; width: fit-content; padding-inline: .5rem; }
+figure { position: relative; margin: 0; }
 figcaption { text-align: left; margin-top: 1.2rem; font-size: 1rem; }
 #summary-caption::before { content: none; }
 .figure-notes { display: block; margin-top: .4rem; font-size: .875rem; }

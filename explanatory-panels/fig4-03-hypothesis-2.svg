@@ -1,0 +1,451 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:ns1="http://www.w3.org/1999/xlink" id="fig4-03-hypothesis-2" width="413.625" height="72.5" viewBox="9.375 107.875 413.625 72.5" version="1.1">
+  <title>Fig. 4 · Second hypothesis · Expected outcomes</title>
+  <g transform="translate(-24.0000 0.0000)">
+    <g>
+      <g transform="translate(34.2500 14.0000)">
+        <g id="artwork">
+          <g transform="translate(-16.0000 -9.5000)">
+            <g>
+              <rect x="32.66" y="118.16" width="35.54" height="8" rx=".8" ry=".8" fill="#ccc" />
+              <rect x="32.66" y="127.33" width="35.54" height="17.29" rx="1.17" ry="1.17" fill="#ccc" />
+              <rect x="32.71" y="154.49" width="35.44" height="17.29" rx="1.17" ry="1.17" fill="#ccc" />
+              <rect x="61.24" y="119.31" width="5.7" height="5.7" rx=".9" ry=".9" stroke-miterlimit="10" stroke-width=".9px" stroke="#020202" fill="#eb857b" />
+              <rect x="61.24" y="128.42" width="5.7" height="5.7" rx=".9" ry=".9" fill="#e97d72" stroke-miterlimit="10" stroke-width=".9px" stroke="#020202" />
+              <rect x="61.24" y="137.54" width="5.7" height="5.7" rx=".9" ry=".9" stroke-miterlimit="10" stroke-width=".9px" stroke="#020202" fill="#f6cecb" />
+              <rect x="61.24" y="146.65" width="5.7" height="5.7" rx=".9" ry=".9" stroke-miterlimit="10" stroke-width=".9px" stroke="#020202" fill="#eb867d" />
+              <rect x="52.13" y="119.31" width="5.7" height="5.7" rx=".9" ry=".9" stroke-miterlimit="10" stroke-width=".9px" stroke="#020202" fill="#ea7668" />
+              <rect x="52.13" y="128.42" width="5.7" height="5.7" rx=".9" ry=".9" stroke-miterlimit="10" stroke-width=".9px" stroke="#020202" fill="#e25249" />
+              <rect x="52.13" y="137.54" width="5.7" height="5.7" rx=".9" ry=".9" stroke-miterlimit="10" stroke-width=".9px" stroke="#020202" fill="#eb867d" />
+              <rect x="52.13" y="146.65" width="5.7" height="5.7" rx=".9" ry=".9" stroke-miterlimit="10" stroke-width=".9px" stroke="#020202" fill="#f0b6ae" />
+              <rect x="43.01" y="119.31" width="5.7" height="5.7" rx=".9" ry=".9" stroke-miterlimit="10" stroke-width=".9px" stroke="#020202" fill="#ec9489" />
+              <rect x="43.01" y="128.42" width="5.7" height="5.7" rx=".9" ry=".9" stroke-miterlimit="10" stroke-width=".9px" stroke="#020202" fill="#f5c3bd" />
+              <rect x="43.01" y="137.54" width="5.7" height="5.7" rx=".9" ry=".9" stroke-miterlimit="10" stroke-width=".9px" stroke="#020202" fill="#e97b6f" />
+              <rect x="43.01" y="146.65" width="5.7" height="5.7" rx=".9" ry=".9" fill="#e97d72" stroke-miterlimit="10" stroke-width=".9px" stroke="#020202" />
+              <rect x="33.9" y="119.31" width="5.7" height="5.7" rx=".9" ry=".9" stroke-miterlimit="10" stroke-width=".9px" stroke="#020202" fill="#e97b6f" />
+              <rect x="33.9" y="128.42" width="5.7" height="5.7" rx=".9" ry=".9" stroke-miterlimit="10" stroke-width=".9px" stroke="#020202" fill="#e87064" />
+              <rect x="33.9" y="137.54" width="5.7" height="5.7" rx=".9" ry=".9" stroke-miterlimit="10" stroke-width=".9px" stroke="#020202" fill="#ec9489" />
+              <rect x="33.9" y="146.65" width="5.7" height="5.7" rx=".9" ry=".9" stroke-miterlimit="10" stroke-width=".9px" stroke="#020202" fill="#f6cbc5" />
+              <rect x="16.54" y="115.32" width="52.89" height="59.23" rx="1.85" ry="1.85" stroke-miterlimit="10" stroke="#020202" fill="none" stroke-dasharray="2.21 2.21" stroke-width=".6px" />
+              <line x1="68.15" y1="163.29" x2="74.15" y2="163.29" stroke-miterlimit="10" fill="none" stroke-width=".5px" stroke="#221f1f" />
+              <g id="panel-c-symbolic-row-labels2" isolation="isolate">
+                <g isolation="isolate">
+                  <g isolation="isolate">
+                    <g isolation="isolate">
+                      <g isolation="isolate">
+                        <text transform="translate(24.68 124.21)" isolation="isolate" font-family="Helvetica" fill="#030303" font-size="5px">
+                          <tspan x="0" y="0">‹A›</tspan>
+                        </text>
+                      </g>
+                    </g>
+                  </g>
+                </g>
+                <g isolation="isolate">
+                  <g isolation="isolate">
+                    <g isolation="isolate">
+                      <g isolation="isolate">
+                        <text transform="translate(19.29 133.32)" isolation="isolate" font-family="Helvetica" fill="#030303" font-size="5px">
+                          <tspan x="0" y="0">‹</tspan>
+                        </text>
+                      </g>
+                    </g>
+                  </g>
+                </g>
+                <g isolation="isolate">
+                  <g isolation="isolate">
+                    <g isolation="isolate">
+                      <g isolation="isolate">
+                        <text transform="translate(21.14 133.32)" isolation="isolate" font-family="Helvetica" fill="#221f1f" font-size="5px">
+                          <tspan x="0" y="0">R</tspan>
+                        </text>
+                      </g>
+                    </g>
+                  </g>
+                </g>
+                <g isolation="isolate">
+                  <g isolation="isolate">
+                    <g isolation="isolate">
+                      <g isolation="isolate">
+                        <text transform="translate(24.73 134.33)" isolation="isolate" font-family="Helvetica" font-size="4px" fill="#221f1f">
+                          <tspan x="0" y="0">AB</tspan>
+                        </text>
+                      </g>
+                    </g>
+                  </g>
+                </g>
+                <g isolation="isolate">
+                  <g isolation="isolate">
+                    <g isolation="isolate">
+                      <g isolation="isolate">
+                        <text transform="translate(29.97 133.32)" isolation="isolate" font-family="Helvetica" fill="#030303" font-size="5px">
+                          <tspan x="0" y="0">›</tspan>
+                        </text>
+                      </g>
+                    </g>
+                  </g>
+                </g>
+                <g isolation="isolate">
+                  <g isolation="isolate">
+                    <g isolation="isolate">
+                      <g isolation="isolate">
+                        <text transform="translate(24.68 142.44)" isolation="isolate" font-family="Helvetica" fill="#030303" font-size="5px">
+                          <tspan x="0" y="0">‹B›</tspan>
+                        </text>
+                      </g>
+                    </g>
+                  </g>
+                </g>
+                <g isolation="isolate">
+                  <g isolation="isolate">
+                    <g isolation="isolate">
+                      <g isolation="isolate">
+                        <text transform="translate(24.68 151.55)" isolation="isolate" font-family="Helvetica" fill="#030303" font-size="5px">
+                          <tspan x="0" y="0">‹B›</tspan>
+                        </text>
+                      </g>
+                    </g>
+                  </g>
+                </g>
+                <g isolation="isolate">
+                  <g isolation="isolate">
+                    <g isolation="isolate">
+                      <g isolation="isolate">
+                        <text transform="translate(19.29 160.65)" isolation="isolate" font-family="Helvetica" fill="#030303" font-size="5px">
+                          <tspan x="0" y="0">‹</tspan>
+                        </text>
+                      </g>
+                    </g>
+                  </g>
+                </g>
+                <g isolation="isolate">
+                  <g isolation="isolate">
+                    <g isolation="isolate">
+                      <g isolation="isolate">
+                        <text transform="translate(21.14 160.65)" isolation="isolate" font-family="Helvetica" fill="#221f1f" font-size="5px">
+                          <tspan x="0" y="0">R</tspan>
+                        </text>
+                      </g>
+                    </g>
+                  </g>
+                </g>
+                <g isolation="isolate">
+                  <g isolation="isolate">
+                    <g isolation="isolate">
+                      <g isolation="isolate">
+                        <text transform="translate(24.73 161.67)" isolation="isolate" font-family="Helvetica" font-size="4px" fill="#221f1f">
+                          <tspan x="0" y="0">BC</tspan>
+                        </text>
+                      </g>
+                    </g>
+                  </g>
+                </g>
+                <g isolation="isolate">
+                  <g isolation="isolate">
+                    <g isolation="isolate">
+                      <g isolation="isolate">
+                        <text transform="translate(29.97 160.65)" isolation="isolate" font-family="Helvetica" fill="#030303" font-size="5px">
+                          <tspan x="0" y="0">›</tspan>
+                        </text>
+                      </g>
+                    </g>
+                  </g>
+                </g>
+                <g isolation="isolate">
+                  <g isolation="isolate">
+                    <g isolation="isolate">
+                      <g isolation="isolate">
+                        <text transform="translate(24.68 169.76)" isolation="isolate" font-family="Helvetica" fill="#030303" font-size="5px">
+                          <tspan x="0" y="0">‹C›</tspan>
+                        </text>
+                      </g>
+                    </g>
+                  </g>
+                </g>
+              </g>
+              <line x1="68.2" y1="135.98" x2="74.2" y2="135.98" stroke-miterlimit="10" fill="none" stroke-width=".5px" stroke="#221f1f" />
+              <line x1="68.2" y1="122.16" x2="74.2" y2="122.16" stroke-miterlimit="10" fill="none" stroke-width=".5px" stroke="#221f1f" />
+              <path d="M79.5,119.76l2.25,4.16h-4.5l2.25-4.16M79.65,119.46c-.05-.08-.06-.13-.15-.13-.07,0-.1.02-.15.14l-2.41,4.45c-.06.09-.06.1-.06.13,0,.14.14.14.24.14h4.74c.11,0,.24,0,.24-.14l-.04-.11-2.42-4.48" stroke-miterlimit="10" fill="#231f20" stroke="#040404" stroke-width=".25px" />
+              <rect x="33.9" y="155.76" width="5.7" height="5.7" rx=".9" ry=".9" stroke-miterlimit="10" stroke-width=".9px" stroke="#030303" fill="#c7ddec" />
+              <rect x="43.01" y="155.76" width="5.7" height="5.7" rx=".9" ry=".9" stroke-miterlimit="10" stroke-width=".9px" stroke="#030303" fill="#4a91c2" />
+              <rect x="52.12" y="155.76" width="5.7" height="5.7" rx=".9" ry=".9" stroke-miterlimit="10" stroke-width=".9px" stroke="#030303" fill="#3b89bf" />
+              <rect x="61.24" y="155.76" width="5.7" height="5.7" rx=".9" ry=".9" stroke-miterlimit="10" stroke-width=".9px" stroke="#030303" fill="#8fbbda" />
+              <rect x="33.9" y="164.87" width="5.7" height="5.7" rx=".9" ry=".9" stroke-miterlimit="10" stroke-width=".9px" stroke="#030303" fill="#2c7fba" />
+              <rect x="43.01" y="164.87" width="5.7" height="5.7" rx=".9" ry=".9" stroke-miterlimit="10" stroke-width=".9px" fill="#69a4cc" stroke="#030303" />
+              <rect x="52.12" y="164.87" width="5.7" height="5.7" rx=".9" ry=".9" stroke-miterlimit="10" stroke-width=".9px" stroke="#030303" fill="#408cbf" />
+              <rect x="61.24" y="164.87" width="5.7" height="5.7" rx=".9" ry=".9" stroke-miterlimit="10" stroke-width=".9px" stroke="#030303" fill="#3b89bf" />
+              <g id="bottom-right-mosaic-label1">
+                <path id="bottom-right-mosaic-label-11" d="M33.67,104.69c-.11-.26-.22-.26-.4-.26-.28,0-.32.07-.39.26l-2.47,6c-.06.15-.09.22-.85.22h-.21v.46c.38,0,.86-.03,1.16-.03.39,0,.95,0,1.31.03v-.46s-.89,0-.89-.13c0,0,.03-.11.04-.13l.5-1.2h2.67l.6,1.45h-.95v.46c.38-.03,1.32-.03,1.75-.03.4,0,1.28,0,1.63.03v-.46h-.96l-2.55-6.22h.01ZM32.83,106.21l1.14,2.78h-2.28l1.14-2.78Z" fill="#7f59a1" />
+                <path id="bottom-right-mosaic-label-21" d="M43.35,110.76c0-.61-.3-.96-1.05-.96-.55,0-.93.3-1.11.65-.14-.5-.51-.65-1.03-.65-.58,0-.94.31-1.14.67h0v-.67l-1.03.07v.25c.46,0,.52.05.52.39v1.8c0,.3-.07.3-.52.3v.25s.5-.03.8-.03c.26,0,.74.03.8.03v-.25c-.45,0-.52,0-.52-.3v-1.25c0-.74.58-1.08,1.04-1.08.49,0,.55.39.55.74v1.59c0,.3-.07.3-.52.3v.25s.5-.03.8-.03c.26,0,.74.03.8.03v-.25c-.45,0-.52,0-.52-.3v-1.25c0-.74.58-1.08,1.04-1.08.49,0,.55.39.55.74v1.59c0,.3-.07.3-.52.3v.25s.5-.03.8-.03c.26,0,.74.03.8.03v-.25c-.45,0-.52,0-.52-.3v-1.56h0Z" fill="#7f59a1" />
+                <path id="bottom-right-mosaic-label-31" d="M47.85,111.39c0-.87-.75-1.63-1.71-1.63s-1.71.75-1.71,1.63.76,1.55,1.71,1.55,1.71-.69,1.71-1.55ZM46.13,112.72c-.26,0-.64-.09-.86-.42-.19-.29-.21-.65-.21-.97,0-.3,0-.71.25-1.01.17-.2.46-.35.83-.35.41,0,.7.2.86.41.2.28.21.62.21.95s-.03.7-.22.99c-.19.26-.51.4-.85.4h0Z" fill="#7f59a1" />
+                <path id="bottom-right-mosaic-label-41" d="M50.77,109.95c0-.11,0-.19-.1-.19-.04,0-.05,0-.14.09,0,0-.09.07-.13.1-.21-.15-.48-.19-.74-.19-1,0-1.24.52-1.24.87,0,.22.1.4.26.55.26.22.52.28.96.35.35.06.91.16.91.62,0,.28-.19.59-.86.59s-.91-.44-1.04-.91c-.03-.09-.03-.11-.13-.11-.11,0-.11.05-.11.19v.86c0,.11,0,.19.1.19.06,0,.2-.15.34-.3.31.29.69.3.85.3.91,0,1.24-.49,1.24-.99,0-.26-.11-.48-.3-.64-.26-.25-.59-.3-.83-.34-.56-.1-1.01-.19-1.01-.55,0-.22.19-.5.85-.5.81,0,.85.56.86.76,0,.07.09.07.11.07.11,0,.11-.05.11-.19v-.65h.01Z" fill="#7f59a1" />
+                <path id="bottom-right-mosaic-label-51" d="M54.4,111c0-.38,0-.64-.32-.89-.29-.24-.62-.35-1.04-.35-.66,0-1.12.25-1.12.67,0,.22.15.34.34.34s.32-.14.32-.32c0-.11-.05-.26-.25-.32.25-.17.65-.17.7-.17.39,0,.81.26.81.85v.21c-.39.01-.85.04-1.35.22-.62.22-.83.61-.83.93,0,.6.73.77,1.22.77.56,0,.89-.31,1.04-.59.03.29.21.55.54.55,0,0,.69,0,.69-.66v-.39h-.24v.38c0,.07,0,.4-.26.4s-.26-.32-.26-.41v-1.22h.01ZM53.85,111.89c0,.67-.59.86-.9.86-.35,0-.69-.24-.69-.58,0-.39.34-.93,1.59-.97v.69Z" fill="#7f59a1" />
+                <path id="bottom-right-mosaic-label-61" d="M56.73,108.57c0-.2-.16-.4-.4-.4-.21,0-.4.16-.4.4,0,.25.2.4.4.4.22,0,.4-.17.4-.4ZM55.67,109.87v.25c.44,0,.5.04.5.39v1.81c0,.3-.07.3-.52.3v.25s.5-.03.77-.03c.25,0,.5,0,.74.03v-.25c-.4,0-.48,0-.48-.29v-2.54l-1.03.07h.01Z" fill="#7f59a1" />
+                <path id="bottom-right-mosaic-label-71" d="M60.22,110.09c-.13.05-.2.16-.2.31,0,.19.14.32.32.32s.34-.11.34-.34c0-.62-.97-.62-1.16-.62-1.05,0-1.7.8-1.7,1.6,0,.87.75,1.57,1.66,1.57,1.04,0,1.29-.83,1.29-.91s-.09-.09-.11-.09c-.09,0-.1.03-.14.11-.15.44-.52.65-.95.65-.48,0-1.11-.35-1.11-1.36,0-.89.44-1.38,1.08-1.38.09,0,.42,0,.67.1v.03h.01Z" fill="#7f59a1" />
+              </g>
+              <path d="M82.19,163.29c0-1.5-1.22-2.68-2.68-2.68s-2.69,1.19-2.69,2.68,1.22,2.68,2.68,2.68,2.69-1.19,2.69-2.68" stroke-miterlimit="10" stroke-width=".5px" fill-opacity=".65" fill="#2579b6" stroke="#040404" />
+              <path d="M81.33,133.89c0-.21-.02-.24-.24-.24h-4.03c-.21,0-.24.02-.24.24v4.18c0,.22.02.24.24.24h4.02c.22,0,.25-.02.25-.24v-4.18" stroke-miterlimit="10" fill="#d62a28" stroke-width=".5px" fill-opacity=".65" fill-rule="evenodd" stroke="#060606" />
+              <text x="86.2" y="138.2" font-family="Helvetica" font-size="6" fill="#231f20" text-anchor="middle" font-weight="normal" font-style="normal">=</text>
+              <g>
+                <g>
+                  <text x="91" y="138.1" font-family="Helvetica" font-size="5.5" fill="#d52b29" text-anchor="start" font-weight="bold" font-style="italic">R</text>
+                  <text x="95.015" y="139.36499999999998" font-family="Helvetica" font-size="3.74" fill="#d52b29" text-anchor="start" font-weight="bold" font-style="normal">1</text>
+                </g>
+                <text x="99.43" y="138.2" font-family="Helvetica" font-size="6" fill="#231f20" text-anchor="middle" font-weight="normal" font-style="normal">(</text>
+                <g transform="translate(-11.1700 -27.0500)">
+                  <path d="M115.17,161.4l2.25,4.16h-4.5l2.25-4.16M115.32,161.1c-.05-.08-.06-.13-.15-.13-.07,0-.1.02-.15.14l-2.41,4.45c-.06.09-.06.1-.06.13,0,.14.14.14.24.14h4.74c.11,0,.24,0,.24-.14l-.04-.11-2.42-4.48" stroke-miterlimit="10" fill="#231f20" stroke="#040404" stroke-width=".25px" />
+                </g>
+                <text x="108.03" y="138.2" font-family="Helvetica" font-size="6" fill="#231f20" text-anchor="middle" font-weight="normal" font-style="normal">)</text>
+              </g>
+              <text x="86.2" y="165.3" font-family="Helvetica" font-size="6" fill="#231f20" text-anchor="middle" font-weight="normal" font-style="normal">=</text>
+              <g>
+                <g>
+                  <text x="91" y="165.20000000000002" font-family="Helvetica" font-size="5.5" fill="#2278b5" text-anchor="start" font-weight="bold" font-style="italic">R</text>
+                  <text x="95.015" y="166.465" font-family="Helvetica" font-size="3.74" fill="#2278b5" text-anchor="start" font-weight="bold" font-style="normal">2</text>
+                  <text x="97.93" y="165.20000000000002" font-family="Helvetica" font-size="5.5" fill="#2278b5" text-anchor="start" font-weight="bold" font-style="italic">R</text>
+                  <text x="101.94500000000001" y="166.465" font-family="Helvetica" font-size="3.74" fill="#2278b5" text-anchor="start" font-weight="bold" font-style="normal">1</text>
+                  <text x="101.94500000000001" y="162.45000000000002" font-family="Helvetica" font-size="3.575" fill="#2278b5" text-anchor="start" font-weight="bold" font-style="normal">−1</text>
+                </g>
+                <text x="109.22" y="165.3" font-family="Helvetica" font-size="6" fill="#231f20" text-anchor="middle" font-weight="normal" font-style="normal">(</text>
+                <g transform="translate(-1.3800 0.0500)">
+                  <path d="M115.17,161.4l2.25,4.16h-4.5l2.25-4.16M115.32,161.1c-.05-.08-.06-.13-.15-.13-.07,0-.1.02-.15.14l-2.41,4.45c-.06.09-.06.1-.06.13,0,.14.14.14.24.14h4.74c.11,0,.24,0,.24-.14l-.04-.11-2.42-4.48" stroke-miterlimit="10" fill="#231f20" stroke="#040404" stroke-width=".25px" />
+                </g>
+                <text x="117.82" y="165.3" font-family="Helvetica" font-size="6" fill="#231f20" text-anchor="middle" font-weight="normal" font-style="normal">)</text>
+              </g>
+            </g>
+          </g>
+          <g transform="translate(-46.0000 -13.5000)">
+            <g>
+              <path d="M166.67,150.41c0-.21-.02-.24-.24-.24h-4.03c-.21,0-.24.02-.24.24v4.18c0,.22.02.24.24.24h4.02c.22,0,.25-.02.25-.24v-4.18" stroke-miterlimit="10" fill="#d62a28" stroke-width=".5px" fill-opacity=".65" fill-rule="evenodd" stroke="#060606" />
+              <path d="M164.42,132.45l2.25,4.16h-4.5l2.25-4.16M164.57,132.15c-.05-.08-.06-.13-.15-.13-.07,0-.1.02-.15.14l-2.41,4.45c-.06.09-.06.1-.06.13,0,.14.14.14.24.14h4.74c.11,0,.24,0,.24-.14l-.04-.11-2.42-4.48" stroke-miterlimit="10" fill="#231f20" fill-rule="evenodd" stroke="#060606" stroke-width=".25px" />
+              <path d="M164.42,139.5v5.3" fill="none" stroke="#231f20" />
+              <path d="M164.42,147.5l-1.55-3h3.1s-1.55,3-1.55,3Z" fill="#231f20" />
+              <path d="M190.39,134.5c0-1.5-1.22-2.68-2.68-2.68s-2.69,1.19-2.69,2.68,1.22,2.68,2.68,2.68,2.69-1.19,2.69-2.68" stroke-miterlimit="10" stroke-width=".5px" fill-opacity=".65" fill-rule="evenodd" stroke="#060606" fill="#2278b5" />
+              <path d="M169.72,134.5h10" stroke-dasharray="1.69 1.51" stroke-width=".94px" fill="none" stroke="#2278b5" />
+              <path d="M182.42,134.5l-3,1.55v-3.1l3,1.55Z" fill="#2278b5" />
+              <g>
+                <g>
+                  <text x="170" y="154.5" font-family="Helvetica" font-size="5.5" fill="#d52b29" text-anchor="start" font-weight="bold" font-style="italic">R</text>
+                  <text x="174.015" y="155.765" font-family="Helvetica" font-size="3.74" fill="#d52b29" text-anchor="start" font-weight="bold" font-style="normal">1</text>
+                </g>
+                <text x="178.43" y="154.6" font-family="Helvetica" font-size="6" fill="#231f20" text-anchor="middle" font-weight="normal" font-style="normal">(</text>
+                <g transform="translate(67.8300 -10.6500)">
+                  <path d="M115.17,161.4l2.25,4.16h-4.5l2.25-4.16M115.32,161.1c-.05-.08-.06-.13-.15-.13-.07,0-.1.02-.15.14l-2.41,4.45c-.06.09-.06.1-.06.13,0,.14.14.14.24.14h4.74c.11,0,.24,0,.24-.14l-.04-.11-2.42-4.48" stroke-miterlimit="10" fill="#231f20" stroke="#040404" stroke-width=".25px" />
+                </g>
+                <text x="187.03" y="154.6" font-family="Helvetica" font-size="6" fill="#231f20" text-anchor="middle" font-weight="normal" font-style="normal">)</text>
+              </g>
+              <g>
+                <g>
+                  <text x="193" y="136.4" font-family="Helvetica" font-size="5.5" fill="#2278b5" text-anchor="start" font-weight="bold" font-style="italic">R</text>
+                  <text x="197.015" y="137.665" font-family="Helvetica" font-size="3.74" fill="#2278b5" text-anchor="start" font-weight="bold" font-style="normal">2</text>
+                  <text x="199.93" y="136.4" font-family="Helvetica" font-size="5.5" fill="#2278b5" text-anchor="start" font-weight="bold" font-style="italic">R</text>
+                  <text x="203.945" y="137.665" font-family="Helvetica" font-size="3.74" fill="#2278b5" text-anchor="start" font-weight="bold" font-style="normal">1</text>
+                  <text x="203.945" y="133.65" font-family="Helvetica" font-size="3.575" fill="#2278b5" text-anchor="start" font-weight="bold" font-style="normal">−1</text>
+                </g>
+                <text x="211.22" y="136.5" font-family="Helvetica" font-size="6" fill="#231f20" text-anchor="middle" font-weight="normal" font-style="normal">(</text>
+                <g transform="translate(100.6200 -28.7500)">
+                  <path d="M115.17,161.4l2.25,4.16h-4.5l2.25-4.16M115.32,161.1c-.05-.08-.06-.13-.15-.13-.07,0-.1.02-.15.14l-2.41,4.45c-.06.09-.06.1-.06.13,0,.14.14.14.24.14h4.74c.11,0,.24,0,.24-.14l-.04-.11-2.42-4.48" stroke-miterlimit="10" fill="#231f20" stroke="#040404" stroke-width=".25px" />
+                </g>
+                <text x="219.82" y="136.5" font-family="Helvetica" font-size="6" fill="#231f20" text-anchor="middle" font-weight="normal" font-style="normal">)</text>
+              </g>
+            </g>
+          </g>
+          <g transform="translate(-33.5000 -10.5000)">
+            <g id="predicted-responses">
+              <g transform="translate(251.3060 146.6500)">
+                <path d="M0.95 0 H11.664000000000001 Q11.664000000000001 0 11.664000000000001 0 V11.664000000000001 Q11.664000000000001 11.664000000000001 11.664000000000001 11.664000000000001 H0.95 Q0 11.664000000000001 0 10.714000000000002 V0.95 Q0 0 0.95 0 Z" fill="#c76c6c" stroke="#010101" stroke-width="0.8" data-prediction="no" />
+              </g>
+              <g transform="translate(2.8880 0.0000)">
+                <g id="xtick_11" data-name="xtick_1">
+                  <g id="text_11" data-name="text_1">
+                    <path id="DejaVuSans-Bold-434" data-name="DejaVuSans-Bold-43" d="M256.45,142.62c-.24.13-.49.22-.76.28-.26.06-.54.1-.82.1-.85,0-1.52-.24-2.02-.71-.5-.48-.74-1.12-.74-1.93s.25-1.46.74-1.94c.5-.48,1.17-.71,2.02-.71.29,0,.56.03.82.1.26.06.51.16.76.28v1.06c-.24-.17-.48-.29-.72-.37s-.49-.12-.75-.12c-.47,0-.84.15-1.11.45-.27.3-.4.71-.4,1.24s.13.94.4,1.24c.27.3.64.45,1.11.45.26,0,.51-.04.75-.12.24-.08.48-.2.72-.37v1.06Z" fill="#010101" />
+                  </g>
+                </g>
+              </g>
+              <g transform="translate(262.9700 146.6500)">
+                <path d="M0 0 H10.714000000000002 Q11.664000000000001 0 11.664000000000001 0.95 V10.714000000000002 Q11.664000000000001 11.664000000000001 10.714000000000002 11.664000000000001 H0 Q0 11.664000000000001 0 11.664000000000001 V0 Q0 0 0 0 Z" fill="#6ba66d" stroke="#010101" stroke-width="0.8" data-prediction="yes" />
+              </g>
+              <g transform="translate(-2.6980 0.0000)">
+                <g id="xtick_21" data-name="xtick_2">
+                  <g id="text_21" data-name="text_2">
+                    <path id="DejaVuSans-Bold-4d4" data-name="DejaVuSans-Bold-4d" d="M268.77,137.79h1.67l1.16,2.73,1.17-2.73h1.67v5.1h-1.24v-3.73l-1.18,2.75h-.83l-1.18-2.75v3.73h-1.25v-5.1Z" fill="#010101" />
+                  </g>
+                </g>
+              </g>
+              <g id="AnnotationBbox_11" data-name="AnnotationBbox_1">
+                <g id="text_231" data-name="text_23">
+                  <path id="DejaVuSans-Oblique-434" data-name="DejaVuSans-Oblique-43" d="M251.84,127.31l-.14.73c-.22-.22-.45-.39-.7-.49s-.51-.16-.8-.16c-.39,0-.73.09-1.03.28-.29.19-.55.47-.76.85-.14.25-.24.51-.31.78-.07.27-.11.55-.11.83,0,.46.12.82.36,1.06.24.24.59.37,1.05.37.32,0,.62-.05.91-.15.29-.1.58-.25.85-.46l-.16.82c-.27.12-.55.2-.82.26-.28.06-.55.09-.83.09-.65,0-1.17-.18-1.53-.53-.37-.36-.55-.85-.55-1.48,0-.41.07-.8.21-1.2.14-.39.34-.75.6-1.07.28-.34.6-.6.95-.76s.77-.25,1.25-.25c.29,0,.57.04.83.12s.5.2.73.36Z" fill="#010101" />
+                </g>
+                <g id="text_241" data-name="text_24">
+                  <g>
+                    <path id="DejaVuSans-Oblique-414" data-name="DejaVuSans-Oblique-41" d="M272.88,126.91h.78l.95,5.1h-.72l-.21-1.31h-2.3l-.72,1.31h-.73l2.95-5.1ZM273.13,127.59l-1.43,2.54h1.87l-.44-2.54Z" fill="#010101" />
+                    <path id="DejaVuSans-3f4" data-name="DejaVuSans-3f" d="M276.43,131.15h.69v.87h-.69v-.87ZM277.11,130.65h-.65v-.53c0-.23.03-.42.1-.57.06-.15.2-.32.4-.52l.31-.3c.13-.12.22-.24.28-.34s.09-.22.09-.33c0-.2-.07-.37-.22-.49-.15-.13-.35-.19-.59-.19-.18,0-.37.04-.58.12-.2.08-.42.2-.64.35v-.64c.21-.13.43-.23.65-.29.22-.06.45-.1.68-.1.42,0,.76.11,1.01.33.25.22.38.51.38.88,0,.17-.04.34-.12.49-.08.16-.22.33-.43.53l-.3.29c-.11.11-.18.19-.23.25s-.08.12-.09.18c-.01.05-.02.11-.03.17s0,.16,0,.28v.42Z" fill="#010101" />
+                  </g>
+                </g>
+                <g id="patch_31" data-name="patch_3">
+                  <path d="M253.57,130.07h14.32" fill="none" stroke="#010101" stroke-linecap="round" stroke-linejoin="round" stroke-width=".55px" />
+                  <path d="M266.29,129.27l1.6.8-1.6.8" fill="none" stroke="#010101" stroke-linecap="round" stroke-linejoin="round" stroke-width=".55px" />
+                </g>
+                <g id="text_251" data-name="text_25">
+                  <g>
+                    <path id="DejaVuSans-Oblique-528" data-name="DejaVuSans-Oblique-52" d="M255.76,123.56l-.24,1.27h.62c.24,0,.44-.07.59-.2.15-.13.23-.31.23-.53,0-.17-.05-.31-.15-.4-.1-.09-.25-.14-.44-.14h-.61ZM256.64,125.02c.1.02.19.08.25.18.07.09.15.28.24.56l.3.98h-.51l-.28-.92c-.07-.24-.15-.39-.25-.47-.09-.08-.24-.12-.43-.12h-.53l-.29,1.51h-.49l.7-3.57h1.09c.33,0,.58.07.76.22.18.15.26.36.26.64,0,.25-.08.46-.23.65-.15.18-.35.3-.59.34Z" fill="#010101" />
+                    <path id="DejaVuSans-318" data-name="DejaVuSans-31" d="M258.35,127.26h.55v-1.91l-.6.12v-.31l.6-.12h.34v2.22h.55v.28h-1.44v-.28Z" fill="#010101" />
+                    <path id="DejaVuSans-Oblique-529" data-name="DejaVuSans-Oblique-52" d="M261.48,123.56l-.24,1.27h.62c.24,0,.44-.07.59-.2.15-.13.23-.31.23-.53,0-.17-.05-.31-.15-.4-.1-.09-.25-.14-.44-.14h-.61ZM262.37,125.02c.1.02.19.08.25.18.07.09.15.28.24.56l.3.98h-.51l-.28-.92c-.07-.24-.15-.39-.25-.47-.09-.08-.24-.12-.43-.12h-.53l-.29,1.51h-.49l.7-3.57h1.09c.33,0,.58.07.76.22.18.15.26.36.26.64,0,.25-.08.46-.23.65-.15.18-.35.3-.59.34Z" fill="#010101" />
+                    <path id="DejaVuSans-20104" data-name="DejaVuSans-2010" d="M264.16,123.79h.9v.27h-.9v-.27Z" fill="#010101" />
+                    <path id="DejaVuSans-319" data-name="DejaVuSans-31" d="M265.65,124.58h.55v-1.91l-.6.12v-.31l.6-.12h.34v2.22h.55v.28h-1.44v-.28Z" fill="#010101" />
+                    <path id="DejaVuSans-324" data-name="DejaVuSans-32" d="M264.31,127.79h1.18v.28h-1.59v-.28c.13-.13.3-.31.52-.53.22-.22.36-.37.42-.43.11-.12.18-.22.23-.31.04-.08.06-.17.06-.25,0-.13-.05-.24-.14-.32-.09-.08-.21-.13-.36-.13-.11,0-.22.02-.34.06-.12.04-.24.09-.38.17v-.34c.14-.05.26-.1.38-.12.12-.03.23-.04.33-.04.26,0,.47.06.62.19.15.13.23.3.23.52,0,.1-.02.2-.06.29-.04.09-.11.2-.21.33-.03.03-.12.13-.27.28-.15.15-.36.37-.63.65Z" fill="#010101" />
+                  </g>
+                </g>
+              </g>
+              <g transform="translate(291.0560 146.6500)">
+                <path d="M0.95 0 H11.664000000000001 Q11.664000000000001 0 11.664000000000001 0 V11.664000000000001 Q11.664000000000001 11.664000000000001 11.664000000000001 11.664000000000001 H0.95 Q0 11.664000000000001 0 10.714000000000002 V0.95 Q0 0 0.95 0 Z" fill="#c76c6c" stroke="#010101" stroke-width="0.8" data-prediction="no" />
+              </g>
+              <g transform="translate(2.8880 0.0000)">
+                <g id="xtick_31" data-name="xtick_3">
+                  <g id="text_35" data-name="text_3">
+                    <path id="DejaVuSans-Bold-435" data-name="DejaVuSans-Bold-43" d="M296.2,142.62c-.24.13-.49.22-.76.28-.26.06-.54.1-.82.1-.85,0-1.52-.24-2.02-.71-.5-.48-.74-1.12-.74-1.93s.25-1.46.74-1.94c.5-.48,1.17-.71,2.02-.71.29,0,.56.03.82.1.26.06.51.16.76.28v1.06c-.24-.17-.48-.29-.72-.37s-.49-.12-.75-.12c-.47,0-.84.15-1.11.45-.27.3-.4.71-.4,1.24s.13.94.4,1.24c.27.3.64.45,1.11.45.26,0,.51-.04.75-.12.24-.08.48-.2.72-.37v1.06Z" fill="#010101" />
+                  </g>
+                </g>
+              </g>
+              <g transform="translate(302.7200 146.6500)">
+                <path d="M0 0 H10.714000000000002 Q11.664000000000001 0 11.664000000000001 0.95 V10.714000000000002 Q11.664000000000001 11.664000000000001 10.714000000000002 11.664000000000001 H0 Q0 11.664000000000001 0 11.664000000000001 V0 Q0 0 0 0 Z" fill="#6ba66d" stroke="#010101" stroke-width="0.8" data-prediction="yes" />
+              </g>
+              <g transform="translate(-2.9480 0.0000)">
+                <g id="xtick_41" data-name="xtick_4">
+                  <g id="text_41" data-name="text_4">
+                    <path id="DejaVuSans-Bold-4d5" data-name="DejaVuSans-Bold-4d" d="M308.52,137.79h1.67l1.16,2.73,1.17-2.73h1.67v5.1h-1.24v-3.73l-1.18,2.75h-.83l-1.18-2.75v3.73h-1.25v-5.1Z" fill="#010101" />
+                  </g>
+                </g>
+              </g>
+              <g id="AnnotationBbox_21" data-name="AnnotationBbox_2">
+                <g id="text_261" data-name="text_26">
+                  <path id="DejaVuSans-Oblique-415" data-name="DejaVuSans-Oblique-41" d="M289.29,126.96h.78l.95,5.1h-.72l-.21-1.31h-2.3l-.72,1.31h-.73l2.95-5.1ZM289.54,127.64l-1.43,2.54h1.87l-.44-2.54Z" fill="#010101" />
+                </g>
+                <g id="text_271" data-name="text_27">
+                  <g>
+                    <path id="DejaVuSans-Oblique-435" data-name="DejaVuSans-Oblique-43" d="M314.82,127.31l-.14.73c-.22-.22-.45-.39-.7-.49s-.51-.16-.8-.16c-.39,0-.73.09-1.03.28-.29.19-.55.47-.76.85-.14.25-.24.51-.31.78-.07.27-.11.55-.11.83,0,.46.12.82.36,1.06.24.24.59.37,1.05.37.32,0,.62-.05.91-.15.29-.1.58-.25.85-.46l-.16.82c-.27.12-.55.2-.82.26-.28.06-.55.09-.83.09-.65,0-1.17-.18-1.53-.53-.37-.36-.55-.85-.55-1.48,0-.41.07-.8.21-1.2.14-.39.34-.75.6-1.07.28-.34.6-.6.95-.76s.77-.25,1.25-.25c.29,0,.57.04.83.12s.5.2.73.36Z" fill="#010101" />
+                    <path id="DejaVuSans-3f5" data-name="DejaVuSans-3f" d="M316.18,131.15h.69v.87h-.69v-.87ZM316.85,130.65h-.65v-.53c0-.23.03-.42.1-.57.06-.15.2-.32.4-.52l.31-.3c.13-.12.22-.24.28-.34s.09-.22.09-.33c0-.2-.07-.37-.22-.49-.15-.13-.35-.19-.59-.19-.18,0-.37.04-.58.12-.2.08-.42.2-.64.35v-.64c.21-.13.43-.23.65-.29.22-.06.45-.1.68-.1.42,0,.76.11,1.01.33.25.22.38.51.38.88,0,.17-.04.34-.12.49-.08.16-.22.33-.43.53l-.3.29c-.11.11-.18.19-.23.25s-.08.12-.09.18c-.01.05-.02.11-.03.17s0,.16,0,.28v.42Z" fill="#010101" />
+                  </g>
+                </g>
+                <g id="patch_41" data-name="patch_4">
+                  <path d="M293.32,130.07h14.22" fill="none" stroke="#010101" stroke-linecap="round" stroke-linejoin="round" stroke-width=".55px" />
+                  <path d="M305.94,129.27l1.6.8-1.6.8" fill="none" stroke="#010101" stroke-linecap="round" stroke-linejoin="round" stroke-width=".55px" />
+                </g>
+                <g id="text_281" data-name="text_28">
+                  <g>
+                    <path id="DejaVuSans-Oblique-5210" data-name="DejaVuSans-Oblique-52" d="M295.45,123.56l-.24,1.27h.62c.24,0,.44-.07.59-.2.15-.13.23-.31.23-.53,0-.17-.05-.31-.15-.4-.1-.09-.25-.14-.44-.14h-.61ZM296.34,125.02c.1.02.19.08.25.18.07.09.15.28.24.56l.3.98h-.51l-.28-.92c-.07-.24-.15-.39-.25-.47-.09-.08-.24-.12-.43-.12h-.53l-.29,1.51h-.49l.7-3.57h1.09c.33,0,.58.07.76.22.18.15.26.36.26.64,0,.25-.08.46-.23.65-.15.18-.35.3-.59.34Z" fill="#010101" />
+                    <path id="DejaVuSans-325" data-name="DejaVuSans-32" d="M298.28,127.26h1.18v.28h-1.59v-.28c.13-.13.3-.31.52-.53.22-.22.36-.37.42-.43.11-.12.18-.22.23-.31.04-.08.06-.17.06-.25,0-.13-.05-.24-.14-.32-.09-.08-.21-.13-.36-.13-.11,0-.22.02-.34.06-.12.04-.24.09-.38.17v-.34c.14-.05.26-.1.38-.12.12-.03.23-.04.33-.04.26,0,.47.06.62.19.15.13.23.3.23.52,0,.1-.02.2-.06.29-.04.09-.11.2-.21.33-.03.03-.12.13-.27.28-.15.15-.36.37-.63.65Z" fill="#010101" />
+                    <path id="DejaVuSans-Oblique-5211" data-name="DejaVuSans-Oblique-52" d="M301.17,123.56l-.24,1.27h.62c.24,0,.44-.07.59-.2.15-.13.23-.31.23-.53,0-.17-.05-.31-.15-.4-.1-.09-.25-.14-.44-.14h-.61ZM302.06,125.02c.1.02.19.08.25.18.07.09.15.28.24.56l.3.98h-.51l-.28-.92c-.07-.24-.15-.39-.25-.47-.09-.08-.24-.12-.43-.12h-.53l-.29,1.51h-.49l.7-3.57h1.09c.33,0,.58.07.76.22.18.15.26.36.26.64,0,.25-.08.46-.23.65-.15.18-.35.3-.59.34Z" fill="#010101" />
+                    <path id="DejaVuSans-20105" data-name="DejaVuSans-2010" d="M303.85,123.79h.9v.27h-.9v-.27Z" fill="#010101" />
+                    <path id="DejaVuSans-3110" data-name="DejaVuSans-31" d="M305.35,124.58h.55v-1.91l-.6.12v-.31l.6-.12h.34v2.22h.55v.28h-1.44v-.28Z" fill="#010101" />
+                    <path id="DejaVuSans-3111" data-name="DejaVuSans-31" d="M303.77,127.79h.55v-1.91l-.6.12v-.31l.6-.12h.34v2.22h.55v.28h-1.44v-.28Z" fill="#010101" />
+                  </g>
+                </g>
+              </g>
+              <g transform="translate(330.7960 146.6500)">
+                <path d="M0.95 0 H11.664000000000001 Q11.664000000000001 0 11.664000000000001 0 V11.664000000000001 Q11.664000000000001 11.664000000000001 11.664000000000001 11.664000000000001 H0.95 Q0 11.664000000000001 0 10.714000000000002 V0.95 Q0 0 0.95 0 Z" fill="#6ba66d" stroke="#010101" stroke-width="0.8" data-prediction="yes" />
+              </g>
+              <g transform="translate(2.8780 0.0000)">
+                <g id="xtick_51" data-name="xtick_5">
+                  <g id="text_51" data-name="text_5">
+                    <path id="DejaVuSans-Bold-436" data-name="DejaVuSans-Bold-43" d="M335.94,142.62c-.24.13-.49.22-.76.28-.26.06-.54.1-.82.1-.85,0-1.52-.24-2.02-.71-.5-.48-.74-1.12-.74-1.93s.25-1.46.74-1.94c.5-.48,1.17-.71,2.02-.71.29,0,.56.03.82.1.26.06.51.16.76.28v1.06c-.24-.17-.48-.29-.72-.37s-.49-.12-.75-.12c-.47,0-.84.15-1.11.45-.27.3-.4.71-.4,1.24s.13.94.4,1.24c.27.3.64.45,1.11.45.26,0,.51-.04.75-.12.24-.08.48-.2.72-.37v1.06Z" fill="#010101" />
+                  </g>
+                </g>
+              </g>
+              <g transform="translate(342.4600 146.6500)">
+                <path d="M0 0 H10.714000000000002 Q11.664000000000001 0 11.664000000000001 0.95 V10.714000000000002 Q11.664000000000001 11.664000000000001 10.714000000000002 11.664000000000001 H0 Q0 11.664000000000001 0 11.664000000000001 V0 Q0 0 0 0 Z" fill="#c76c6c" stroke="#010101" stroke-width="0.8" data-prediction="no" />
+              </g>
+              <g transform="translate(-2.7080 0.0000)">
+                <g id="xtick_61" data-name="xtick_6">
+                  <g id="text_61" data-name="text_6">
+                    <path id="DejaVuSans-Bold-4d6" data-name="DejaVuSans-Bold-4d" d="M348.26,137.79h1.67l1.16,2.73,1.17-2.73h1.67v5.1h-1.24v-3.73l-1.18,2.75h-.83l-1.18-2.75v3.73h-1.25v-5.1Z" fill="#010101" />
+                  </g>
+                </g>
+              </g>
+              <g id="AnnotationBbox_31" data-name="AnnotationBbox_3">
+                <g id="text_291" data-name="text_29">
+                  <path id="DejaVuSans-Oblique-436" data-name="DejaVuSans-Oblique-43" d="M329.32,127.31l-.14.73c-.22-.22-.45-.39-.7-.49s-.51-.16-.8-.16c-.39,0-.73.09-1.03.28-.29.19-.55.47-.76.85-.14.25-.24.51-.31.78-.07.27-.11.55-.11.83,0,.46.12.82.36,1.06.24.24.59.37,1.05.37.32,0,.62-.05.91-.15.29-.1.58-.25.85-.46l-.16.82c-.27.12-.55.2-.82.26-.28.06-.55.09-.83.09-.65,0-1.17-.18-1.53-.53-.37-.36-.55-.85-.55-1.48,0-.41.07-.8.21-1.2.14-.39.34-.75.6-1.07.28-.34.6-.6.95-.76s.77-.25,1.25-.25c.29,0,.57.04.83.12s.5.2.73.36Z" fill="#010101" />
+                </g>
+                <g id="text_301" data-name="text_30">
+                  <g>
+                    <path id="DejaVuSans-Oblique-416" data-name="DejaVuSans-Oblique-41" d="M353.59,126.91h.78l.95,5.1h-.72l-.21-1.31h-2.3l-.72,1.31h-.73l2.95-5.1ZM353.84,127.59l-1.43,2.54h1.87l-.44-2.54Z" fill="#010101" />
+                    <path id="DejaVuSans-3f6" data-name="DejaVuSans-3f" d="M357.14,131.15h.69v.87h-.69v-.87ZM357.81,130.65h-.65v-.53c0-.23.03-.42.1-.57.06-.15.2-.32.4-.52l.31-.3c.13-.12.22-.24.28-.34s.09-.22.09-.33c0-.2-.07-.37-.22-.49-.15-.13-.35-.19-.59-.19-.18,0-.37.04-.58.12-.2.08-.42.2-.64.35v-.64c.21-.13.43-.23.65-.29.22-.06.45-.1.68-.1.42,0,.76.11,1.01.33.25.22.38.51.38.88,0,.17-.04.34-.12.49-.08.16-.22.33-.43.53l-.3.29c-.11.11-.18.19-.23.25s-.08.12-.09.18c-.01.05-.02.11-.03.17s0,.16,0,.28v.42Z" fill="#010101" />
+                  </g>
+                </g>
+                <g id="patch_51" data-name="patch_5">
+                  <path d="M331.06,130.07h17.54" fill="none" stroke="#010101" stroke-linecap="round" stroke-linejoin="round" stroke-width=".55px" />
+                  <path d="M347,129.27l1.6.8-1.6.8" fill="none" stroke="#010101" stroke-linecap="round" stroke-linejoin="round" stroke-width=".55px" />
+                </g>
+                <g id="text_311" data-name="text_31">
+                  <g>
+                    <path id="DejaVuSans-Oblique-5212" data-name="DejaVuSans-Oblique-52" d="M334.75,123.56l-.24,1.27h.62c.24,0,.44-.07.59-.2.15-.13.23-.31.23-.53,0-.17-.05-.31-.15-.4-.1-.09-.25-.14-.44-.14h-.61ZM335.63,125.02c.1.02.19.08.25.18.07.09.15.28.24.56l.3.98h-.51l-.28-.92c-.07-.24-.15-.39-.25-.47-.09-.08-.24-.12-.43-.12h-.53l-.29,1.51h-.49l.7-3.57h1.09c.33,0,.58.07.76.22.18.15.26.36.26.64,0,.25-.08.46-.23.65-.15.18-.35.3-.59.34Z" fill="#010101" />
+                    <path id="DejaVuSans-20106" data-name="DejaVuSans-2010" d="M337.43,123.79h.9v.27h-.9v-.27Z" fill="#010101" />
+                    <path id="DejaVuSans-3112" data-name="DejaVuSans-31" d="M338.92,124.58h.55v-1.91l-.6.12v-.31l.6-.12h.34v2.22h.55v.28h-1.44v-.28Z" fill="#010101" />
+                    <path id="DejaVuSans-3113" data-name="DejaVuSans-31" d="M337.34,127.79h.55v-1.91l-.6.12v-.31l.6-.12h.34v2.22h.55v.28h-1.44v-.28Z" fill="#010101" />
+                    <path id="DejaVuSans-Oblique-5213" data-name="DejaVuSans-Oblique-52" d="M342.05,123.56l-.24,1.27h.62c.24,0,.44-.07.59-.2.15-.13.23-.31.23-.53,0-.17-.05-.31-.15-.4-.1-.09-.25-.14-.44-.14h-.61ZM342.94,125.02c.1.02.19.08.25.18.07.09.15.28.24.56l.3.98h-.51l-.28-.92c-.07-.24-.15-.39-.25-.47-.09-.08-.24-.12-.43-.12h-.53l-.29,1.51h-.49l.7-3.57h1.09c.33,0,.58.07.76.22.18.15.26.36.26.64,0,.25-.08.46-.23.65-.15.18-.35.3-.59.34Z" fill="#010101" />
+                    <path id="DejaVuSans-20107" data-name="DejaVuSans-2010" d="M344.73,123.79h.9v.27h-.9v-.27Z" fill="#010101" />
+                    <path id="DejaVuSans-3114" data-name="DejaVuSans-31" d="M346.22,124.58h.55v-1.91l-.6.12v-.31l.6-.12h.34v2.22h.55v.28h-1.44v-.28Z" fill="#010101" />
+                    <path id="DejaVuSans-326" data-name="DejaVuSans-32" d="M344.88,127.79h1.18v.28h-1.59v-.28c.13-.13.3-.31.52-.53.22-.22.36-.37.42-.43.11-.12.18-.22.23-.31.04-.08.06-.17.06-.25,0-.13-.05-.24-.14-.32-.09-.08-.21-.13-.36-.13-.11,0-.22.02-.34.06-.12.04-.24.09-.38.17v-.34c.14-.05.26-.1.38-.12.12-.03.23-.04.33-.04.26,0,.47.06.62.19.15.13.23.3.23.52,0,.1-.02.2-.06.29-.04.09-.11.2-.21.33-.03.03-.12.13-.27.28-.15.15-.36.37-.63.65Z" fill="#010101" />
+                  </g>
+                </g>
+              </g>
+              <g transform="translate(370.5360 146.6500)">
+                <path d="M0.95 0 H11.664000000000001 Q11.664000000000001 0 11.664000000000001 0 V11.664000000000001 Q11.664000000000001 11.664000000000001 11.664000000000001 11.664000000000001 H0.95 Q0 11.664000000000001 0 10.714000000000002 V0.95 Q0 0 0.95 0 Z" fill="#6ba66d" stroke="#010101" stroke-width="0.8" data-prediction="yes" />
+              </g>
+              <g transform="translate(2.8680 0.0000)">
+                <g id="xtick_71" data-name="xtick_7">
+                  <g id="text_71" data-name="text_7">
+                    <path id="DejaVuSans-Bold-437" data-name="DejaVuSans-Bold-43" d="M375.68,142.62c-.24.13-.49.22-.76.28-.26.06-.54.1-.82.1-.85,0-1.52-.24-2.02-.71-.5-.48-.74-1.12-.74-1.93s.25-1.46.74-1.94c.5-.48,1.17-.71,2.02-.71.29,0,.56.03.82.1.26.06.51.16.76.28v1.06c-.24-.17-.48-.29-.72-.37s-.49-.12-.75-.12c-.47,0-.84.15-1.11.45-.27.3-.4.71-.4,1.24s.13.94.4,1.24c.27.3.64.45,1.11.45.26,0,.51-.04.75-.12.24-.08.48-.2.72-.37v1.06Z" fill="#010101" />
+                  </g>
+                </g>
+              </g>
+              <g transform="translate(382.2000 146.6500)">
+                <path d="M0 0 H10.714000000000002 Q11.664000000000001 0 11.664000000000001 0.95 V10.714000000000002 Q11.664000000000001 11.664000000000001 10.714000000000002 11.664000000000001 H0 Q0 11.664000000000001 0 11.664000000000001 V0 Q0 0 0 0 Z" fill="#c76c6c" stroke="#010101" stroke-width="0.8" data-prediction="no" />
+              </g>
+              <g transform="translate(-2.7180 0.0000)">
+                <g id="xtick_81" data-name="xtick_8">
+                  <g id="text_81" data-name="text_8">
+                    <path id="DejaVuSans-Bold-4d7" data-name="DejaVuSans-Bold-4d" d="M388,137.79h1.67l1.16,2.73,1.17-2.73h1.67v5.1h-1.24v-3.73l-1.18,2.75h-.83l-1.18-2.75v3.73h-1.25v-5.1Z" fill="#010101" />
+                  </g>
+                </g>
+              </g>
+              <g id="AnnotationBbox_41" data-name="AnnotationBbox_4">
+                <g id="text_321" data-name="text_32">
+                  <path id="DejaVuSans-Oblique-417" data-name="DejaVuSans-Oblique-41" d="M369.78,126.62h.78l.95,5.1h-.72l-.21-1.31h-2.3l-.72,1.31h-.73l2.95-5.1ZM370.03,127.3l-1.43,2.54h1.87l-.44-2.54Z" fill="#010101" />
+                </g>
+                <g id="text_331" data-name="text_33">
+                  <g>
+                    <path id="DejaVuSans-Oblique-437" data-name="DejaVuSans-Oblique-43" d="M393.41,126.97l-.14.73c-.22-.22-.45-.39-.7-.49s-.51-.16-.8-.16c-.39,0-.73.09-1.03.28-.29.19-.55.47-.76.85-.14.25-.24.51-.31.78-.07.27-.11.55-.11.83,0,.46.12.82.36,1.06.24.24.59.37,1.05.37.32,0,.62-.05.91-.15.29-.1.58-.25.85-.46l-.16.82c-.27.12-.55.2-.82.26-.28.06-.55.09-.83.09-.65,0-1.17-.18-1.53-.53-.37-.36-.55-.85-.55-1.48,0-.41.07-.8.21-1.2.14-.39.34-.75.6-1.07.28-.34.6-.6.95-.76s.77-.25,1.25-.25c.29,0,.57.04.83.12s.5.2.73.36Z" fill="#010101" />
+                    <path id="DejaVuSans-3f7" data-name="DejaVuSans-3f" d="M394.77,130.81h.69v.87h-.69v-.87ZM395.44,130.31h-.65v-.53c0-.23.03-.42.1-.57.06-.15.2-.32.4-.52l.31-.3c.13-.12.22-.24.28-.34s.09-.22.09-.33c0-.2-.07-.37-.22-.49-.15-.13-.35-.19-.59-.19-.18,0-.37.04-.58.12-.2.08-.42.2-.64.35v-.64c.21-.13.43-.23.65-.29.22-.06.45-.1.68-.1.42,0,.76.11,1.01.33.25.22.38.51.38.88,0,.17-.04.34-.12.49-.08.16-.22.33-.43.53l-.3.29c-.11.11-.18.19-.23.25s-.08.12-.09.18c-.01.05-.02.11-.03.17s0,.16,0,.28v.42Z" fill="#010101" />
+                  </g>
+                </g>
+                <g id="patch_61" data-name="patch_6">
+                  <path d="M373.8,129.73c4.31,0,8.42,0,12.32,0" fill="none" stroke="#010101" stroke-linecap="round" stroke-linejoin="round" stroke-width=".55px" />
+                  <path d="M384.53,128.93l1.6.8-1.6.8" fill="none" stroke="#010101" stroke-linecap="round" stroke-linejoin="round" stroke-width=".55px" />
+                </g>
+                <g id="text_341" data-name="text_34">
+                  <g>
+                    <path id="DejaVuSans-Oblique-5214" data-name="DejaVuSans-Oblique-52" d="M375.77,123.25l-.24,1.27h.62c.24,0,.44-.07.59-.2.15-.13.23-.31.23-.53,0-.17-.05-.31-.15-.4-.1-.09-.25-.14-.44-.14h-.61ZM376.66,124.71c.1.02.19.08.25.18.07.09.15.28.24.56l.3.98h-.51l-.28-.92c-.07-.24-.15-.39-.25-.47-.09-.08-.24-.12-.43-.12h-.53l-.29,1.51h-.49l.7-3.57h1.09c.33,0,.58.07.76.22.18.15.26.36.26.64,0,.25-.08.46-.23.65-.15.18-.35.3-.59.34Z" fill="#010101" />
+                    <path id="DejaVuSans-327" data-name="DejaVuSans-32" d="M378.6,126.95h1.18v.28h-1.59v-.28c.13-.13.3-.31.52-.53.22-.22.36-.37.42-.43.11-.12.18-.22.23-.31.04-.08.06-.17.06-.25,0-.13-.05-.24-.14-.32-.09-.08-.21-.13-.36-.13-.11,0-.22.02-.34.06-.12.04-.24.09-.38.17v-.34c.14-.05.26-.1.38-.12.12-.03.23-.04.33-.04.26,0,.47.06.62.19.15.13.23.3.23.52,0,.1-.02.2-.06.29-.04.09-.11.2-.21.33-.03.03-.12.13-.27.28-.15.15-.36.37-.63.65Z" fill="#010101" />
+                    <path id="DejaVuSans-Oblique-5215" data-name="DejaVuSans-Oblique-52" d="M381.5,123.25l-.24,1.27h.62c.24,0,.44-.07.59-.2.15-.13.23-.31.23-.53,0-.17-.05-.31-.15-.4-.1-.09-.25-.14-.44-.14h-.61ZM382.38,124.71c.1.02.19.08.25.18.07.09.15.28.24.56l.3.98h-.51l-.28-.92c-.07-.24-.15-.39-.25-.47-.09-.08-.24-.12-.43-.12h-.53l-.29,1.51h-.49l.7-3.57h1.09c.33,0,.58.07.76.22.18.15.26.36.26.64,0,.25-.08.46-.23.65-.15.18-.35.3-.59.34Z" fill="#010101" />
+                    <path id="DejaVuSans-3115" data-name="DejaVuSans-31" d="M384.09,126.95h.55v-1.91l-.6.12v-.31l.6-.12h.34v2.22h.55v.28h-1.44v-.28Z" fill="#010101" />
+                  </g>
+                </g>
+              </g>
+            </g>
+          </g>
+        </g>
+      </g>
+      <g transform="translate(413.0673 38.8442)">
+        <g transform="scale(0.456009198926792)">
+          <g id="prediction-legend">
+            <image id="image395765f490" width="74" height="74" transform="translate(21 268.87) scale(.36 -.36)" ns1:href="data:image/png;base64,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" isolation="isolate" />
+            <path d="M21.37,268.77h26.09l-26.09-26.09v26.09" fill="none" stroke="#010101" stroke-linecap="square" stroke-linejoin="round" stroke-width="1.7543505742489036" />
+            <text x="21.419999999999998" y="233.21333333333334" font-family="Helvetica" font-size="13.333333333333332" fill="#231f20" text-anchor="middle" font-weight="normal" font-style="italic">Yes</text>
+            <text x="21.419999999999998" y="285.57000000000005" font-family="Helvetica" font-size="13.333333333333332" fill="#231f20" text-anchor="middle" font-weight="normal" font-style="italic">Unk.</text>
+            <text x="63.19333333333333" y="285.57000000000005" font-family="Helvetica" font-size="13.333333333333332" fill="#231f20" text-anchor="middle" font-weight="normal" font-style="italic">No</text>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

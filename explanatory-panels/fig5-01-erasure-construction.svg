@@ -1,0 +1,375 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" id="fig5-01-erasure-construction" width="185.375" height="74.5" viewBox="123.25 106.75 185.375 74.5" version="1.1">
+  <title>Fig. 5 · Erasure · Construction</title>
+  <g transform="translate(124.7500 30.2500)">
+    <g id="artwork">
+      <g transform="translate(-13.0000 67.0000)">
+        <g>
+          <g>
+            <path id="g0-77" d="M27.39,16.03l-2.39-5.28c-.11-.25-.22-.25-.44-.25h-2.21v.46h1.07v5.61q0,.23-.29.26c-.24.03-.26.03-.54.03h-.25v.46c.37-.03.95-.03,1.34-.03.41,0,.94,0,1.35.03v-.46h-.25c-.18,0-.35,0-.53-.03-.29-.03-.3-.04-.3-.26v-5.48h0l2.71,5.99c.09.2.21.25.33.25.2,0,.28-.15.33-.24l2.78-6.13h0v5.9h-1.07v.46c.36-.03,1.29-.03,1.69-.03s1.35,0,1.7.03v-.46h-1.07v-5.9h1.07v-.46h-2.2c-.22,0-.33,0-.44.25l-2.39,5.28h0Z" fill="#d62a28" />
+            <path id="g2-99" d="M35.53,16.06c-.13.05-.2.16-.2.31,0,.19.14.32.33.32s.34-.11.34-.34c0-.62-.97-.62-1.16-.62-1.05,0-1.7.8-1.7,1.6,0,.88.75,1.57,1.66,1.57,1.04,0,1.29-.82,1.29-.91s-.09-.09-.11-.09c-.09,0-.1.03-.14.11-.15.44-.53.65-.95.65-.48,0-1.11-.35-1.11-1.36,0-.89.44-1.37,1.07-1.37.09,0,.42,0,.68.1v.03Z" fill="#d62a28" />
+            <path id="g2-111" d="M40.05,17.36c0-.88-.75-1.62-1.71-1.62s-1.71.75-1.71,1.62.76,1.55,1.71,1.55,1.71-.69,1.71-1.55ZM38.34,18.69c-.26,0-.64-.09-.86-.43-.19-.29-.21-.65-.21-.97,0-.3,0-.71.25-1.01.18-.2.46-.35.83-.35.41,0,.7.2.86.41.2.28.21.62.21.95s-.02.7-.22.99c-.19.26-.51.4-.85.4h0Z" fill="#d62a28" />
+            <path id="g2-110" d="M43.93,16.73c0-.61-.3-.96-1.05-.96-.57,0-.94.31-1.14.68h0v-.68l-1.03.08v.25c.46,0,.53.05.53.39v1.81c0,.3-.07.3-.53.3v.25s.5-.03.8-.03c.26,0,.74.03.8.03v-.25c-.45,0-.53,0-.53-.3v-1.25c0-.74.57-1.08,1.04-1.08.49,0,.55.39.55.74v1.59c0,.3-.07.3-.53.3v.25s.5-.03.8-.03c.26,0,.74.03.8.03v-.25c-.45,0-.53,0-.53-.3v-1.56Z" fill="#d62a28" />
+            <path id="g2-116" d="M45.93,16.09h1.09v-.25h-1.09v-1.29h-.24c0,.62-.29,1.31-.96,1.34v.2h.65v1.89c0,.77.59.94.97.94.46,0,.79-.4.79-.95v-.39h-.24v.37c0,.48-.22.74-.5.74-.48,0-.48-.59-.48-.71v-1.89Z" fill="#d62a28" />
+            <path id="g2-114" d="M49.02,17.26c0-.59.28-1.29.94-1.29-.06.05-.11.14-.11.25,0,.23.19.32.31.32.16,0,.33-.11.33-.32,0-.24-.22-.45-.55-.45-.35,0-.74.21-.94.75h0v-.75l-1,.08v.25c.46,0,.53.05.53.39v1.81c0,.3-.07.3-.53.3v.25s.51-.03.8-.03.61.01.91.03v-.25h-.14c-.51,0-.51-.08-.51-.31v-1.02h-.04Z" fill="#d62a28" />
+            <path id="g2-1111" d="M54.44,17.36c0-.88-.75-1.62-1.71-1.62s-1.71.75-1.71,1.62.76,1.55,1.71,1.55,1.71-.69,1.71-1.55ZM52.73,18.69c-.26,0-.64-.09-.86-.43-.19-.29-.21-.65-.21-.97,0-.3,0-.71.25-1.01.18-.2.46-.35.83-.35.41,0,.7.2.86.41.2.28.21.62.21.95s-.02.7-.22.99c-.19.26-.51.4-.85.4h0Z" fill="#d62a28" />
+            <path id="g2-108" d="M56.15,14.01l-1.05.08v.25c.46,0,.53.05.53.39v3.58c0,.3-.07.3-.53.3v.25s.5-.03.77-.03.53,0,.79.03v-.25c-.45,0-.53,0-.53-.3v-4.29h.01Z" fill="#d62a28" />
+          </g>
+          <g data-mode="control-kv">
+            <g isolation="isolate">
+              <text transform="translate(20.41 32.26)" isolation="isolate" font-family="Helvetica" fill="#231f20" font-size="5px">
+                <tspan x="0" y="0">‹A›</tspan>
+              </text>
+            </g>
+            <g>
+              <g isolation="isolate">
+                <text transform="translate(17.47 41.37)" isolation="isolate" font-family="Helvetica" fill="#231f20" font-size="5px">
+                  <tspan x="0" y="0">‹R</tspan>
+                </text>
+              </g>
+              <g isolation="isolate">
+                <text transform="translate(22.74 42.37)" font-size="3px" isolation="isolate" font-family="Helvetica" fill="#231f20">
+                  <tspan x="0" y="0">AB</tspan>
+                </text>
+              </g>
+              <g isolation="isolate">
+                <text transform="translate(26.75 41.37)" isolation="isolate" font-family="Helvetica" fill="#231f20" font-size="5px">
+                  <tspan x="0" y="0">›</tspan>
+                </text>
+              </g>
+            </g>
+            <g isolation="isolate">
+              <text transform="translate(20.41 50.48)" isolation="isolate" font-family="Helvetica" fill="#231f20" font-size="5px">
+                <tspan x="0" y="0">‹B›</tspan>
+              </text>
+            </g>
+            <g isolation="isolate">
+              <text transform="translate(20.41 59.59)" isolation="isolate" font-family="Helvetica" fill="#231f20" font-size="5px">
+                <tspan x="0" y="0">‹B›</tspan>
+              </text>
+            </g>
+            <g>
+              <g isolation="isolate">
+                <text transform="translate(17.39 68.7)" isolation="isolate" font-family="Helvetica" fill="#231f20" font-size="5px">
+                  <tspan x="0" y="0">‹R</tspan>
+                </text>
+              </g>
+              <g isolation="isolate">
+                <text transform="translate(22.66 69.7)" font-size="3px" isolation="isolate" font-family="Helvetica" fill="#231f20">
+                  <tspan x="0" y="0">BC</tspan>
+                </text>
+              </g>
+              <g isolation="isolate">
+                <text transform="translate(26.83 68.7)" isolation="isolate" font-family="Helvetica" fill="#231f20" font-size="5px">
+                  <tspan x="0" y="0">›</tspan>
+                </text>
+              </g>
+            </g>
+            <g isolation="isolate">
+              <text transform="translate(20.27 77.81)" isolation="isolate" font-family="Helvetica" fill="#231f20" font-size="5px">
+                <tspan x="0" y="0">‹C›</tspan>
+              </text>
+            </g>
+            <rect x="30.2" y="27.36" width="3.19" height="5.7" rx=".9" ry=".9" data-col="1" data-kind="key" data-row="1" stroke-width=".9px" stroke="#231f20" stroke-miterlimit="10" fill="#35a348" fill-opacity=".62" />
+            <rect x="33.39" y="27.36" width="3.19" height="5.7" rx=".9" ry=".9" data-col="1" data-kind="value" data-row="1" stroke-width=".9px" stroke="#231f20" stroke-miterlimit="10" fill="#f58020" fill-opacity=".69" />
+            <rect x="39.06" y="27.36" width="3.19" height="5.7" rx=".9" ry=".9" data-col="2" data-kind="key" data-row="1" stroke-width=".9px" stroke="#231f20" stroke-miterlimit="10" fill="#35a348" fill-opacity=".76" />
+            <rect x="42.25" y="27.36" width="3.19" height="5.7" rx=".9" ry=".9" data-col="2" data-kind="value" data-row="1" stroke-width=".9px" stroke="#231f20" stroke-miterlimit="10" fill="#f58020" fill-opacity=".52" />
+            <rect x="47.92" y="27.36" width="3.19" height="5.7" rx=".9" ry=".9" data-col="3" data-kind="key" data-row="1" stroke-width=".9px" stroke="#231f20" stroke-miterlimit="10" fill="#35a348" fill-opacity=".59" />
+            <rect x="51.11" y="27.36" width="3.19" height="5.7" rx=".9" ry=".9" data-col="3" data-kind="value" data-row="1" stroke-width=".9px" stroke="#231f20" stroke-miterlimit="10" fill-opacity=".75" fill="#f58020" />
+            <rect x="56.79" y="27.36" width="3.19" height="5.7" rx=".9" ry=".9" data-col="4" data-kind="key" data-row="1" stroke-width=".9px" stroke="#231f20" stroke-miterlimit="10" fill="#35a348" fill-opacity=".58" />
+            <rect x="59.98" y="27.36" width="3.19" height="5.7" rx=".9" ry=".9" data-col="4" data-kind="value" data-row="1" stroke-width=".9px" stroke="#231f20" stroke-miterlimit="10" fill="#f58020" fill-opacity=".73" />
+            <rect x="30.2" y="36.47" width="3.19" height="5.7" rx=".9" ry=".9" data-col="1" data-kind="key" data-row="2" stroke-width=".9px" stroke="#231f20" stroke-miterlimit="10" fill="#35a348" fill-opacity=".52" />
+            <rect x="33.39" y="36.47" width="3.19" height="5.7" rx=".9" ry=".9" data-col="1" data-kind="value" data-row="2" stroke-width=".9px" stroke="#231f20" stroke-miterlimit="10" fill="#f58020" fill-opacity=".53" />
+            <rect x="39.06" y="36.47" width="3.19" height="5.7" rx=".9" ry=".9" data-col="2" data-kind="key" data-row="2" stroke-width=".9px" stroke="#231f20" stroke-miterlimit="10" fill="#35a348" fill-opacity=".51" />
+            <rect x="42.25" y="36.47" width="3.19" height="5.7" rx=".9" ry=".9" data-col="2" data-kind="value" data-row="2" stroke-width=".9px" stroke="#231f20" stroke-miterlimit="10" fill="#f58020" fill-opacity=".46" />
+            <rect x="47.92" y="36.47" width="3.19" height="5.7" rx=".9" ry=".9" data-col="3" data-kind="key" data-row="2" stroke-width=".9px" stroke="#231f20" stroke-miterlimit="10" fill="#35a348" fill-opacity=".47" />
+            <rect x="51.11" y="36.47" width="3.19" height="5.7" rx=".9" ry=".9" data-col="3" data-kind="value" data-row="2" stroke-width=".9px" stroke="#231f20" stroke-miterlimit="10" fill="#f58020" fill-opacity=".73" />
+            <rect x="56.79" y="36.47" width="3.19" height="5.7" rx=".9" ry=".9" data-col="4" data-kind="key" data-row="2" stroke-width=".9px" stroke="#231f20" stroke-miterlimit="10" fill="#35a348" fill-opacity=".79" />
+            <rect x="59.98" y="36.47" width="3.19" height="5.7" rx=".9" ry=".9" data-col="4" data-kind="value" data-row="2" stroke-width=".9px" stroke="#231f20" stroke-miterlimit="10" fill="#f58020" fill-opacity=".77" />
+            <rect x="30.2" y="45.58" width="3.19" height="5.7" rx=".9" ry=".9" data-col="1" data-kind="key" data-row="3" stroke-width=".9px" stroke="#231f20" stroke-miterlimit="10" fill="#35a348" fill-opacity=".76" />
+            <rect x="33.39" y="45.58" width="3.19" height="5.7" rx=".9" ry=".9" data-col="1" data-kind="value" data-row="3" stroke-width=".9px" stroke="#231f20" stroke-miterlimit="10" fill="#f58020" fill-opacity=".65" />
+            <rect x="39.06" y="45.58" width="3.19" height="5.7" rx=".9" ry=".9" data-col="2" data-kind="key" data-row="3" stroke-width=".9px" stroke="#231f20" stroke-miterlimit="10" fill="#35a348" fill-opacity=".7" />
+            <rect x="42.25" y="45.58" width="3.19" height="5.7" rx=".9" ry=".9" data-col="2" data-kind="value" data-row="3" stroke-width=".9px" stroke="#231f20" stroke-miterlimit="10" fill="#f58020" fill-opacity=".6" />
+            <rect x="47.92" y="45.58" width="3.19" height="5.7" rx=".9" ry=".9" data-col="3" data-kind="key" data-row="3" stroke-width=".9px" stroke="#231f20" stroke-miterlimit="10" fill="#35a348" fill-opacity=".76" />
+            <rect x="51.11" y="45.58" width="3.19" height="5.7" rx=".9" ry=".9" data-col="3" data-kind="value" data-row="3" stroke-width=".9px" stroke="#231f20" stroke-miterlimit="10" fill="#f58020" fill-opacity=".54" />
+            <rect x="56.79" y="45.58" width="3.19" height="5.7" rx=".9" ry=".9" data-col="4" data-kind="key" data-row="3" stroke-width=".9px" stroke="#231f20" stroke-miterlimit="10" fill="#35a348" fill-opacity=".55" />
+            <rect x="59.98" y="45.58" width="3.19" height="5.7" rx=".9" ry=".9" data-col="4" data-kind="value" data-row="3" stroke-width=".9px" stroke="#231f20" stroke-miterlimit="10" fill="#f58020" fill-opacity=".69" />
+            <rect x="30.2" y="54.69" width="3.19" height="5.7" rx=".9" ry=".9" data-col="1" data-kind="key" data-row="4" stroke-width=".9px" stroke="#231f20" stroke-miterlimit="10" fill="#35a348" fill-opacity=".67" />
+            <rect x="33.39" y="54.69" width="3.19" height="5.7" rx=".9" ry=".9" data-col="1" data-kind="value" data-row="4" stroke-width=".9px" stroke="#231f20" stroke-miterlimit="10" fill="#f58020" fill-opacity=".56" />
+            <rect x="39.06" y="54.69" width="3.19" height="5.7" rx=".9" ry=".9" data-col="2" data-kind="key" data-row="4" stroke-width=".9px" stroke="#231f20" stroke-miterlimit="10" fill="#35a348" fill-opacity=".59" />
+            <rect x="42.25" y="54.69" width="3.19" height="5.7" rx=".9" ry=".9" data-col="2" data-kind="value" data-row="4" stroke-width=".9px" stroke="#231f20" stroke-miterlimit="10" fill="#f58020" fill-opacity=".59" />
+            <rect x="47.92" y="54.69" width="3.19" height="5.7" rx=".9" ry=".9" data-col="3" data-kind="key" data-row="4" stroke-width=".9px" stroke="#231f20" stroke-miterlimit="10" fill="#35a348" fill-opacity=".75" />
+            <rect x="51.11" y="54.69" width="3.19" height="5.7" rx=".9" ry=".9" data-col="3" data-kind="value" data-row="4" stroke-width=".9px" stroke="#231f20" stroke-miterlimit="10" fill="#f58020" fill-opacity=".67" />
+            <rect x="56.79" y="54.69" width="3.19" height="5.7" rx=".9" ry=".9" data-col="4" data-kind="key" data-row="4" stroke-width=".9px" stroke="#231f20" stroke-miterlimit="10" fill="#35a348" fill-opacity=".62" />
+            <rect x="59.98" y="54.69" width="3.19" height="5.7" rx=".9" ry=".9" data-col="4" data-kind="value" data-row="4" stroke-width=".9px" stroke="#231f20" stroke-miterlimit="10" fill="#f58020" fill-opacity=".6" />
+            <rect x="30.2" y="63.8" width="3.19" height="5.7" rx=".9" ry=".9" data-col="1" data-kind="key" data-row="5" stroke-width=".9px" stroke="#231f20" stroke-miterlimit="10" fill="#35a348" fill-opacity=".42" />
+            <rect x="33.39" y="63.8" width="3.19" height="5.7" rx=".9" ry=".9" data-col="1" data-kind="value" data-row="5" stroke-width=".9px" stroke="#231f20" stroke-miterlimit="10" fill="#f58020" fill-opacity=".57" />
+            <rect x="39.06" y="63.8" width="3.19" height="5.7" rx=".9" ry=".9" data-col="2" data-kind="key" data-row="5" stroke-width=".9px" stroke="#231f20" stroke-miterlimit="10" fill="#35a348" fill-opacity=".59" />
+            <rect x="42.25" y="63.8" width="3.19" height="5.7" rx=".9" ry=".9" data-col="2" data-kind="value" data-row="5" stroke-width=".9px" stroke="#231f20" stroke-miterlimit="10" fill="#f58020" fill-opacity=".68" />
+            <rect x="47.92" y="63.8" width="3.19" height="5.7" rx=".9" ry=".9" data-col="3" data-kind="key" data-row="5" stroke-width=".9px" stroke="#231f20" stroke-miterlimit="10" fill="#35a348" fill-opacity=".62" />
+            <rect x="51.11" y="63.8" width="3.19" height="5.7" rx=".9" ry=".9" data-col="3" data-kind="value" data-row="5" stroke-width=".9px" stroke="#231f20" stroke-miterlimit="10" fill="#f58020" fill-opacity=".43" />
+            <rect x="56.79" y="63.8" width="3.19" height="5.7" rx=".9" ry=".9" data-col="4" data-kind="key" data-row="5" stroke-width=".9px" stroke="#231f20" stroke-miterlimit="10" fill="#35a348" fill-opacity=".56" />
+            <rect x="59.98" y="63.8" width="3.19" height="5.7" rx=".9" ry=".9" data-col="4" data-kind="value" data-row="5" stroke-width=".9px" stroke="#231f20" stroke-miterlimit="10" fill="#f58020" fill-opacity=".55" />
+            <rect x="30.2" y="72.91" width="3.19" height="5.7" rx=".9" ry=".9" data-col="1" data-kind="key" data-row="6" stroke-width=".9px" stroke="#231f20" stroke-miterlimit="10" fill="#35a348" fill-opacity=".42" />
+            <rect x="33.39" y="72.91" width="3.19" height="5.7" rx=".9" ry=".9" data-col="1" data-kind="value" data-row="6" stroke-width=".9px" stroke="#231f20" stroke-miterlimit="10" fill="#f58020" fill-opacity=".63" />
+            <rect x="39.06" y="72.91" width="3.19" height="5.7" rx=".9" ry=".9" data-col="2" data-kind="key" data-row="6" stroke-width=".9px" stroke="#231f20" stroke-miterlimit="10" fill="#35a348" fill-opacity=".75" />
+            <rect x="42.25" y="72.91" width="3.19" height="5.7" rx=".9" ry=".9" data-col="2" data-kind="value" data-row="6" stroke-width=".9px" stroke="#231f20" stroke-miterlimit="10" fill="#f58020" fill-opacity=".66" />
+            <rect x="47.92" y="72.91" width="3.19" height="5.7" rx=".9" ry=".9" data-col="3" data-kind="key" data-row="6" stroke-width=".9px" stroke="#231f20" stroke-miterlimit="10" fill="#35a348" fill-opacity=".43" />
+            <rect x="51.11" y="72.91" width="3.19" height="5.7" rx=".9" ry=".9" data-col="3" data-kind="value" data-row="6" stroke-width=".9px" stroke="#231f20" stroke-miterlimit="10" fill="#f58020" fill-opacity=".58" />
+            <rect x="56.79" y="72.91" width="3.19" height="5.7" rx=".9" ry=".9" data-col="4" data-kind="key" data-row="6" stroke-width=".9px" stroke="#231f20" stroke-miterlimit="10" fill="#35a348" fill-opacity=".67" />
+            <rect x="59.98" y="72.91" width="3.19" height="5.7" rx=".9" ry=".9" data-col="4" data-kind="value" data-row="6" stroke-width=".9px" stroke="#231f20" stroke-miterlimit="10" fill="#f58020" fill-opacity=".54" />
+            <rect x="12.84" y="23.37" width="52.89" height="59.23" rx="2" ry="2" stroke="#231f20" stroke-dasharray="2.43 2.43" stroke-miterlimit="2" stroke-width=".6px" fill="none" />
+          </g>
+        </g>
+      </g>
+      <g transform="translate(-11.1100 67.0000)">
+        <g>
+          <g data-panel="keys-first">
+            <g>
+              <path id="g0-771" d="M86.43,16.03l-2.39-5.28c-.11-.25-.22-.25-.44-.25h-2.21v.46h1.07v5.61q0,.23-.29.26c-.24.03-.26.03-.54.03h-.25v.46c.37-.03.95-.03,1.34-.03.41,0,.94,0,1.35.03v-.46h-.25c-.18,0-.35,0-.53-.03-.29-.03-.3-.04-.3-.26v-5.48h0l2.71,5.99c.09.2.21.25.33.25.2,0,.28-.15.33-.24l2.78-6.13h0v5.9h-1.07v.46c.36-.03,1.29-.03,1.69-.03s1.35,0,1.7.03v-.46h-1.07v-5.9h1.07v-.46h-2.2c-.22,0-.33,0-.44.25l-2.39,5.28h0Z" fill="#2da048" />
+              <path id="g2-107" d="M94.12,16.96c.86-.66,1.09-.85,1.58-.86v-.25c-.15.01-.33.03-.48.03-.28,0-.56,0-.84-.03v.25c.09.01.13.08.13.12,0,.11-.14.25-.21.31l-1.04.8v-3.31l-1.05.08v.25c.46,0,.53.05.53.39v3.58c0,.3-.07.3-.53.3v.25c.26-.03.51-.03.77-.03s.51,0,.77.03v-.25c-.45,0-.53,0-.53-.3v-.66l.5-.39.76.94c.07.09.16.2.16.29,0,.11-.13.12-.2.12v.25c.09,0,.59-.03.79-.03s.4.01.61.03v-.25c-.26,0-.41-.03-.61-.26l-1.12-1.37h0Z" fill="#2da048" />
+              <path id="g2-101" d="M98.9,17.26c.15,0,.2,0,.2-.15,0-.61-.34-1.36-1.38-1.36-.91,0-1.61.73-1.61,1.59s.77,1.6,1.7,1.6,1.29-.75,1.29-.91c0-.03-.01-.1-.11-.1-.09,0-.1.04-.13.11-.21.56-.75.68-1,.68-.33,0-.64-.15-.85-.41-.26-.32-.26-.75-.26-1.02h2.16-.01ZM96.75,17.07c.07-.99.7-1.14.97-1.14.86,0,.89.97.89,1.14h-1.86Z" fill="#2da048" />
+              <path id="g2-121" d="M102.68,16.52c.2-.43.55-.44.66-.44v-.25c-.2.01-.33.03-.53.03-.19,0-.45,0-.64-.03v.25c.22.01.29.15.29.26,0,.09-.04.15-.06.21l-.77,1.65-.86-1.84s-.04-.09-.04-.14c0-.16.24-.16.35-.16v-.25c-.1,0-.61.03-.8.03-.21,0-.48,0-.69-.03v.25c.39,0,.46.03.57.25l1.18,2.51c-.06.14-.14.28-.2.41-.15.34-.37.81-.85.81-.18,0-.22-.04-.3-.09,0,0,.2-.08.2-.3,0-.17-.13-.3-.3-.3s-.31.12-.31.31c0,.32.33.57.7.57.59,0,.94-.62,1.04-.82l1.35-2.91h.01Z" fill="#2da048" />
+              <path id="g2-115" d="M106.2,15.92c0-.11,0-.19-.1-.19-.04,0-.05,0-.14.09-.01,0-.09.08-.13.1-.21-.15-.48-.19-.74-.19-1,0-1.24.52-1.24.88,0,.23.1.4.26.55.26.23.53.28.96.35.35.06.91.16.91.62,0,.28-.19.59-.86.59s-.91-.44-1.04-.91c-.02-.09-.02-.11-.13-.11-.11,0-.11.05-.11.19v.86c0,.11,0,.19.1.19.06,0,.2-.15.34-.3.31.29.69.3.85.3.91,0,1.24-.49,1.24-.99,0-.26-.11-.48-.3-.64-.26-.25-.59-.3-.83-.34-.56-.1-1.01-.19-1.01-.55,0-.23.19-.5.85-.5.81,0,.85.56.86.76,0,.08.09.08.11.08.11,0,.11-.05.11-.19v-.65h.01Z" fill="#2da048" />
+              <path id="g1-45" d="M109.47,16.98v-.57h-2.64v.57h2.64Z" fill="#2da048" />
+              <path id="g2-12" d="M112.75,15.82c-.07,0-.11,0-.13.01s-.02,0-.13,0h-1.11v-.76c0-.69.71-.95,1.2-.95.24,0,.48.05.65.2-.25.05-.28.25-.28.34,0,.21.18.34.34.34.13,0,.34-.09.34-.35,0-.39-.39-.71-1.04-.71-.72,0-1.73.32-1.73,1.14v.76h-.6v.25h.6v2.2c0,.3-.07.3-.53.3v.25s.5-.03.77-.03.53,0,.79.03v-.25c-.45,0-.53,0-.53-.3v-2.2h1.39c.29,0,.34.08.34.37v1.82c0,.3-.07.3-.53.3v.25s.5-.03.77-.03.53,0,.79.03v-.25c-.45,0-.53,0-.53-.3v-2.54l-.92.06h.05Z" fill="#2da048" />
+              <path id="g2-1141" d="M115.94,17.26c0-.59.28-1.29.94-1.29-.06.05-.11.14-.11.25,0,.23.19.32.31.32.16,0,.33-.11.33-.32,0-.24-.22-.45-.55-.45-.35,0-.74.21-.94.75h0v-.75l-1,.08v.25c.46,0,.53.05.53.39v1.81c0,.3-.07.3-.53.3v.25s.51-.03.8-.03.61.01.91.03v-.25h-.14c-.51,0-.51-.08-.51-.31v-1.02h-.04Z" fill="#2da048" />
+              <path id="g2-1151" d="M120.3,15.92c0-.11,0-.19-.1-.19-.04,0-.05,0-.14.09-.01,0-.09.08-.13.1-.21-.15-.48-.19-.74-.19-1,0-1.24.52-1.24.88,0,.23.1.4.26.55.26.23.53.28.96.35.35.06.91.16.91.62,0,.28-.19.59-.86.59s-.91-.44-1.04-.91c-.02-.09-.02-.11-.13-.11-.11,0-.11.05-.11.19v.86c0,.11,0,.19.1.19.06,0,.2-.15.34-.3.31.29.69.3.85.3.91,0,1.24-.49,1.24-.99,0-.26-.11-.48-.3-.64-.26-.25-.59-.3-.83-.34-.56-.1-1.01-.19-1.01-.55,0-.23.19-.5.85-.5.81,0,.85.56.86.76,0,.08.09.08.11.08.11,0,.11-.05.11-.19v-.65h.01Z" fill="#2da048" />
+              <path id="g2-1161" d="M122.22,16.09h1.09v-.25h-1.09v-1.29h-.24c0,.62-.29,1.31-.96,1.34v.2h.65v1.89c0,.77.59.94.97.94.46,0,.79-.4.79-.95v-.39h-.24v.37c0,.48-.22.74-.5.74-.48,0-.48-.59-.48-.71v-1.89Z" fill="#2da048" />
+            </g>
+            <g data-mode="keys-first">
+              <g isolation="isolate">
+                <text transform="translate(83.41 32.26)" isolation="isolate" font-family="Helvetica" fill="#231f20" font-size="5px">
+                  <tspan x="0" y="0">‹A›</tspan>
+                </text>
+              </g>
+              <g>
+                <g isolation="isolate">
+                  <text transform="translate(80.47 41.37)" isolation="isolate" font-family="Helvetica" fill="#231f20" font-size="5px">
+                    <tspan x="0" y="0">‹R</tspan>
+                  </text>
+                </g>
+                <g isolation="isolate">
+                  <text transform="translate(85.74 42.37)" font-size="3px" isolation="isolate" font-family="Helvetica" fill="#231f20">
+                    <tspan x="0" y="0">AB</tspan>
+                  </text>
+                </g>
+                <g isolation="isolate">
+                  <text transform="translate(89.75 41.37)" isolation="isolate" font-family="Helvetica" fill="#231f20" font-size="5px">
+                    <tspan x="0" y="0">›</tspan>
+                  </text>
+                </g>
+              </g>
+              <g isolation="isolate">
+                <text transform="translate(83.41 50.48)" isolation="isolate" font-family="Helvetica" fill="#231f20" font-size="5px">
+                  <tspan x="0" y="0">‹B›</tspan>
+                </text>
+              </g>
+              <g isolation="isolate">
+                <text transform="translate(83.41 59.59)" isolation="isolate" font-family="Helvetica" fill="#231f20" font-size="5px">
+                  <tspan x="0" y="0">‹B›</tspan>
+                </text>
+              </g>
+              <g>
+                <g isolation="isolate">
+                  <text transform="translate(80.39 68.7)" isolation="isolate" font-family="Helvetica" fill="#231f20" font-size="5px">
+                    <tspan x="0" y="0">‹R</tspan>
+                  </text>
+                </g>
+                <g isolation="isolate">
+                  <text transform="translate(85.66 69.7)" font-size="3px" isolation="isolate" font-family="Helvetica" fill="#231f20">
+                    <tspan x="0" y="0">BC</tspan>
+                  </text>
+                </g>
+                <g isolation="isolate">
+                  <text transform="translate(89.83 68.7)" isolation="isolate" font-family="Helvetica" fill="#231f20" font-size="5px">
+                    <tspan x="0" y="0">›</tspan>
+                  </text>
+                </g>
+              </g>
+              <g isolation="isolate">
+                <text transform="translate(83.27 77.81)" isolation="isolate" font-family="Helvetica" fill="#231f20" font-size="5px">
+                  <tspan x="0" y="0">‹C›</tspan>
+                </text>
+              </g>
+              <rect x="96.39" y="27.36" width="3.19" height="5.7" rx=".9" ry=".9" data-col="1" data-kind="value" data-row="1" stroke-width=".9px" fill="#ccc" stroke="#ccc" fill-opacity=".69" />
+              <rect x="93.2" y="27.36" width="3.19" height="5.7" rx=".9" ry=".9" data-col="1" data-kind="key" data-row="1" stroke-width=".9px" stroke="#231f20" stroke-miterlimit="10" fill="#35a348" fill-opacity=".62" />
+              <rect x="105.25" y="27.36" width="3.19" height="5.7" rx=".9" ry=".9" data-col="2" data-kind="value" data-row="1" stroke-width=".9px" fill="#ccc" stroke="#ccc" fill-opacity=".52" />
+              <rect x="102.06" y="27.36" width="3.19" height="5.7" rx=".9" ry=".9" data-col="2" data-kind="key" data-row="1" stroke-width=".9px" stroke="#231f20" stroke-miterlimit="10" fill="#35a348" fill-opacity=".76" />
+              <rect x="110.92" y="27.36" width="3.19" height="5.7" rx=".9" ry=".9" data-col="3" data-kind="key" data-row="1" stroke-width=".9px" fill="#ccc" stroke="#ccc" fill-opacity=".59" />
+              <rect x="114.11" y="27.36" width="3.19" height="5.7" rx=".9" ry=".9" data-col="3" data-kind="value" data-row="1" stroke-width=".9px" stroke="#231f20" stroke-miterlimit="10" fill-opacity=".75" fill="#f58020" />
+              <rect x="119.79" y="27.36" width="3.19" height="5.7" rx=".9" ry=".9" data-col="4" data-kind="key" data-row="1" stroke-width=".9px" fill="#ccc" stroke="#ccc" fill-opacity=".58" />
+              <rect x="122.98" y="27.36" width="3.19" height="5.7" rx=".9" ry=".9" data-col="4" data-kind="value" data-row="1" stroke-width=".9px" stroke="#231f20" stroke-miterlimit="10" fill="#f58020" fill-opacity=".73" />
+              <rect x="96.39" y="36.47" width="3.19" height="5.7" rx=".9" ry=".9" data-col="1" data-kind="value" data-row="2" stroke-width=".9px" fill="#ccc" stroke="#ccc" fill-opacity=".53" />
+              <rect x="93.2" y="36.47" width="3.19" height="5.7" rx=".9" ry=".9" data-col="1" data-kind="key" data-row="2" stroke-width=".9px" stroke="#231f20" stroke-miterlimit="10" fill="#35a348" fill-opacity=".52" />
+              <rect x="105.25" y="36.47" width="3.19" height="5.7" rx=".9" ry=".9" data-col="2" data-kind="value" data-row="2" stroke-width=".9px" fill="#ccc" stroke="#ccc" fill-opacity=".46" />
+              <rect x="102.06" y="36.47" width="3.19" height="5.7" rx=".9" ry=".9" data-col="2" data-kind="key" data-row="2" stroke-width=".9px" stroke="#231f20" stroke-miterlimit="10" fill="#35a348" fill-opacity=".51" />
+              <rect x="110.92" y="36.47" width="3.19" height="5.7" rx=".9" ry=".9" data-col="3" data-kind="key" data-row="2" stroke-width=".9px" fill="#ccc" stroke="#ccc" fill-opacity=".47" />
+              <rect x="114.11" y="36.47" width="3.19" height="5.7" rx=".9" ry=".9" data-col="3" data-kind="value" data-row="2" stroke-width=".9px" stroke="#231f20" stroke-miterlimit="10" fill="#f58020" fill-opacity=".73" />
+              <rect x="119.79" y="36.47" width="3.19" height="5.7" rx=".9" ry=".9" data-col="4" data-kind="key" data-row="2" stroke-width=".9px" fill="#ccc" stroke="#ccc" fill-opacity=".79" />
+              <rect x="122.98" y="36.47" width="3.19" height="5.7" rx=".9" ry=".9" data-col="4" data-kind="value" data-row="2" stroke-width=".9px" stroke="#231f20" stroke-miterlimit="10" fill="#f58020" fill-opacity=".77" />
+              <rect x="96.39" y="45.58" width="3.19" height="5.7" rx=".9" ry=".9" data-col="1" data-kind="value" data-row="3" stroke-width=".9px" fill="#ccc" stroke="#ccc" fill-opacity=".65" />
+              <rect x="93.2" y="45.58" width="3.19" height="5.7" rx=".9" ry=".9" data-col="1" data-kind="key" data-row="3" stroke-width=".9px" stroke="#231f20" stroke-miterlimit="10" fill="#35a348" fill-opacity=".76" />
+              <rect x="105.25" y="45.58" width="3.19" height="5.7" rx=".9" ry=".9" data-col="2" data-kind="value" data-row="3" stroke-width=".9px" fill="#ccc" stroke="#ccc" fill-opacity=".6" />
+              <rect x="102.06" y="45.58" width="3.19" height="5.7" rx=".9" ry=".9" data-col="2" data-kind="key" data-row="3" stroke-width=".9px" stroke="#231f20" stroke-miterlimit="10" fill="#35a348" fill-opacity=".7" />
+              <rect x="110.92" y="45.58" width="3.19" height="5.7" rx=".9" ry=".9" data-col="3" data-kind="key" data-row="3" stroke-width=".9px" fill="#ccc" stroke="#ccc" fill-opacity=".76" />
+              <rect x="114.11" y="45.58" width="3.19" height="5.7" rx=".9" ry=".9" data-col="3" data-kind="value" data-row="3" stroke-width=".9px" stroke="#231f20" stroke-miterlimit="10" fill="#f58020" fill-opacity=".54" />
+              <rect x="119.79" y="45.58" width="3.19" height="5.7" rx=".9" ry=".9" data-col="4" data-kind="key" data-row="3" stroke-width=".9px" fill="#ccc" stroke="#ccc" fill-opacity=".55" />
+              <rect x="122.98" y="45.58" width="3.19" height="5.7" rx=".9" ry=".9" data-col="4" data-kind="value" data-row="3" stroke-width=".9px" stroke="#231f20" stroke-miterlimit="10" fill="#f58020" fill-opacity=".69" />
+              <rect x="96.39" y="54.69" width="3.19" height="5.7" rx=".9" ry=".9" data-col="1" data-kind="value" data-row="4" stroke-width=".9px" fill="#ccc" stroke="#ccc" fill-opacity=".56" />
+              <rect x="93.2" y="54.69" width="3.19" height="5.7" rx=".9" ry=".9" data-col="1" data-kind="key" data-row="4" stroke-width=".9px" stroke="#231f20" stroke-miterlimit="10" fill="#35a348" fill-opacity=".67" />
+              <rect x="105.25" y="54.69" width="3.19" height="5.7" rx=".9" ry=".9" data-col="2" data-kind="value" data-row="4" stroke-width=".9px" fill="#ccc" stroke="#ccc" fill-opacity=".59" />
+              <rect x="102.06" y="54.69" width="3.19" height="5.7" rx=".9" ry=".9" data-col="2" data-kind="key" data-row="4" stroke-width=".9px" stroke="#231f20" stroke-miterlimit="10" fill="#35a348" fill-opacity=".59" />
+              <rect x="110.92" y="54.69" width="3.19" height="5.7" rx=".9" ry=".9" data-col="3" data-kind="key" data-row="4" stroke-width=".9px" fill-opacity=".75" fill="#ccc" stroke="#ccc" />
+              <rect x="114.11" y="54.69" width="3.19" height="5.7" rx=".9" ry=".9" data-col="3" data-kind="value" data-row="4" stroke-width=".9px" stroke="#231f20" stroke-miterlimit="10" fill="#f58020" fill-opacity=".67" />
+              <rect x="119.79" y="54.69" width="3.19" height="5.7" rx=".9" ry=".9" data-col="4" data-kind="key" data-row="4" stroke-width=".9px" fill="#ccc" stroke="#ccc" fill-opacity=".62" />
+              <rect x="122.98" y="54.69" width="3.19" height="5.7" rx=".9" ry=".9" data-col="4" data-kind="value" data-row="4" stroke-width=".9px" stroke="#231f20" stroke-miterlimit="10" fill="#f58020" fill-opacity=".6" />
+              <rect x="96.39" y="63.8" width="3.19" height="5.7" rx=".9" ry=".9" data-col="1" data-kind="value" data-row="5" stroke-width=".9px" fill="#ccc" stroke="#ccc" fill-opacity=".57" />
+              <rect x="93.2" y="63.8" width="3.19" height="5.7" rx=".9" ry=".9" data-col="1" data-kind="key" data-row="5" stroke-width=".9px" stroke="#231f20" stroke-miterlimit="10" fill="#35a348" fill-opacity=".42" />
+              <rect x="105.25" y="63.8" width="3.19" height="5.7" rx=".9" ry=".9" data-col="2" data-kind="value" data-row="5" stroke-width=".9px" fill="#ccc" stroke="#ccc" fill-opacity=".68" />
+              <rect x="102.06" y="63.8" width="3.19" height="5.7" rx=".9" ry=".9" data-col="2" data-kind="key" data-row="5" stroke-width=".9px" stroke="#231f20" stroke-miterlimit="10" fill="#35a348" fill-opacity=".59" />
+              <rect x="110.92" y="63.8" width="3.19" height="5.7" rx=".9" ry=".9" data-col="3" data-kind="key" data-row="5" stroke-width=".9px" fill="#ccc" stroke="#ccc" fill-opacity=".62" />
+              <rect x="114.11" y="63.8" width="3.19" height="5.7" rx=".9" ry=".9" data-col="3" data-kind="value" data-row="5" stroke-width=".9px" stroke="#231f20" stroke-miterlimit="10" fill="#f58020" fill-opacity=".43" />
+              <rect x="119.79" y="63.8" width="3.19" height="5.7" rx=".9" ry=".9" data-col="4" data-kind="key" data-row="5" stroke-width=".9px" fill="#ccc" stroke="#ccc" fill-opacity=".56" />
+              <rect x="122.98" y="63.8" width="3.19" height="5.7" rx=".9" ry=".9" data-col="4" data-kind="value" data-row="5" stroke-width=".9px" stroke="#231f20" stroke-miterlimit="10" fill="#f58020" fill-opacity=".55" />
+              <rect x="96.39" y="72.91" width="3.19" height="5.7" rx=".9" ry=".9" data-col="1" data-kind="value" data-row="6" stroke-width=".9px" fill="#ccc" stroke="#ccc" fill-opacity=".63" />
+              <rect x="93.2" y="72.91" width="3.19" height="5.7" rx=".9" ry=".9" data-col="1" data-kind="key" data-row="6" stroke-width=".9px" stroke="#231f20" stroke-miterlimit="10" fill="#35a348" fill-opacity=".42" />
+              <rect x="105.25" y="72.91" width="3.19" height="5.7" rx=".9" ry=".9" data-col="2" data-kind="value" data-row="6" stroke-width=".9px" fill="#ccc" stroke="#ccc" fill-opacity=".66" />
+              <rect x="102.06" y="72.91" width="3.19" height="5.7" rx=".9" ry=".9" data-col="2" data-kind="key" data-row="6" stroke-width=".9px" stroke="#231f20" stroke-miterlimit="10" fill="#35a348" fill-opacity=".75" />
+              <rect x="110.92" y="72.91" width="3.19" height="5.7" rx=".9" ry=".9" data-col="3" data-kind="key" data-row="6" stroke-width=".9px" fill="#ccc" stroke="#ccc" fill-opacity=".43" />
+              <rect x="114.11" y="72.91" width="3.19" height="5.7" rx=".9" ry=".9" data-col="3" data-kind="value" data-row="6" stroke-width=".9px" stroke="#231f20" stroke-miterlimit="10" fill="#f58020" fill-opacity=".58" />
+              <rect x="119.79" y="72.91" width="3.19" height="5.7" rx=".9" ry=".9" data-col="4" data-kind="key" data-row="6" stroke-width=".9px" fill="#ccc" stroke="#ccc" fill-opacity=".67" />
+              <rect x="122.98" y="72.91" width="3.19" height="5.7" rx=".9" ry=".9" data-col="4" data-kind="value" data-row="6" stroke-width=".9px" stroke="#231f20" stroke-miterlimit="10" fill="#f58020" fill-opacity=".54" />
+              <rect x="75.84" y="23.37" width="52.89" height="59.23" rx="2" ry="2" stroke="#231f20" stroke-dasharray="2.43 2.43" stroke-miterlimit="2" stroke-width=".6px" fill="none" />
+            </g>
+          </g>
+        </g>
+      </g>
+      <g transform="translate(-9.2200 67.0000)">
+        <g>
+          <g data-panel="values-first">
+            <g>
+              <path id="g0-772" d="M146.32,16.03l-2.39-5.28c-.11-.25-.22-.25-.44-.25h-2.21v.46h1.07v5.61q0,.23-.29.26c-.24.03-.26.03-.54.03h-.25v.46c.37-.03.95-.03,1.34-.03.41,0,.94,0,1.35.03v-.46h-.25c-.18,0-.35,0-.53-.03-.29-.03-.3-.04-.3-.26v-5.48h0l2.71,5.99c.09.2.21.25.33.25.2,0,.28-.15.33-.24l2.78-6.13h0v5.9h-1.07v.46c.36-.03,1.29-.03,1.69-.03s1.35,0,1.7.03v-.46h-1.07v-5.9h1.07v-.46h-2.2c-.22,0-.33,0-.44.25l-2.39,5.28h0Z" fill="#f57e20" />
+              <path id="g2-118" d="M155.05,16.52c.2-.43.55-.44.65-.44v-.25c-.18.01-.35.03-.53.03-.19,0-.45,0-.64-.03v.25c.29.01.29.25.29.26,0,.04,0,.1-.05.2l-.79,1.73-.86-1.9s-.04-.09-.04-.14c0-.16.24-.16.35-.16v-.25s-.51.03-.8.03c-.21,0-.48,0-.69-.03v.25c.39,0,.46.01.57.25l1.1,2.42c.04.09.07.15.2.15.14,0,.16-.06.2-.14l1.03-2.25h0Z" fill="#f57e20" />
+              <path id="g2-97" d="M158.62,16.97c0-.38,0-.64-.33-.89-.29-.24-.62-.35-1.04-.35-.66,0-1.12.25-1.12.68,0,.23.15.34.34.34s.33-.14.33-.32c0-.11-.05-.26-.25-.32.25-.17.65-.17.7-.17.39,0,.81.26.81.85v.21c-.39.01-.85.04-1.35.23-.62.23-.83.61-.83.93,0,.6.72.77,1.23.77.56,0,.89-.31,1.04-.59.02.29.21.55.54.55.01,0,.69,0,.69-.66v-.39h-.24v.37c0,.08,0,.4-.26.4s-.26-.32-.26-.41v-1.22h.01ZM158.07,17.86c0,.68-.59.86-.9.86-.35,0-.69-.24-.69-.57,0-.39.34-.93,1.59-.97v.69Z" fill="#f57e20" />
+              <path id="g2-1081" d="M160.92,14.01l-1.05.08v.25c.46,0,.53.05.53.39v3.58c0,.3-.07.3-.53.3v.25s.5-.03.77-.03.53,0,.79.03v-.25c-.45,0-.53,0-.53-.3v-4.29h.01Z" fill="#f57e20" />
+              <path id="g2-117" d="M164.25,15.84v.25c.46,0,.53.05.53.39v1.19c0,.61-.4,1.04-.92,1.04-.64,0-.66-.3-.66-.65v-2.3l-1.07.08v.25c.53,0,.53.03.53.64v1.05c0,.48,0,1.13,1.16,1.13.15,0,.66,0,1-.59h0v.59l1.05-.08v-.25c-.46,0-.53-.05-.53-.39v-2.44l-1.07.08v.02Z" fill="#f57e20" />
+              <path id="g2-1011" d="M169.2,17.26c.15,0,.2,0,.2-.15,0-.61-.34-1.36-1.38-1.36-.91,0-1.61.73-1.61,1.59s.77,1.6,1.7,1.6,1.29-.75,1.29-.91c0-.03-.01-.1-.11-.1-.09,0-.1.04-.13.11-.21.56-.75.68-1,.68-.33,0-.64-.15-.85-.41-.26-.32-.26-.75-.26-1.02h2.16-.01ZM167.04,17.07c.07-.99.7-1.14.97-1.14.86,0,.89.97.89,1.14h-1.86Z" fill="#f57e20" />
+              <path id="g2-1152" d="M172.32,15.92c0-.11,0-.19-.1-.19-.04,0-.05,0-.14.09-.01,0-.09.08-.13.1-.21-.15-.48-.19-.74-.19-1,0-1.24.52-1.24.88,0,.23.1.4.26.55.26.23.53.28.96.35.35.06.91.16.91.62,0,.28-.19.59-.86.59s-.91-.44-1.04-.91c-.02-.09-.02-.11-.13-.11-.11,0-.11.05-.11.19v.86c0,.11,0,.19.1.19.06,0,.2-.15.34-.3.31.29.69.3.85.3.91,0,1.24-.49,1.24-.99,0-.26-.11-.48-.3-.64-.26-.25-.59-.3-.83-.34-.56-.1-1.01-.19-1.01-.55,0-.23.19-.5.85-.5.81,0,.85.56.86.76,0,.08.09.08.11.08.11,0,.11-.05.11-.19v-.65h.01Z" fill="#f57e20" />
+              <path id="g1-451" d="M175.58,16.98v-.57h-2.64v.57h2.64Z" fill="#f57e20" />
+              <path id="g2-122" d="M178.88,15.82c-.07,0-.11,0-.13.01s-.02,0-.13,0h-1.11v-.76c0-.69.71-.95,1.2-.95.24,0,.48.05.65.2-.25.05-.28.25-.28.34,0,.21.18.34.34.34.13,0,.34-.09.34-.35,0-.39-.39-.71-1.04-.71-.72,0-1.73.32-1.73,1.14v.76h-.6v.25h.6v2.2c0,.3-.07.3-.53.3v.25s.5-.03.77-.03.53,0,.79.03v-.25c-.45,0-.53,0-.53-.3v-2.2h1.39c.29,0,.34.08.34.37v1.82c0,.3-.07.3-.53.3v.25s.5-.03.77-.03.53,0,.79.03v-.25c-.45,0-.53,0-.53-.3v-2.54l-.92.06h.05Z" fill="#f57e20" />
+              <path id="g2-1142" d="M182.05,17.26c0-.59.28-1.29.94-1.29-.06.05-.11.14-.11.25,0,.23.19.32.31.32.16,0,.33-.11.33-.32,0-.24-.22-.45-.55-.45-.35,0-.74.21-.94.75h0v-.75l-1,.08v.25c.46,0,.53.05.53.39v1.81c0,.3-.07.3-.53.3v.25s.51-.03.8-.03.61.01.91.03v-.25h-.14c-.51,0-.51-.08-.51-.31v-1.02h-.04Z" fill="#f57e20" />
+              <path id="g2-1153" d="M186.42,15.92c0-.11,0-.19-.1-.19-.04,0-.05,0-.14.09-.01,0-.09.08-.13.1-.21-.15-.48-.19-.74-.19-1,0-1.24.52-1.24.88,0,.23.1.4.26.55.26.23.53.28.96.35.35.06.91.16.91.62,0,.28-.19.59-.86.59s-.91-.44-1.04-.91c-.02-.09-.02-.11-.13-.11-.11,0-.11.05-.11.19v.86c0,.11,0,.19.1.19.06,0,.2-.15.34-.3.31.29.69.3.85.3.91,0,1.24-.49,1.24-.99,0-.26-.11-.48-.3-.64-.26-.25-.59-.3-.83-.34-.56-.1-1.01-.19-1.01-.55,0-.23.19-.5.85-.5.81,0,.85.56.86.76,0,.08.09.08.11.08.11,0,.11-.05.11-.19v-.65h.01Z" fill="#f57e20" />
+              <path id="g2-1162" d="M188.33,16.09h1.09v-.25h-1.09v-1.29h-.24c0,.62-.29,1.31-.96,1.34v.2h.65v1.89c0,.77.59.94.97.94.46,0,.79-.4.79-.95v-.39h-.24v.37c0,.48-.22.74-.5.74-.48,0-.48-.59-.48-.71v-1.89Z" fill="#f57e20" />
+            </g>
+            <g data-mode="values-first">
+              <g isolation="isolate">
+                <text transform="translate(146.41 32.26)" isolation="isolate" font-family="Helvetica" fill="#231f20" font-size="5px">
+                  <tspan x="0" y="0">‹A›</tspan>
+                </text>
+              </g>
+              <g>
+                <g isolation="isolate">
+                  <text transform="translate(143.47 41.37)" isolation="isolate" font-family="Helvetica" fill="#231f20" font-size="5px">
+                    <tspan x="0" y="0">‹R</tspan>
+                  </text>
+                </g>
+                <g isolation="isolate">
+                  <text transform="translate(148.74 42.37)" font-size="3px" isolation="isolate" font-family="Helvetica" fill="#231f20">
+                    <tspan x="0" y="0">AB</tspan>
+                  </text>
+                </g>
+                <g isolation="isolate">
+                  <text transform="translate(152.75 41.37)" isolation="isolate" font-family="Helvetica" fill="#231f20" font-size="5px">
+                    <tspan x="0" y="0">›</tspan>
+                  </text>
+                </g>
+              </g>
+              <g isolation="isolate">
+                <text transform="translate(146.41 50.48)" isolation="isolate" font-family="Helvetica" fill="#231f20" font-size="5px">
+                  <tspan x="0" y="0">‹B›</tspan>
+                </text>
+              </g>
+              <g isolation="isolate">
+                <text transform="translate(146.41 59.59)" isolation="isolate" font-family="Helvetica" fill="#231f20" font-size="5px">
+                  <tspan x="0" y="0">‹B›</tspan>
+                </text>
+              </g>
+              <g>
+                <g isolation="isolate">
+                  <text transform="translate(143.39 68.7)" isolation="isolate" font-family="Helvetica" fill="#231f20" font-size="5px">
+                    <tspan x="0" y="0">‹R</tspan>
+                  </text>
+                </g>
+                <g isolation="isolate">
+                  <text transform="translate(148.66 69.7)" font-size="3px" isolation="isolate" font-family="Helvetica" fill="#231f20">
+                    <tspan x="0" y="0">BC</tspan>
+                  </text>
+                </g>
+                <g isolation="isolate">
+                  <text transform="translate(152.83 68.7)" isolation="isolate" font-family="Helvetica" fill="#231f20" font-size="5px">
+                    <tspan x="0" y="0">›</tspan>
+                  </text>
+                </g>
+              </g>
+              <g isolation="isolate">
+                <text transform="translate(146.27 77.81)" isolation="isolate" font-family="Helvetica" fill="#231f20" font-size="5px">
+                  <tspan x="0" y="0">‹C›</tspan>
+                </text>
+              </g>
+              <rect x="156.2" y="27.36" width="3.19" height="5.7" rx=".9" ry=".9" data-col="1" data-kind="key" data-row="1" stroke-width=".9px" fill="#ccc" stroke="#ccc" fill-opacity=".62" />
+              <rect x="159.39" y="27.36" width="3.19" height="5.7" rx=".9" ry=".9" data-col="1" data-kind="value" data-row="1" stroke-width=".9px" stroke="#231f20" stroke-miterlimit="10" fill="#f58020" fill-opacity=".69" />
+              <rect x="165.06" y="27.36" width="3.19" height="5.7" rx=".9" ry=".9" data-col="2" data-kind="key" data-row="1" stroke-width=".9px" fill="#ccc" stroke="#ccc" fill-opacity=".76" />
+              <rect x="168.25" y="27.36" width="3.19" height="5.7" rx=".9" ry=".9" data-col="2" data-kind="value" data-row="1" stroke-width=".9px" stroke="#231f20" stroke-miterlimit="10" fill="#f58020" fill-opacity=".52" />
+              <rect x="177.11" y="27.36" width="3.19" height="5.7" rx=".9" ry=".9" data-col="3" data-kind="value" data-row="1" stroke-width=".9px" fill-opacity=".75" fill="#ccc" stroke="#ccc" />
+              <rect x="173.92" y="27.36" width="3.19" height="5.7" rx=".9" ry=".9" data-col="3" data-kind="key" data-row="1" stroke-width=".9px" stroke="#231f20" stroke-miterlimit="10" fill="#35a348" fill-opacity=".59" />
+              <rect x="185.98" y="27.36" width="3.19" height="5.7" rx=".9" ry=".9" data-col="4" data-kind="value" data-row="1" stroke-width=".9px" fill="#ccc" stroke="#ccc" fill-opacity=".73" />
+              <rect x="182.79" y="27.36" width="3.19" height="5.7" rx=".9" ry=".9" data-col="4" data-kind="key" data-row="1" stroke-width=".9px" stroke="#231f20" stroke-miterlimit="10" fill="#35a348" fill-opacity=".58" />
+              <rect x="156.2" y="36.47" width="3.19" height="5.7" rx=".9" ry=".9" data-col="1" data-kind="key" data-row="2" stroke-width=".9px" fill="#ccc" stroke="#ccc" fill-opacity=".52" />
+              <rect x="159.39" y="36.47" width="3.19" height="5.7" rx=".9" ry=".9" data-col="1" data-kind="value" data-row="2" stroke-width=".9px" stroke="#231f20" stroke-miterlimit="10" fill="#f58020" fill-opacity=".53" />
+              <rect x="165.06" y="36.47" width="3.19" height="5.7" rx=".9" ry=".9" data-col="2" data-kind="key" data-row="2" stroke-width=".9px" fill="#ccc" stroke="#ccc" fill-opacity=".51" />
+              <rect x="168.25" y="36.47" width="3.19" height="5.7" rx=".9" ry=".9" data-col="2" data-kind="value" data-row="2" stroke-width=".9px" stroke="#231f20" stroke-miterlimit="10" fill="#f58020" fill-opacity=".46" />
+              <rect x="177.11" y="36.47" width="3.19" height="5.7" rx=".9" ry=".9" data-col="3" data-kind="value" data-row="2" stroke-width=".9px" fill="#ccc" stroke="#ccc" fill-opacity=".73" />
+              <rect x="173.92" y="36.47" width="3.19" height="5.7" rx=".9" ry=".9" data-col="3" data-kind="key" data-row="2" stroke-width=".9px" stroke="#231f20" stroke-miterlimit="10" fill="#35a348" fill-opacity=".47" />
+              <rect x="185.98" y="36.47" width="3.19" height="5.7" rx=".9" ry=".9" data-col="4" data-kind="value" data-row="2" stroke-width=".9px" fill="#ccc" stroke="#ccc" fill-opacity=".77" />
+              <rect x="182.79" y="36.47" width="3.19" height="5.7" rx=".9" ry=".9" data-col="4" data-kind="key" data-row="2" stroke-width=".9px" stroke="#231f20" stroke-miterlimit="10" fill="#35a348" fill-opacity=".79" />
+              <rect x="156.2" y="45.58" width="3.19" height="5.7" rx=".9" ry=".9" data-col="1" data-kind="key" data-row="3" stroke-width=".9px" fill="#ccc" stroke="#ccc" fill-opacity=".76" />
+              <rect x="159.39" y="45.58" width="3.19" height="5.7" rx=".9" ry=".9" data-col="1" data-kind="value" data-row="3" stroke-width=".9px" stroke="#231f20" stroke-miterlimit="10" fill="#f58020" fill-opacity=".65" />
+              <rect x="165.06" y="45.58" width="3.19" height="5.7" rx=".9" ry=".9" data-col="2" data-kind="key" data-row="3" stroke-width=".9px" fill="#ccc" stroke="#ccc" fill-opacity=".7" />
+              <rect x="168.25" y="45.58" width="3.19" height="5.7" rx=".9" ry=".9" data-col="2" data-kind="value" data-row="3" stroke-width=".9px" stroke="#231f20" stroke-miterlimit="10" fill="#f58020" fill-opacity=".6" />
+              <rect x="177.11" y="45.58" width="3.19" height="5.7" rx=".9" ry=".9" data-col="3" data-kind="value" data-row="3" stroke-width=".9px" fill="#ccc" stroke="#ccc" fill-opacity=".54" />
+              <rect x="173.92" y="45.58" width="3.19" height="5.7" rx=".9" ry=".9" data-col="3" data-kind="key" data-row="3" stroke-width=".9px" stroke="#231f20" stroke-miterlimit="10" fill="#35a348" fill-opacity=".76" />
+              <rect x="185.98" y="45.58" width="3.19" height="5.7" rx=".9" ry=".9" data-col="4" data-kind="value" data-row="3" stroke-width=".9px" fill="#ccc" stroke="#ccc" fill-opacity=".69" />
+              <rect x="182.79" y="45.58" width="3.19" height="5.7" rx=".9" ry=".9" data-col="4" data-kind="key" data-row="3" stroke-width=".9px" stroke="#231f20" stroke-miterlimit="10" fill="#35a348" fill-opacity=".55" />
+              <rect x="156.2" y="54.69" width="3.19" height="5.7" rx=".9" ry=".9" data-col="1" data-kind="key" data-row="4" stroke-width=".9px" fill="#ccc" stroke="#ccc" fill-opacity=".67" />
+              <rect x="159.39" y="54.69" width="3.19" height="5.7" rx=".9" ry=".9" data-col="1" data-kind="value" data-row="4" stroke-width=".9px" stroke="#231f20" stroke-miterlimit="10" fill="#f58020" fill-opacity=".56" />
+              <rect x="165.06" y="54.69" width="3.19" height="5.7" rx=".9" ry=".9" data-col="2" data-kind="key" data-row="4" stroke-width=".9px" fill="#ccc" stroke="#ccc" fill-opacity=".59" />
+              <rect x="168.25" y="54.69" width="3.19" height="5.7" rx=".9" ry=".9" data-col="2" data-kind="value" data-row="4" stroke-width=".9px" stroke="#231f20" stroke-miterlimit="10" fill="#f58020" fill-opacity=".59" />
+              <rect x="177.11" y="54.69" width="3.19" height="5.7" rx=".9" ry=".9" data-col="3" data-kind="value" data-row="4" stroke-width=".9px" fill="#ccc" stroke="#ccc" fill-opacity=".67" />
+              <rect x="173.92" y="54.69" width="3.19" height="5.7" rx=".9" ry=".9" data-col="3" data-kind="key" data-row="4" stroke-width=".9px" stroke="#231f20" stroke-miterlimit="10" fill="#35a348" fill-opacity=".75" />
+              <rect x="185.98" y="54.69" width="3.19" height="5.7" rx=".9" ry=".9" data-col="4" data-kind="value" data-row="4" stroke-width=".9px" fill="#ccc" stroke="#ccc" fill-opacity=".6" />
+              <rect x="182.79" y="54.69" width="3.19" height="5.7" rx=".9" ry=".9" data-col="4" data-kind="key" data-row="4" stroke-width=".9px" stroke="#231f20" stroke-miterlimit="10" fill="#35a348" fill-opacity=".62" />
+              <rect x="156.2" y="63.8" width="3.19" height="5.7" rx=".9" ry=".9" data-col="1" data-kind="key" data-row="5" stroke-width=".9px" fill="#ccc" stroke="#ccc" fill-opacity=".42" />
+              <rect x="159.39" y="63.8" width="3.19" height="5.7" rx=".9" ry=".9" data-col="1" data-kind="value" data-row="5" stroke-width=".9px" stroke="#231f20" stroke-miterlimit="10" fill="#f58020" fill-opacity=".57" />
+              <rect x="165.06" y="63.8" width="3.19" height="5.7" rx=".9" ry=".9" data-col="2" data-kind="key" data-row="5" stroke-width=".9px" fill="#ccc" stroke="#ccc" fill-opacity=".59" />
+              <rect x="168.25" y="63.8" width="3.19" height="5.7" rx=".9" ry=".9" data-col="2" data-kind="value" data-row="5" stroke-width=".9px" stroke="#231f20" stroke-miterlimit="10" fill="#f58020" fill-opacity=".68" />
+              <rect x="177.11" y="63.8" width="3.19" height="5.7" rx=".9" ry=".9" data-col="3" data-kind="value" data-row="5" stroke-width=".9px" fill="#ccc" stroke="#ccc" fill-opacity=".43" />
+              <rect x="173.92" y="63.8" width="3.19" height="5.7" rx=".9" ry=".9" data-col="3" data-kind="key" data-row="5" stroke-width=".9px" stroke="#231f20" stroke-miterlimit="10" fill="#35a348" fill-opacity=".62" />
+              <rect x="185.98" y="63.8" width="3.19" height="5.7" rx=".9" ry=".9" data-col="4" data-kind="value" data-row="5" stroke-width=".9px" fill="#ccc" stroke="#ccc" fill-opacity=".55" />
+              <rect x="182.79" y="63.8" width="3.19" height="5.7" rx=".9" ry=".9" data-col="4" data-kind="key" data-row="5" stroke-width=".9px" stroke="#231f20" stroke-miterlimit="10" fill="#35a348" fill-opacity=".56" />
+              <rect x="156.2" y="72.91" width="3.19" height="5.7" rx=".9" ry=".9" data-col="1" data-kind="key" data-row="6" stroke-width=".9px" fill="#ccc" stroke="#ccc" fill-opacity=".42" />
+              <rect x="159.39" y="72.91" width="3.19" height="5.7" rx=".9" ry=".9" data-col="1" data-kind="value" data-row="6" stroke-width=".9px" stroke="#231f20" stroke-miterlimit="10" fill="#f58020" fill-opacity=".63" />
+              <rect x="165.06" y="72.91" width="3.19" height="5.7" rx=".9" ry=".9" data-col="2" data-kind="key" data-row="6" stroke-width=".9px" fill-opacity=".75" fill="#ccc" stroke="#ccc" />
+              <rect x="168.25" y="72.91" width="3.19" height="5.7" rx=".9" ry=".9" data-col="2" data-kind="value" data-row="6" stroke-width=".9px" stroke="#231f20" stroke-miterlimit="10" fill="#f58020" fill-opacity=".66" />
+              <rect x="177.11" y="72.91" width="3.19" height="5.7" rx=".9" ry=".9" data-col="3" data-kind="value" data-row="6" stroke-width=".9px" fill="#ccc" stroke="#ccc" fill-opacity=".58" />
+              <rect x="173.92" y="72.91" width="3.19" height="5.7" rx=".9" ry=".9" data-col="3" data-kind="key" data-row="6" stroke-width=".9px" stroke="#231f20" stroke-miterlimit="10" fill="#35a348" fill-opacity=".43" />
+              <rect x="185.98" y="72.91" width="3.19" height="5.7" rx=".9" ry=".9" data-col="4" data-kind="value" data-row="6" stroke-width=".9px" fill="#ccc" stroke="#ccc" fill-opacity=".54" />
+              <rect x="182.79" y="72.91" width="3.19" height="5.7" rx=".9" ry=".9" data-col="4" data-kind="key" data-row="6" stroke-width=".9px" stroke="#231f20" stroke-miterlimit="10" fill="#35a348" fill-opacity=".67" />
+              <rect x="138.84" y="23.37" width="52.89" height="59.23" rx="2" ry="2" stroke="#231f20" stroke-dasharray="2.43 2.43" stroke-miterlimit="2" stroke-width=".6px" fill="none" />
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

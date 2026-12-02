@@ -1,0 +1,72 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" id="fig5-02a-erasure-pairs" width="155" height="43.75" viewBox="138.625 122 155 43.75" version="1.1">
+  <title>Fig. 5 · Erasure · Name-to-symbol and symbol-to-name pairs</title>
+  <g transform="translate(124.7500 12.0000)">
+    <g id="artwork">
+      <g id="name-symbol-pairs">
+        <line x1="35.64" y1="128.16" x2="39.64" y2="128.16" stroke-miterlimit="10" fill="none" stroke="#211e1f" stroke-width=".2px" />
+        <g id="kv-pair">
+          <rect x="41.64" y="125.31" width="3.19" height="5.7" rx=".68" ry=".68" stroke-width=".9px" stroke="#030303" stroke-miterlimit="6.75" fill="#33a248" fill-opacity=".49" />
+          <rect x="44.82" y="125.31" width="3.19" height="5.7" rx=".68" ry=".68" stroke-width=".9px" stroke="#030303" stroke-miterlimit="6.75" fill="#f58020" fill-opacity=".45" />
+        </g>
+        <text x="33.8" y="130.26" font-family="Helvetica" font-size="6" fill="#231f20" text-anchor="end" font-weight="normal" font-style="normal">“A”</text>
+        <path d="M58.63,126.05l2.38,4.4h-4.76l2.38-4.4M58.79,125.73c-.05-.09-.07-.14-.16-.14-.08,0-.1.03-.16.14l-2.55,4.72c-.05.09-.05.11-.05.14,0,.14.15.14.26.14h5.01c.13,0,.25,0,.25-.14l-.04-.12-2.57-4.74" stroke-miterlimit="10" fill="#211e1f" stroke="#040404" stroke-width=".25px" />
+        <path d="M56.53,136.59h4.19v4.36h-4.19v-4.36M61.01,136.56c0-.23-.02-.25-.25-.25h-4.27c-.22,0-.25.02-.25.25v4.42c0,.23.02.26.26.26h4.26c.23,0,.26-.02.26-.25v-4.43" stroke-miterlimit="10" fill="#211e1f" stroke="#040404" stroke-width=".25px" />
+        <path d="M58.63,151.91c-1.34,0-2.43-1.09-2.43-2.44s1.1-2.44,2.42-2.44,2.43,1.09,2.43,2.44-1.1,2.44-2.42,2.44M61.29,149.48c0-1.49-1.21-2.66-2.66-2.66s-2.67,1.18-2.67,2.66,1.21,2.66,2.66,2.66,2.67-1.18,2.67-2.66" stroke-miterlimit="10" fill="#231f20" stroke="#040404" stroke-width=".25px" />
+        <g isolation="isolate">
+          <g isolation="isolate">
+            <text transform="translate(14.41 116.31)" isolation="isolate" font-family="Helvetica" fill="#010101" font-size="7px">
+              <tspan x="0" y="0">Name-to-symbol pairs</tspan>
+            </text>
+          </g>
+        </g>
+        <g isolation="isolate">
+          <g isolation="isolate">
+            <text transform="translate(99.67 116.3)" isolation="isolate" font-family="Helvetica" fill="#010101" font-size="7px">
+              <tspan x="0" y="0">Symbol-to-name pairs</tspan>
+            </text>
+          </g>
+        </g>
+        <line x1="50.51" y1="128.16" x2="54.51" y2="128.16" stroke-miterlimit="10" fill="none" stroke="#211e1f" stroke-width=".2px" />
+        <line x1="35.64" y1="138.77" x2="39.64" y2="138.77" stroke-miterlimit="10" fill="none" stroke="#211e1f" stroke-width=".2px" />
+        <g id="kv-pair1">
+          <rect x="41.64" y="135.92" width="3.19" height="5.7" rx=".68" ry=".68" stroke-width=".9px" stroke="#030303" stroke-miterlimit="6.75" fill="#33a248" fill-opacity=".67" />
+          <rect x="44.82" y="135.92" width="3.19" height="5.7" rx=".68" ry=".68" stroke-width=".9px" fill-opacity=".44" stroke="#030303" stroke-miterlimit="6.75" fill="#f58020" />
+        </g>
+        <text x="33.8" y="140.87" font-family="Helvetica" font-size="6" fill="#231f20" text-anchor="end" font-weight="normal" font-style="normal">“B”</text>
+        <line x1="50.51" y1="138.77" x2="54.51" y2="138.77" stroke-miterlimit="10" fill="none" stroke="#211e1f" stroke-width=".2px" />
+        <line x1="35.64" y1="149.39" x2="39.64" y2="149.39" stroke-miterlimit="10" fill="none" stroke="#211e1f" stroke-width=".2px" />
+        <g id="kv-pair2">
+          <rect x="41.64" y="146.54" width="3.19" height="5.7" rx=".68" ry=".68" stroke-width=".9px" stroke="#030303" stroke-miterlimit="6.75" fill="#33a248" fill-opacity=".73" />
+          <rect x="44.82" y="146.54" width="3.19" height="5.7" rx=".68" ry=".68" stroke-width=".9px" stroke="#030303" stroke-miterlimit="6.75" fill="#f58020" fill-opacity=".57" />
+        </g>
+        <text x="33.8" y="151.48" font-family="Helvetica" font-size="6" fill="#231f20" text-anchor="end" font-weight="normal" font-style="normal">“C”</text>
+        <line x1="50.51" y1="149.39" x2="54.51" y2="149.39" stroke-miterlimit="10" fill="none" stroke="#211e1f" stroke-width=".2px" />
+        <line x1="120.9" y1="128.2" x2="124.9" y2="128.2" stroke-miterlimit="10" fill="none" stroke="#211e1f" stroke-width=".2px" />
+        <g id="kv-pair3">
+          <rect x="126.9" y="125.35" width="3.19" height="5.7" rx=".68" ry=".68" stroke-width=".9px" stroke="#030303" stroke-miterlimit="6.75" fill="#33a248" fill-opacity=".46" />
+          <rect x="130.08" y="125.35" width="3.19" height="5.7" rx=".68" ry=".68" stroke-width=".9px" fill-opacity=".44" stroke="#030303" stroke-miterlimit="6.75" fill="#f58020" />
+        </g>
+        <text x="141.8" y="130.26" font-family="Helvetica" font-size="6" fill="#231f20" text-anchor="start" font-weight="normal" font-style="normal">“A”</text>
+        <path d="M115.98,126.09l2.38,4.4h-4.76l2.38-4.4M116.14,125.77c-.05-.09-.07-.14-.16-.14-.08,0-.1.03-.16.14l-2.55,4.72c-.05.09-.05.11-.05.14,0,.14.15.14.26.14h5.01c.13,0,.25,0,.25-.14l-.04-.12-2.57-4.74" stroke-miterlimit="10" fill="#211e1f" stroke="#040404" stroke-width=".25px" />
+        <path d="M113.88,136.63h4.19v4.36h-4.19v-4.36M118.36,136.6c0-.23-.02-.25-.25-.25h-4.27c-.22,0-.25.02-.25.25v4.42c0,.23.02.26.26.26h4.26c.23,0,.26-.02.26-.25v-4.43" stroke-miterlimit="10" fill="#211e1f" stroke="#040404" stroke-width=".25px" />
+        <path d="M116.6,151.95c-1.34,0-2.43-1.09-2.43-2.44s1.1-2.44,2.42-2.44,2.43,1.09,2.43,2.44-1.1,2.44-2.42,2.44M119.26,149.52c0-1.49-1.21-2.66-2.66-2.66s-2.67,1.18-2.67,2.66,1.21,2.66,2.66,2.66,2.67-1.18,2.67-2.66" stroke-miterlimit="10" fill="#231f20" stroke="#040404" stroke-width=".25px" />
+        <line x1="135.77" y1="128.2" x2="139.77" y2="128.2" stroke-miterlimit="10" fill="none" stroke="#211e1f" stroke-width=".2px" />
+        <line x1="120.9" y1="138.81" x2="124.9" y2="138.81" stroke-miterlimit="10" fill="none" stroke="#211e1f" stroke-width=".2px" />
+        <g id="kv-pair4">
+          <rect x="126.9" y="135.96" width="3.19" height="5.7" rx=".68" ry=".68" stroke-width=".9px" stroke="#030303" stroke-miterlimit="6.75" fill="#33a248" fill-opacity=".64" />
+          <rect x="130.08" y="135.96" width="3.19" height="5.7" rx=".68" ry=".68" stroke-width=".9px" stroke="#030303" stroke-miterlimit="6.75" fill="#f58020" fill-opacity=".6" />
+        </g>
+        <text x="141.8" y="140.87" font-family="Helvetica" font-size="6" fill="#231f20" text-anchor="start" font-weight="normal" font-style="normal">“B”</text>
+        <line x1="135.77" y1="138.81" x2="139.77" y2="138.81" stroke-miterlimit="10" fill="none" stroke="#211e1f" stroke-width=".2px" />
+        <line x1="120.9" y1="149.43" x2="124.9" y2="149.43" stroke-miterlimit="10" fill="none" stroke="#211e1f" stroke-width=".2px" />
+        <g id="kv-pair5">
+          <rect x="126.9" y="146.58" width="3.19" height="5.7" rx=".68" ry=".68" stroke-width=".9px" stroke="#030303" stroke-miterlimit="6.75" fill="#33a248" fill-opacity=".58" />
+          <rect x="130.08" y="146.58" width="3.19" height="5.7" rx=".68" ry=".68" stroke-width=".9px" stroke="#030303" stroke-miterlimit="6.75" fill="#f58020" fill-opacity=".56" />
+        </g>
+        <text x="141.8" y="151.48" font-family="Helvetica" font-size="6" fill="#231f20" text-anchor="start" font-weight="normal" font-style="normal">“C”</text>
+        <line x1="135.77" y1="149.43" x2="139.77" y2="149.43" stroke-miterlimit="10" fill="none" stroke="#211e1f" stroke-width=".2px" />
+      </g>
+    </g>
+  </g>
+</svg>

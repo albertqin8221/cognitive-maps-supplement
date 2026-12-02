@@ -12,13 +12,19 @@ Choose **All models — summary** to view the tasks-by-models summary and open
 multiple detailed plots for a selected cell. Pruning trajectories are available
 in the Fig. 5 all-models summary popups.
 
-Experiment descriptions and figure captions are currently placeholders.
-Uploading this repository does not publish a website; GitHub Pages is not enabled
-as part of this project setup.
+Explanations and diagrams precede the model selector for each experiment.
+Task-specific notes remain below the interactive summary. The explanatory text
+comes from the December 1, 2026 lab notebook draft, with minor typo fixes and
+viewing instructions adapted to both summary views.
+
+The live site is published through GitHub Pages from `main` at
+https://albertqin8221.github.io/cognitive-maps-supplement/. Pushing to `main`
+updates the published website.
 
 ## Files
 
-- `index.html`: page structure and selectors.
+- `index.html`: page structure, selectors, and four experiment explanations; inline mathematics uses native MathML.
+- `explanatory-panels/`: twelve supplied explanatory SVGs, including prediction legends.
 - `style.css`: layout and appearance, supplementing LaTeX.css.
 - `script.js`: selection, clickable regions, and popup interactions.
 - `assets/`: original Della SVGs, manifests, and export README.
@@ -46,3 +52,20 @@ all-models summary popups; and role-swap response legends display “Mosaic”.
 The original export files and scientific values remain intact.
 
 Review the updated site before committing and pushing changes with Git.
+
+## Edit the explanations
+
+Update the four `explanation-figure_*` sections in `index.html`. SVGs are copied
+from `Extra SI figure panels/Final SI panels (Figs 2–5)` and retain their original
+geometry. They are independent of the Della export, so refreshing data does not
+replace them. Use the panels with legends, not the alternative in `Temporary`.
+
+All explanatory images use one reference scale, set in `style.css`, with image
+width proportional to SVG viewBox width / 413.625. This preserves consistent
+tensor cells, prediction squares, legends and text across experiments. On narrow
+screens, diagrams scroll horizontally. When replacing a panel, update its width
+ratio and aspect ratio in `index.html` if its viewBox changes.
+
+Selection changes retain the existing view until the replacement summary,
+explanatory images and page fonts are ready; obsolete requests cannot overwrite
+the latest selection. Loading feedback is delayed to avoid flashes on fast loads.

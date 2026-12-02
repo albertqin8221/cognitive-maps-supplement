@@ -19,7 +19,7 @@
     </header>
     <section class="experiment-controls" aria-label="Choose an experiment">
       <div class="control-row">
-        <label for="experiment">Experiment</label>
+        <label for="experiment">Experiment:</label>
         <select id="experiment">
           <option value="figure_2">Identity-structure separability (main-text Fig. 2; SI Fig. S9)</option>
           <option value="figure_3">Additivity of identity and structure representations (main-text Fig. 3; SI Fig. S10)</option>
@@ -29,7 +29,7 @@
       </div>
     </section>
     <section class="explanation" id="explanation-figure_2" aria-label="Explanation of main-text Figure 2">
-      <p>As we described in the main text, the mosaic activation tensor in this experiment was constructed from two source tensors, <span class="math" data-tex="\mathbf A_\text{control}">\mathbf A_\text{control}</span> and <span class="math" data-tex="\mathbf A_\text{donor}">\mathbf A_\text{donor}</span>, recorded as models processed two contexts describing the same relational structure instantiated with different sets of entity names (e.g., “Alice has daughter Beth; Beth has daughter Carol”, and “Daisy has daughter Eve; Eve has daughter Fiona”). <span class="math" data-tex="\mathbf A_\text{mosaic}">\mathbf A_\text{mosaic}</span> was constructed by replacing the row in <span class="math" data-tex="\mathbf A_\text{control}">\mathbf A_\text{control}</span> at the first occurence of the second entity with the corresponding row in <span class="math" data-tex="\mathbf A_\text{donor}">\mathbf A_\text{donor}</span>. This construction is diagrammed below:</p>
+      <p>As we described in the main text, the mosaic activation tensor in this experiment was constructed from two source tensors, <span class="math" data-tex="\mathbf A_\text{control}">\mathbf A_\text{control}</span> and <span class="math" data-tex="\mathbf A_\text{donor}">\mathbf A_\text{donor}</span>, recorded as models processed two contexts describing the same relational structure instantiated with different sets of entity names (e.g., “Alice has daughter Beth; Beth has daughter Carol”, and “Daisy has daughter Eve; Eve has daughter Fiona”). <span class="math" data-tex="\mathbf A_\text{mosaic}">\mathbf A_\text{mosaic}</span> was constructed by replacing the row in <span class="math" data-tex="\mathbf A_\text{control}">\mathbf A_\text{control}</span> at the first occurrence of the second entity with the corresponding row in <span class="math" data-tex="\mathbf A_\text{donor}">\mathbf A_\text{donor}</span>. This construction is diagrammed below:</p>
 
       <div class="explanatory-panel-scroll" tabindex="0" aria-label="Explanatory diagram; scroll horizontally on narrow screens">
         <img class="explanatory-panel" src="explanatory-panels/fig2-01-mosaic-construction.svg" alt="Control and donor contexts share a relational structure. The mosaic replaces the first row for the second entity with the donor row." width="186" height="92" style="--panel-width-ratio: 0.4484738592; aspect-ratio: 185.5 / 92.125" decoding="async">
@@ -104,12 +104,12 @@
         <img class="explanatory-panel" src="explanatory-panels/fig5-04-editing-expected-outcomes.svg" alt="Edited name-to-symbol pairs associate the first donor name with the first control role, changing responses in both query directions." width="266" height="47" style="--panel-width-ratio: 0.6430945905; aspect-ratio: 266.0 / 46.75" decoding="async">
       </div>
 
-      <p>Because here, unlike in the main text, we present yes-or-no questions, models’ responses for either query direction should be affected by the manipulation (c.f. SI, section VII).</p>
+      <p>Because here, unlike in the main text, we present yes-or-no questions, models’ responses for either query direction should be affected by the manipulation (cf. SI, section VII).</p>
     </section>
     <section class="experiment-controls results-controls" aria-label="Explore results">
       <p>Below, we present the complete set of results for this experiment across models and tasks. To view the results, select a model (or choose “All models — summary”), then click on any cell in the summary diagram to view a detailed plot of the results for a particular model, task, and query.</p>
       <div class="control-row">
-        <label for="model">Model</label>
+        <label for="model">Model:</label>
         <select id="model">
           <option value="all">All models — summary</option>
           <option value="gemma-27b" selected>Gemma-3-27B</option>

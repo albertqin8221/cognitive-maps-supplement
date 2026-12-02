@@ -113,7 +113,7 @@
             <path d="M21.37,268.77h26.09l-26.09-26.09v26.09" fill="none" stroke="#010101" stroke-linecap="square" stroke-linejoin="round" stroke-width="1.7543505742489036" />
             <text x="21.419999999999998" y="233.21333333333334" font-family="Helvetica" font-size="13.333333333333332" fill="#231f20" text-anchor="middle" font-weight="normal" font-style="italic">Yes</text>
             <text x="21.419999999999998" y="285.57000000000005" font-family="Helvetica" font-size="13.333333333333332" fill="#231f20" text-anchor="middle" font-weight="normal" font-style="italic">Unk.</text>
-            <text x="63.19333333333333" y="285.57000000000005" font-family="Helvetica" font-size="13.333333333333332" fill="#231f20" text-anchor="middle" font-weight="normal" font-style="italic">No</text>
+            <text x="56.614518679900" y="285.57000000000005" font-family="Helvetica" font-size="13.333333333333332" fill="#231f20" text-anchor="middle" font-weight="normal" font-style="italic">No</text>
           </g>
         </g>
       </g>

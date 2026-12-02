@@ -5,8 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Cognitive Maps — Interactive Supplementary Figures</title>
   <link rel="stylesheet" href="vendor/latex.css">
+  <link rel="stylesheet" href="vendor/katex/katex.min.css">
   <link rel="stylesheet" href="style.css">
   <script src="data.js" defer></script>
+  <script src="vendor/katex/katex.min.js" defer></script>
   <script src="script.js" defer></script>
 </head>
 <body>
@@ -17,7 +19,7 @@
     </header>
     <section class="experiment-controls" aria-label="Choose an experiment">
       <div class="control-row">
-        <label for="experiment">Select experiment</label>
+        <label for="experiment">Experiment</label>
         <select id="experiment">
           <option value="figure_2">Identity-structure separability (main-text Fig. 2; SI Fig. S9)</option>
           <option value="figure_3">Additivity of identity and structure representations (main-text Fig. 3; SI Fig. S10)</option>
@@ -27,45 +29,45 @@
       </div>
     </section>
     <section class="explanation" id="explanation-figure_2" aria-label="Explanation of main-text Figure 2">
-      <p>As we described in the main text, the mosaic activation tensor in this experiment was constructed from two source tensors, <math xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi mathvariant="bold">A</mi><mtext>control</mtext></msub></math> and <math xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi mathvariant="bold">A</mi><mtext>donor</mtext></msub></math>, recorded as models processed two contexts describing the same relational structure instantiated with different sets of entity names (e.g., “Alice has daughter Beth; Beth has daughter Carol”, and “Daisy has daughter Eve; Eve has daughter Fiona”). <math xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi mathvariant="bold">A</mi><mtext>mosaic</mtext></msub></math> was constructed by replacing the row in <math xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi mathvariant="bold">A</mi><mtext>control</mtext></msub></math> at the first occurrence of the second entity with the corresponding row in <math xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi mathvariant="bold">A</mi><mtext>donor</mtext></msub></math>. This construction is diagrammed below:</p>
+      <p>As we described in the main text, the mosaic activation tensor in this experiment was constructed from two source tensors, <span class="math" data-tex="\mathbf A_\text{control}">\mathbf A_\text{control}</span> and <span class="math" data-tex="\mathbf A_\text{donor}">\mathbf A_\text{donor}</span>, recorded as models processed two contexts describing the same relational structure instantiated with different sets of entity names (e.g., “Alice has daughter Beth; Beth has daughter Carol”, and “Daisy has daughter Eve; Eve has daughter Fiona”). <span class="math" data-tex="\mathbf A_\text{mosaic}">\mathbf A_\text{mosaic}</span> was constructed by replacing the row in <span class="math" data-tex="\mathbf A_\text{control}">\mathbf A_\text{control}</span> at the first occurence of the second entity with the corresponding row in <span class="math" data-tex="\mathbf A_\text{donor}">\mathbf A_\text{donor}</span>. This construction is diagrammed below:</p>
 
       <div class="explanatory-panel-scroll" tabindex="0" aria-label="Explanatory diagram; scroll horizontally on narrow screens">
         <img class="explanatory-panel" src="explanatory-panels/fig2-01-mosaic-construction.svg" alt="Control and donor contexts share a relational structure. The mosaic replaces the first row for the second entity with the donor row." width="186" height="92" style="--panel-width-ratio: 0.4484738592; aspect-ratio: 185.5 / 92.125" decoding="async">
       </div>
 
-      <p>As we argued in the main text, the hypothesis that the activation tensor carries an abstract representation of relational structure that is separable from the representation of entity identity predicts that models will recover relationships from <math xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi mathvariant="bold">A</mi><mtext>mosaic</mtext></msub></math> as if the donor name is associated with the corresponding control name’s role in the overall relational structure:</p>
+      <p>As we argued in the main text, the hypothesis that the activation tensor carries an abstract representation of relational structure that is separable from the representation of entity identity predicts that models will recover relationships from <span class="math" data-tex="\mathbf A_\text{mosaic}">\mathbf A_\text{mosaic}</span> as if the donor name is associated with the corresponding control name’s role in the overall relational structure:</p>
 
       <div class="explanatory-panel-scroll" tabindex="0" aria-label="Explanatory diagram; scroll horizontally on narrow screens">
         <img class="explanatory-panel" src="explanatory-panels/fig2-02-expected-outcomes.svg" alt="Predicted name–symbol associations and control/mosaic responses when entity identity and relational structure are separable." width="336" height="85" style="--panel-width-ratio: 0.8111211846; aspect-ratio: 335.5 / 85.375" decoding="async">
       </div>
     </section>
     <section class="explanation" id="explanation-figure_3" aria-label="Explanation of main-text Figure 3" hidden>
-      <p>As we described in the main text, the mosaic activation tensor in this experiment was constructed from three source tensors, <math xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi mathvariant="bold">A</mi><mtext>control</mtext></msub></math>, <math xmlns="http://www.w3.org/1998/Math/MathML"><msubsup><mi mathvariant="bold">A</mi><mtext>donor</mtext><mrow><mo>(</mo><mn>1</mn><mo>)</mo></mrow></msubsup></math> and <math xmlns="http://www.w3.org/1998/Math/MathML"><msubsup><mi mathvariant="bold">A</mi><mtext>donor</mtext><mrow><mo>(</mo><mn>2</mn><mo>)</mo></mrow></msubsup></math>. The two donor tensors were recorded as models processed two prompts that placed the same entity in two different roles. We constructed a “role-swap vector” by subtracting the corresponding rows of the donor tensors, then added and subtracted this vector to and from the relevant rows of <math xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi mathvariant="bold">A</mi><mtext>control</mtext></msub></math> to build <math xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi mathvariant="bold">A</mi><mtext>mosaic</mtext></msub></math>. This construction is diagrammed below:</p>
+      <p>As we described in the main text, the mosaic activation tensor in this experiment was constructed from three source tensors, <span class="math" data-tex="\mathbf A_\text{control}">\mathbf A_\text{control}</span>, <span class="math" data-tex="\mathbf A_\text{donor}^{(1)}">\mathbf A_\text{donor}^{(1)}</span> and <span class="math" data-tex="\mathbf A_\text{donor}^{(2)}">\mathbf A_\text{donor}^{(2)}</span>. The two donor tensors were recorded as models processed two prompts that placed the same entity in two different roles. We constructed a “role-swap vector” by subtracting the corresponding rows of the donor tensors, then added and subtracted this vector to and from the relevant rows of <span class="math" data-tex="\mathbf A_\text{control}">\mathbf A_\text{control}</span> to build <span class="math" data-tex="\mathbf A_\text{mosaic}">\mathbf A_\text{mosaic}</span>. This construction is diagrammed below:</p>
 
       <div class="explanatory-panel-scroll" tabindex="0" aria-label="Explanatory diagram; scroll horizontally on narrow screens">
         <img class="explanatory-panel" src="explanatory-panels/fig3-01-mosaic-construction.svg" alt="A role-swap vector is computed from two donor rows, then added to one control row and subtracted from another." width="250" height="107" style="--panel-width-ratio: 0.6050166213; aspect-ratio: 250.25 / 107.0" decoding="async">
       </div>
 
-      <p>The <i>parallelogram hypothesis </i>that we articulated in the main text predicts that models will recover relationships from <math xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi mathvariant="bold">A</mi><mtext>mosaic</mtext></msub></math> as if the two control entities had exchanged roles:</p>
+      <p>The <i>parallelogram hypothesis </i>that we articulated in the main text predicts that models will recover relationships from <span class="math" data-tex="\mathbf A_\text{mosaic}">\mathbf A_\text{mosaic}</span> as if the two control entities had exchanged roles:</p>
 
       <div class="explanatory-panel-scroll" tabindex="0" aria-label="Explanatory diagram; scroll horizontally on narrow screens">
         <img class="explanatory-panel" src="explanatory-panels/fig3-02-expected-outcomes.svg" alt="The parallelogram hypothesis predicts that the first and final control entities exchange roles." width="356" height="72" style="--panel-width-ratio: 0.8609851919; aspect-ratio: 356.125 / 72.375" decoding="async">
       </div>
     </section>
     <section class="explanation" id="explanation-figure_4" aria-label="Explanation of main-text Figure 4" hidden>
-      <p>As we described in the main text, the mosaic activation tensor in this experiment was constructed from two source tensors, <math xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi mathvariant="bold">A</mi><mtext>control</mtext></msub></math> and <math xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi mathvariant="bold">A</mi><mtext>donor</mtext></msub></math>, recorded as models processed two prompts that differed only in the identity of the first relationship (e.g., “Alice has daughter Beth; Beth has daughter Carol” and “Alice has <i>mother</i> Beth; Beth has daughter Carol”). <math xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi mathvariant="bold">A</mi><mtext>mosaic</mtext></msub></math> was constructed by replacing the rows associated with the final entity in <math xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi mathvariant="bold">A</mi><mtext>control</mtext></msub></math> with the corresponding rows from <math xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi mathvariant="bold">A</mi><mtext>donor</mtext></msub></math>. This construction is diagrammed below:</p>
+      <p>As we described in the main text, the mosaic activation tensor in this experiment was constructed from two source tensors, <span class="math" data-tex="\mathbf A_\text{control}">\mathbf A_\text{control}</span> and <span class="math" data-tex="\mathbf A_\text{donor}">\mathbf A_\text{donor}</span>, recorded as models processed two prompts that differed only in the identity of the first relationship (e.g., “Alice has daughter Beth; Beth has daughter Carol” and “Alice has <i>mother</i> Beth; Beth has daughter Carol”). <span class="math" data-tex="\mathbf A_\text{mosaic}">\mathbf A_\text{mosaic}</span> was constructed by replacing the rows associated with the final entity in <span class="math" data-tex="\mathbf A_\text{control}">\mathbf A_\text{control}</span> with the corresponding rows from <span class="math" data-tex="\mathbf A_\text{donor}">\mathbf A_\text{donor}</span>. This construction is diagrammed below:</p>
 
       <div class="explanatory-panel-scroll" tabindex="0" aria-label="Explanatory diagram; scroll horizontally on narrow screens">
         <img class="explanatory-panel" src="explanatory-panels/fig4-01-mosaic-construction.svg" alt="Control and donor contexts differ in their first relationship. The mosaic replaces the final relation and entity rows with donor rows." width="185" height="121" style="--panel-width-ratio: 0.4481716531; aspect-ratio: 185.375 / 121.375" decoding="async">
       </div>
 
-      <p>The <i>retrospective composition hypothesis </i>that we articulated in the main text predicts that models will recover two-step relationships from <math xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi mathvariant="bold">A</mi><mtext>mosaic</mtext></msub></math> in a manner consistent with the <i>control</i> prompt:</p>
+      <p>The <i>retrospective composition hypothesis </i>that we articulated in the main text predicts that models will recover two-step relationships from <span class="math" data-tex="\mathbf A_\text{mosaic}">\mathbf A_\text{mosaic}</span> in a manner consistent with the <i>control</i> prompt:</p>
 
       <div class="explanatory-panel-scroll" tabindex="0" aria-label="Explanatory diagram; scroll horizontally on narrow screens">
         <img class="explanatory-panel" src="explanatory-panels/fig4-02-hypothesis-1.svg" alt="Retrospective composition predicts two-step answers consistent with the control context." width="380" height="72" style="--panel-width-ratio: 0.9193109701; aspect-ratio: 380.25 / 72.5" decoding="async">
       </div>
 
-      <p>In contrast, the <i>prospective composition</i> <i>hypothesis</i> predicts that models will recover two-step relationships from <math xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi mathvariant="bold">A</mi><mtext>mosaic</mtext></msub></math> in a manner consistent with the <i>donor</i> prompt:</p>
+      <p>In contrast, the <i>prospective composition</i> <i>hypothesis</i> predicts that models will recover two-step relationships from <span class="math" data-tex="\mathbf A_\text{mosaic}">\mathbf A_\text{mosaic}</span> in a manner consistent with the <i>donor</i> prompt:</p>
 
       <div class="explanatory-panel-scroll" tabindex="0" aria-label="Explanatory diagram; scroll horizontally on narrow screens">
         <img class="explanatory-panel" src="explanatory-panels/fig4-03-hypothesis-2.svg" alt="Prospective composition predicts two-step answers consistent with the donor context." width="414" height="72" style="--panel-width-ratio: 1.0000000000; aspect-ratio: 413.625 / 72.5" decoding="async">
@@ -84,7 +86,7 @@
         <img class="explanatory-panel" src="explanatory-panels/fig5-01-erasure-construction.svg" alt="Control, keys-first, and values-first memories retain name-dependent information in different key and value positions." width="185" height="74" style="--panel-width-ratio: 0.4481716531; aspect-ratio: 185.375 / 74.5" decoding="async">
       </div>
 
-      <p>As we argued in the main text, if models rely on the aforementioned name-to-symbol and symbol-to-name key-value pairs, they should be able to answer queries using <math xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi mathvariant="bold">M</mi><mtext>keys-first</mtext></msub></math> but not <math xmlns="http://www.w3.org/1998/Math/MathML"><msub><mi mathvariant="bold">M</mi><mtext>values-first</mtext></msub></math>:</p>
+      <p>As we argued in the main text, if models rely on the aforementioned name-to-symbol and symbol-to-name key-value pairs, they should be able to answer queries using <span class="math" data-tex="\mathbf M_\text{keys-first}">\mathbf M_\text{keys-first}</span> but not <span class="math" data-tex="\mathbf M_\text{values-first}">\mathbf M_\text{values-first}</span>:</p>
 
       <div class="explanatory-panel-scroll" tabindex="0" aria-label="Explanatory diagram; scroll horizontally on narrow screens">
         <img class="explanatory-panel" src="explanatory-panels/fig5-02b-erasure-predictions.svg" alt="Predicted responses for control (C), keys-first (K), and values-first (V) memories, with the Yes, No, and Unknown color legend." width="144" height="46" style="--panel-width-ratio: 0.3469326080; aspect-ratio: 143.5 / 45.5" decoding="async">
@@ -102,12 +104,12 @@
         <img class="explanatory-panel" src="explanatory-panels/fig5-04-editing-expected-outcomes.svg" alt="Edited name-to-symbol pairs associate the first donor name with the first control role, changing responses in both query directions." width="266" height="47" style="--panel-width-ratio: 0.6430945905; aspect-ratio: 266.0 / 46.75" decoding="async">
       </div>
 
-      <p>Because here, unlike in the main text, we present yes-or-no questions, models’ responses for either query direction should be affected by the manipulation (cf. SI, section VII).</p>
+      <p>Because here, unlike in the main text, we present yes-or-no questions, models’ responses for either query direction should be affected by the manipulation (c.f. SI, section VII).</p>
     </section>
     <section class="experiment-controls results-controls" aria-label="Explore results">
-      <p>Below, we present the complete set of results across models and tasks. Select a model, then click a query’s control/intervention squares to open its detailed plot. Choose <strong>All models — summary</strong> and click a cell to see the detailed plots for that model and task.</p>
+      <p>Below, we present the complete set of results for this experiment across models and tasks. To view the results, select a model (or choose “All models — summary”), then click on any cell in the summary diagram to view a detailed plot of the results for a particular model, task, and query.</p>
       <div class="control-row">
-        <label for="model">Select model</label>
+        <label for="model">Model</label>
         <select id="model">
           <option value="all">All models — summary</option>
           <option value="gemma-27b" selected>Gemma-3-27B</option>

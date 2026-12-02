@@ -9,7 +9,7 @@ h1 { font-size: clamp(1.25rem, 2.2vw, 1.65rem); line-height: 1.4; }
 .experiment-controls, .explanation, #summary-caption, .status { max-width: 58rem; margin-left: auto; margin-right: auto; }
 .experiment-controls { margin-top: 0; margin-bottom: 2rem; }
 .control-row { display: grid; grid-template-columns: 10rem minmax(0, 1fr); align-items: center; gap: 1rem; margin: .8rem 0; }
-label { font-size: 1.05rem; }
+label { font-size: 1.05rem; font-weight: bold; font-style: italic; }
 select {
   width: 100%; min-width: 0; min-height: 2.8rem; padding: .45rem 2.2rem .45rem .8rem;
   font-size: 1rem; color: #222; border: 1px solid #999; border-radius: 3px; background-color: white;
@@ -23,9 +23,9 @@ select:focus-visible, button:focus-visible, a:focus-visible, summary:focus-visib
 .explanation { --panel-reference-width: clamp(46rem, calc(100vw - 4rem), 58rem); }
 .explanation[hidden] { display: none; }
 .explanation p, .results-controls p { text-align: left; }
-.explanation math { font-size: 1em; }
+.explanation .katex { font-size: 1.1em; }
 .explanatory-panel-scroll { overflow-x: auto; margin: 1.4rem 0 1.8rem; }
-.explanatory-panel { display: block; width: calc(var(--panel-reference-width) * var(--panel-width-ratio)); max-width: none; height: auto; margin-inline: auto; }
+.explanatory-panel { display: block; width: calc(var(--panel-reference-width) * var(--panel-width-ratio) * .8); max-width: none; height: auto; margin-inline: auto; }
 .results-controls { margin-top: 1.5rem; }
 .summary-canvas[aria-busy="true"] { pointer-events: none; }
 /* Keep delayed loading feedback from shifting the layout. */

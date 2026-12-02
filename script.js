@@ -1,3 +1,8 @@
+// Render the notebook's original TeX expressions using bundled math fonts.
+for (const element of document.querySelectorAll('.math')) {
+  katex.render(element.dataset.tex, element, { throwOnError: true });
+}
+
 // Browser-only navigation. The manifests determine which plots belong to each
 // cell; display slots (not task-specific query IDs) determine gallery positions.
 const data = window.websiteData;
@@ -63,6 +68,18 @@ function loadSummary(id) {
   summaryLoads.set(id, promise);
   promise.catch(() => summaryLoads.delete(id));
   return promise;
+}
+
+// Move only the "No" legend label, preserving the exported plot geometry.
+// Matplotlib keeps a text comment beside each group of outlined letter paths.
+function alignNoLegend(svg) {
+  for (const group of svg.querySelectorAll('g')) {
+    const isNoLabel = Array.from(group.childNodes).some(node =>
+      node.nodeType === Node.COMMENT_NODE && node.nodeValue.trim() === 'No');
+    if (isNoLabel) {
+      group.setAttribute('transform', 'translate(-3 0) ' + (group.getAttribute('transform') || ''));
+    }
+  }
 }
 
 function labelFor(cell) {
@@ -192,6 +209,7 @@ async function showSummary() {
     const parsed = new DOMParser().parseFromString(source, 'image/svg+xml');
     if (parsed.querySelector('parsererror')) throw new Error('The summary could not be read.');
     const svg = document.importNode(parsed.documentElement, true);
+    alignNoLegend(svg);
     svg.removeAttribute('width');
     svg.removeAttribute('height');
     svg.setAttribute('role', 'group');

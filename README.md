@@ -13,9 +13,9 @@ multiple detailed plots for a selected cell. Pruning trajectories are available
 in the Fig. 5 all-models summary popups.
 
 Explanations and diagrams precede the model selector for each experiment.
-Task-specific notes remain below the interactive summary. The explanatory text
-comes from the December 1, 2026 lab notebook draft, with the original wording preserved and
-the viewing instructions approved separately by the author.
+Captions and “Notes on exceptions” appear below the interactive summary. The text
+was reviewed section by section with the author on December 4, 2026. Captions
+change with the model/view; the exception notes change with the experiment.
 
 The live site is published through GitHub Pages from `main` at
 https://albertqin8221.github.io/cognitive-maps-supplement/. Pushing to `main`
@@ -27,6 +27,8 @@ updates the published website.
 - `explanatory-panels/`: twelve supplied explanatory SVGs, including prediction legends.
 - `style.css`: layout and appearance, supplementing LaTeX.css.
 - `script.js`: selection, clickable regions, and popup interactions.
+- `companion-copy.js`: author-reviewed captions and exception notes, including mathematical notation.
+- `summary-style.js`: rounded summary cells and borders, scaled to match the prediction squares; original data and cell coordinates are preserved.
 - `assets/`: original Della SVGs, manifests, and export README.
 - `data.js` and `data/`: generated navigation data and summary loaders.
 - `display/`: generated presentation copies with shortened Mosaic legends.
@@ -55,10 +57,18 @@ Review the updated site before committing and pushing changes with Git.
 
 ## Edit the explanations
 
-Update the four `explanation-figure_*` sections in `index.html`. SVGs are copied
-from `Extra SI figure panels/Final SI panels (Figs 2–5)` with the “No” legend labels moved three SVG units left. Other
-geometry is unchanged. They are independent of the Della export, so refreshing data does not
-replace them. Use the panels with legends, not the alternative in `Temporary`.
+Update the four `explanation-figure_*` sections in `index.html`. The explanatory SVGs originated in `Extra SI figure panels/Final SI panels (Figs 2–5)`.
+Their presentation now includes the approved SI spacing/alignment changes and
+rounded prediction squares. Activation-tensor shapes and scientific predictions
+are unchanged. All panels retain their legends. They are independent of the Della
+export, so refreshing data does not replace them.
+
+The preserved sources and reproducible prediction-panel builder live alongside
+the SI figures in `../../Supplementary figure layouts/code/`. Run
+`build_website_prediction_panels.py` there to regenerate the website panels.
+`prediction_square_style.py` is shared with the SI figure builder; website summary
+style is applied by `summary-style.js` at display time. Keep its border/radius
+constants synchronized with the prediction-panel builder.
 
 All explanatory images use one reference scale, set in `style.css`, with image
 width proportional to SVG viewBox width / 413.625, multiplied by 0.8. This preserves consistent

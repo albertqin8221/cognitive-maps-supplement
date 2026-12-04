@@ -141,7 +141,10 @@ function addHitTargets(svg, asset) {
     const parent = originals[0].parentNode;
     if (originals.some(element => element.parentNode !== parent)) throw new Error('Cell coordinates do not share an axis.');
     if (!overlay.parentNode) parent.appendChild(overlay);
-    const boxes = originals.map(element => element.getBBox());
+    const boxes = originals.map(element => {
+      const [x,y,width,height] = JSON.parse(element.dataset.cellBounds);
+      return {x,y,width,height};
+    });
     const x = Math.min(...boxes.map(box => box.x));
     const y = Math.min(...boxes.map(box => box.y));
     const right = Math.max(...boxes.map(box => box.x + box.width));
@@ -149,6 +152,7 @@ function addHitTargets(svg, asset) {
     const target = document.createElementNS(svgNamespace, 'g');
     const rect = document.createElementNS(svgNamespace, 'rect');
     for (const [key, value] of Object.entries({ x, y, width: right - x, height: bottom - y })) rect.setAttribute(key, value);
+    rect.setAttribute('rx', '1');
     target.classList.add('summary-hit');
     target.setAttribute('role', 'button');
     target.setAttribute('tabindex', '0');
@@ -222,15 +226,18 @@ async function showSummary() {
     const relativeWidth = data.dimensions[id].width / reference;
     canvas.style.width = (64.6875 * relativeWidth) + '%';
     canvas.style.minWidth = (31.05 * relativeWidth) + 'rem';
+    styleSummary(svg);
     canvas.replaceChildren(svg);
     addHitTargets(svg, summaries.get(id));
     explanations.forEach(section => { section.hidden = section.id !== 'explanation-' + figure; });
-    document.querySelector('#figure-notes').textContent = figure === 'figure_2' && !allModels
-      ? '* Biology tasks use semantically equivalent replacement queries.'
-      : figure === 'figure_3'
-        ? (allModels ? 'The two equality tasks have uninformative queries and are omitted from this summary.' :
-          '* Biology tasks use semantically equivalent replacement queries. † Equality-task queries are uninformative and are excluded from the scalar summary.')
-        : '';
+    const copy = window.companionCopy[figure];
+    const caption = document.querySelector('#summary-caption');
+    caption.innerHTML = (allModels ? copy.all : copy.individual).replace('{model}', modelLabels.get(model.value));
+    const notes = document.querySelector('#exception-notes');
+    notes.innerHTML = copy.exceptions;
+    for (const element of [...caption.querySelectorAll('.math'), ...notes.querySelectorAll('.math')]) {
+      katex.render(element.dataset.tex, element, { throwOnError: true });
+    }
     status.textContent = '';
   } catch (error) {
     if (request !== summaryRequest) return;
@@ -311,10 +318,13 @@ function addPruning(container, assets, cell, request, referenceWidth) {
     if (request !== plotRequest) return;
     const panels = images.map((image, index) => {
       const panel = document.createElement('div');
+      const ratio = data.dimensions[ordered[index].id].width / referenceWidth;
+      image.style.width = '100%';
+      panel.style.width = 'calc((100% - .4rem) * ' + (ratio / 2) + ')';
       if (ordered[index].kind === 'remaining_keys_values') {
         panel.classList.add('wide');
-        const ratio = data.dimensions[ordered[index].id].width / referenceWidth;
-        image.style.width = 'calc((100% - var(--plot-gap)) * ' + (ratio / 2) + ')';
+        panel.style.width = '100%';
+        image.style.width = 'calc((100% - .4rem) * ' + (ratio / 2) + ')';
       }
       panel.appendChild(image); return panel;
     });
@@ -408,7 +418,11 @@ dialog.addEventListener('close', () => {
 document.addEventListener('keydown', event => {
   if (event.key === 'Escape' && !dialog.open) cancelPendingPlot();
 });
-window.addEventListener('resize', positionDialog);
+window.addEventListener('resize', () => {
+  const svg = canvas.querySelector('svg');
+  if (svg) styleSummary(svg);
+  positionDialog();
+});
 document.querySelector('.figure-scroll').addEventListener('scroll', positionDialog);
 window.visualViewport?.addEventListener('resize', positionDialog);
 window.visualViewport?.addEventListener('scroll', positionDialog);

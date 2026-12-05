@@ -13,7 +13,7 @@ window.companionCopy = {
   "figure_4": {
     "individual": "<strong>Companion to Figure S11.</strong> Retrospective and prospective information across tasks for {model} (cf. main-text Fig. 4). C and M denote control and mosaic conditions; colors show Yes/No/Unknown response fractions.",
     "all": "<strong>Companion to Figure S11.</strong> Retrospective and prospective information across models and tasks (cf. main-text Fig. 4). Colors show agreement with the retrospective composition hypothesis. Each cell summarizes results across queries for one model–task combination.",
-    "exceptions": "<p><strong><em>Notes on exceptions.</em></strong> Some exceptions arose in model–task combinations for which task performance was poor. Note also the exception for Llama-3.1-70B. As discussed in SI Section V, such exceptions suggest that models may make use of information in the activation tensor that reflects the prospective composition of relationships.</p>"
+    "exceptions": "<p><strong><em>Notes on exceptions.</em></strong> Some exceptions arose in model–task combinations for which task performance was poor. Note also the exceptions for Llama-3.1-70B. As discussed in SI Section V, such exceptions suggest that models may make use of information in the activation tensor that reflects the prospective composition of relationships.</p>"
   },
   "figure_5": {
     "individual": "<strong>Companion to Figure S12.</strong> Key–value erasure and editing across tasks for {model} (cf. main-text Fig. 5). For the first experiment, C, K, and V denote control, keys-first, and values-first conditions. For the second experiment, C and E denote unedited control and edited memories. Colors show Yes/No/Unknown response fractions.",

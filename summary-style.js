@@ -61,7 +61,8 @@ function styleSummary(svg) {
     }
     if (path.style.strokeWidth) {
       if (!path.dataset.originalStroke) path.dataset.originalStroke=path.style.strokeWidth;
-      path.style.strokeWidth=parseFloat(path.dataset.originalStroke)*(border/.45);
+      const isResponseLegend = path.closest('#axes_2') && path.style.fill === 'none' && ['#404040', 'rgb(64, 64, 64)', '#222222', 'rgb(34, 34, 34)'].includes(path.style.stroke);
+      path.style.strokeWidth=parseFloat(path.dataset.originalStroke)*(border/.45)*(isResponseLegend ? .5 : 1);
     }
     if(path.closest('#axes_2') && path.style.stroke === 'rgb(64, 64, 64)') {
       path.style.stroke='#222';path.style.strokeLinejoin='round';
